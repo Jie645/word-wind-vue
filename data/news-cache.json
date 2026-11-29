@@ -6,6 +6,20 @@
   "failed": 0,
   "items": [
     {
+      "id": "2611/261130-kate-middleton-cancer.html",
+      "title": "UK's Princess of Wales shares experiences of cancer",
+      "url": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html",
+      "date": "30th November",
+      "dateIso": "2026-11-30",
+      "kind": "Harder",
+      "summary": "UK's Princess of Wales shares experiences of cancer 30th November - \"Harder\"",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html",
+        "5": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html",
+        "6": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html"
+      }
+    },
+    {
       "id": "2611/261126-prepping.html",
       "title": "Governments asking people to prep for emergencies",
       "url": "https://breakingnewsenglish.com/2611/261126-prepping.html",
@@ -201,7 +215,7 @@
       "date": "12th October",
       "dateIso": "2026-10-12",
       "kind": "Harder",
-      "summary": "China agrees to halve hybrid car exports to EU 12th October - \"Harder\"",
+      "summary": "China agrees to halve hybrid car exports to EU",
       "availableLevels": {
         "4": "https://breakingnewsenglish.com/2610/261012-hybrid-car-exports-4.html",
         "5": "https://breakingnewsenglish.com/2610/261012-hybrid-car-exports-5.html",
@@ -715,101 +729,9 @@
         "2": "https://breakingnewsenglish.com/2606/260611-2026-fifa-world-cup-2.html",
         "3": "https://breakingnewsenglish.com/2606/260611-2026-fifa-world-cup.html"
       }
-    },
-    {
-      "id": "2606/260608-hissing-cockroaches.html",
-      "title": "Thousands of hissing cockroaches seized in Australia",
-      "url": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html",
-      "date": "8th June",
-      "dateIso": "2026-06-08",
-      "kind": "Harder",
-      "summary": "Thousands of hissing cockroaches seized in Australia",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html": {
-      "id": "2606/260608-hissing-cockroaches.html",
-      "title": "Thousands of hissing cockroaches seized in Australia",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 4 · B1-B2",
-      "levelBand": "B1-B2",
-      "resolvedLevel": 4,
-      "requestedLevel": 4,
-      "fallback": false,
-      "minutes": 1,
-      "words": 148,
-      "published": "8th June",
-      "summary": "Thousands of hissing cockroaches seized in Australia",
-      "paragraphs": [
-        "Officials in Australia found more than 100,000 cockroaches being smuggled into the country. There were thousands of Madagascar hissing cockroaches. These are giant bugs that can be as large as the palm of a person's hand. The value of the bugs was around $143,000. A spokesperson gave a warning to cockroach breeders: She said: \"If you are found to possess, breed or trade exotic cockroaches...they will be seized and you could face penalties.\"",
-        "The cockroaches were probably imported to be reptile food. A snake catcher said the giant roaches were cheaper than feeding lizards many smaller bugs. She said if the cockroaches had a disease, they could wipe out all of the crickets, which birds need for food. She also said that if diseased cockroaches entered the food chain, they could \"potentially wipe out a whole lot of native animals\". The seized bugs will be killed by the authorities."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html": {
-      "id": "2606/260608-hissing-cockroaches.html",
-      "title": "Thousands of hissing cockroaches seized in Australia",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 5 · B2-C1",
-      "levelBand": "B2-C1",
-      "resolvedLevel": 5,
-      "requestedLevel": 5,
-      "fallback": false,
-      "minutes": 2,
-      "words": 182,
-      "published": "8th June",
-      "summary": "Thousands of hissing cockroaches seized in Australia",
-      "paragraphs": [
-        "Officials in Australia seized more than 100,000 cockroaches being smuggled into the country. It was the largest ever seizure of illegal invertebrates. The officials found thousands of Madagascar hissing cockroaches. These are giant insects that can be as large as the palm of a person's hand. The value of the seized bugs was around $143,000. An environment spokesperson gave a warning to cockroach breeders: She said: \"If you are found to possess, breed or trade exotic cockroaches...they will be seized and you could face penalties under federal law.\"",
-        "The seized cockroaches were probably imported to be reptile food. A professional snake catcher said the giant roaches were cheaper than feeding lizards smaller bugs. She added that they could become an invasive species and cause harm to native creatures like crickets. She said if they had a disease, they could wipe out all the crickets, which birds need for food. She also said that if diseased cockroaches entered the food chain, they could \"potentially wipe out a whole lot of native animals\". The seized bugs will be killed and disposed of by the authorities."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html": {
-      "id": "2606/260608-hissing-cockroaches.html",
-      "title": "Thousands of hissing cockroaches seized in Australia",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 6 · C1-C2",
-      "levelBand": "C1-C2",
-      "resolvedLevel": 6,
-      "requestedLevel": 6,
-      "fallback": false,
-      "minutes": 2,
-      "words": 213,
-      "published": "8th June",
-      "summary": "Thousands of hissing cockroaches seized in Australia",
-      "paragraphs": [
-        "Customs officials in Australia have seized more than 100,000 cockroaches that were being smuggled into the country. Included in the seizure were thousands of Madagascar hissing cockroaches. These are giant insects that can be as large as the palm of a person's hand. There was also a large number of dubia cockroaches. The value of the confiscated bugs was around $143,000. Authorities said it was the largest ever seizure of illegal invertebrates. An environment spokesperson warned potential roach breeders: \"If you are found to possess, breed or trade exotic cockroaches...they will be seized and you could face penalties under federal law.\"",
-        "The seized cockroaches were probably imported to be fed to pet reptiles. Professional snake catcher Stefanie Lesser said the roaches were more \"cost-effective\" than feeding lizards smaller bugs. Ms Lesser added that the roaches could have become an invasive species and caused a lot of harm to indigenous creatures like crickets, which birds rely on. She said: \"If they got out and they had a disease on them, they could potentially wipe out all the crickets.\" She told the Australian Broadcasting Corporation that if diseased cockroaches entered the food chain, they could \"potentially wipe out a whole lot of native animals\". Sadly, the impounded bugs will be killed and disposed of by authorities."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260608-hissing-cockroaches.html"
-      }
-    },
     "https://breakingnewsenglish.com/2606/260611-2026-fifa-world-cup-0.html": {
       "id": "2606/260611-2026-fifa-world-cup.html",
       "title": "New national anthem rule for 2026 World Cup",
@@ -4093,7 +4015,7 @@
       "minutes": 1,
       "words": 153,
       "published": "12th October",
-      "summary": "China agrees to halve hybrid car exports to EU 12th October - \"Harder\"",
+      "summary": "China agrees to halve hybrid car exports to EU",
       "paragraphs": [
         "China will halve exports of hybrid cars to the European Union. Both sides were seeking to avoid a harmful trade war. The EU said the agreement could stop millions of cars from entering the EU. It said \"negotiations bring results\". EU carmakers are struggling to compete with cheaper Chinese imports. They are worried that China's rise could lead to factory closures and job losses. Despite these concerns, the EU said there could be better trade relations.",
         "China is now a major player in the global car industry and has a foothold in many markets. The country's car companies are leaders in hybrid technology. They make competitively priced cars that are reliable and have good build quality. Motorists see them as more affordable alternatives to European brands. Sales of Chinese cars now make up around 10 per cent of the new car market in the EU. In the UK, this figure is nearly 20 per cent."
@@ -4119,7 +4041,7 @@
       "minutes": 2,
       "words": 184,
       "published": "12th October",
-      "summary": "China agrees to halve hybrid car exports to EU 12th October - \"Harder\"",
+      "summary": "China agrees to halve hybrid car exports to EU",
       "paragraphs": [
         "China has agreed to halve its exports of hybrid cars to the European Union. The deal was negotiated with both sides seeking to avoid a harmful trade war. The EU's trade commissioner said the agreement could prevent millions of vehicles from entering the EU. He said: \"This package proves that negotiations bring results.\" EU carmakers are struggling to compete with cheaper Chinese imports. China's rise has increased fears of factory closures and job losses. Despite these concerns, the EU commissioner was pleased with the talks. He said they could help bring more equitable trade relations.",
         "China has become a major player in the global car industry. Chinese manufacturers have a foothold in many markets worldwide. The country's auto companies have become world leaders in hybrid technology. Makers such as BYD and Xiaomi make competitively priced cars that are reliable and have good build quality. Motorists see these cars as more affordable alternatives to European and Japanese brands. Sales of Chinese cars now make up around 10 per cent of the new car market in the EU. In the UK, this figure is nearly 20 per cent."
@@ -4145,7 +4067,7 @@
       "minutes": 2,
       "words": 217,
       "published": "12th October",
-      "summary": "China agrees to halve hybrid car exports to EU 12th October - \"Harder\"",
+      "summary": "China agrees to halve hybrid car exports to EU",
       "paragraphs": [
         "China has agreed to halve its exports of hybrid cars to the European Union over the next four years. The landmark deal followed intense negotiations, as both sides sought to avoid a harmful trade war. The EU's trade commissioner, Maros Sefcovic, said the agreement could prevent millions of vehicles from entering the European market. He said: \"This package proves that negotiations bring results.\" European carmakers have struggled to compete with cheaper Chinese imports. China's rise has raised fears of factory closures and job losses in Europe. Despite these concerns, Mr Sefcovic was pleased with the talks. He said the deal was \"only a first step\" towards more equitable trade relations.",
         "China has rapidly become a major player in the global car industry. Chinese manufacturers have established a foothold in many markets worldwide. China's auto companies have become world leaders in electric and hybrid technology. Chinese cars are now very popular with motorists across the globe. Makers such as BYD, Xiaomi, and Geely offer competitively priced vehicles that are reliable and have good build quality. Consumers see these cars as more affordable alternatives to European and Japanese brands. Sales of Chinese cars in the EU now make up around 10 per cent of the new car market. In the UK, this figure has steadily risen to nearly 20 per cent."
@@ -5380,6 +5302,84 @@
         "1": "https://breakingnewsenglish.com/2611/261126-prepping-1.html",
         "2": "https://breakingnewsenglish.com/2611/261126-prepping-2.html",
         "3": "https://breakingnewsenglish.com/2611/261126-prepping.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html": {
+      "id": "2611/261130-kate-middleton-cancer.html",
+      "title": "UK's Princess of Wales shares experiences of cancer",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 4 · B1-B2",
+      "levelBand": "B1-B2",
+      "resolvedLevel": 4,
+      "requestedLevel": 4,
+      "fallback": false,
+      "minutes": 1,
+      "words": 139,
+      "published": "30th November",
+      "summary": "UK's Princess of Wales shares experiences of cancer 30th November - \"Harder\"",
+      "paragraphs": [
+        "Britain's Kate Middleton, Princess of Wales, has made a film about having cancer. It is called Heal. It follows Kate as she climbs the highest mountain in England, Scotland, and Wales within 24 hours. Money was raised for a cancer charity close to her heart. Kate hopes the film will encourage people facing illness. A royal official said: \"The Princess hopes to help others navigate diagnosis, recovery and life beyond cancer.\"",
+        "In the documentary, Kate spoke about the emotional impact of cancer. She said she was in remission. She said cancer changes your body. She added: \"There's a much, much deeper part to what a cancer diagnosis shifts in you.\" Kate said her hospital experience was scary. She explained that healing involved finding hope. She revealed that nature helped her recovery. She said: \"I imagined nature from my hospital bed.\""
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html",
+        "5": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html",
+        "6": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html": {
+      "id": "2611/261130-kate-middleton-cancer.html",
+      "title": "UK's Princess of Wales shares experiences of cancer",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 5 · B2-C1",
+      "levelBand": "B2-C1",
+      "resolvedLevel": 5,
+      "requestedLevel": 5,
+      "fallback": false,
+      "minutes": 2,
+      "words": 183,
+      "published": "30th November",
+      "summary": "UK's Princess of Wales shares experiences of cancer 30th November - \"Harder\"",
+      "paragraphs": [
+        "Britain's Kate Middleton, Princess of Wales, has spoken in a documentary about having cancer. The film is called Heal. It follows Kate as she completes a challenge to climb the highest mountain in England, Scotland, and Wales within 24 hours. During the climbs, money was raised for a cancer charity close to her heart. Kate hopes the film will encourage people to support others facing illness. A royal official said: \"The Princess hopes to help others navigate diagnosis, recovery and life beyond cancer and transform access to holistic cancer care which supports wellbeing.\"",
+        "In the documentary, Kate spoke about the emotional and physical impact of cancer. She disclosed that she was in remission. She said: \"Cancer does change you. It changes your body, it changes you physically, but there's a much, much deeper part to what a cancer diagnosis shifts in you.\" Kate said her hospital experience was dark and scary. She explained that healing involved finding hope despite uncertainty. She revealed that nature helped her recovery. She said: \"Even when I physically couldn't get into nature, I imagined nature from my hospital bed.\""
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html",
+        "5": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html",
+        "6": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html": {
+      "id": "2611/261130-kate-middleton-cancer.html",
+      "title": "UK's Princess of Wales shares experiences of cancer",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 6 · C1-C2",
+      "levelBand": "C1-C2",
+      "resolvedLevel": 6,
+      "requestedLevel": 6,
+      "fallback": false,
+      "minutes": 2,
+      "words": 218,
+      "published": "30th November",
+      "summary": "UK's Princess of Wales shares experiences of cancer 30th November - \"Harder\"",
+      "paragraphs": [
+        "Britain's Kate Middleton, Princess of Wales, has spoken openly in a 30-minute documentary about her battle with cancer. The film is called Heal. It follows Kate as she completes the Three Peaks Challenge, climbing the highest mountains in England, Scotland, and Wales within 24 hours. During the challenging climbs, money was raised for a cancer charity that is close to her heart. Kate hopes the film will encourage people to support others facing life-threatening illness. A royal official said: \"The Princess hopes to help others navigate diagnosis, recovery and life beyond cancer and transform access to holistic cancer care which supports wellbeing, resilience and quality of life during and after diagnosis.\"",
+        "In the documentary, Kate spoke candidly about the emotional and physical impact of cancer. She announced her diagnosis in March 2024 and disclosed that she was in remission in January 2025. She said: \"Cancer does change you. It changes your body, it changes you physically, but there's a much, much deeper part to what a cancer diagnosis shifts in you.\" Kate described her hospital experience as a dark, scary and disorientating time. She explained that healing involved learning to live differently and finding hope despite uncertainty. She revealed that nature helped her recovery. She said: \"Even when I physically couldn't get into nature, I imagined nature from my hospital bed.\""
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-4.html",
+        "5": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer-5.html",
+        "6": "https://breakingnewsenglish.com/2611/261130-kate-middleton-cancer.html"
       }
     }
   }

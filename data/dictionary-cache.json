@@ -1,6 +1,6 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3556,
+  "count": 3589,
   "failed": 21,
   "words": {
     "ability": {
@@ -120194,6 +120194,1100 @@
         [
           "n",
           "(uncountable, colloquial) Flatus."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "care": {
+      "word": "care",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Close attention; concern; responsibility."
+        ],
+        [
+          "v",
+          "(transitive, intransitive) To be concerned (about), to have an interest (in); to feel concern (about)."
+        ],
+        [
+          "n",
+          "(countable, uncountable) Worry."
+        ],
+        [
+          "n",
+          "(uncountable) The treatment of those in need (especially as a profession)."
+        ],
+        [
+          "n",
+          "(uncountable, UK) The state of being cared for by others."
+        ],
+        [
+          "n",
+          "(uncountable) Maintenance, upkeep."
+        ],
+        [
+          "n",
+          "The object of watchful attention or anxiety."
+        ],
+        [
+          "v",
+          "(intransitive, polite, formal, chiefly in the negative) To want, to desire; to like; to be inclined towards or interested in."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "challenge": {
+      "word": "challenge",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A confrontation; a dare."
+        ],
+        [
+          "n",
+          "An antagonization or instigation intended to convince a person to perform an action they otherwise would not."
+        ],
+        [
+          "n",
+          "A bid to overcome something."
+        ],
+        [
+          "n",
+          "(sports) An attempt to take possession; a tackle."
+        ],
+        [
+          "n",
+          "A summons to fight a duel; also, the letter or message conveying the summons."
+        ],
+        [
+          "n",
+          "The act of a sentry in halting a person and demanding the countersign, or (by extension) the action of a computer system demanding a password, etc."
+        ],
+        [
+          "n",
+          "An attempt to have a work of literature restricted or removed from a public library or school curriculum."
+        ],
+        [
+          "n",
+          "A difficult task, especially one that the person making the attempt finds more enjoyable because of that difficulty."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "challenging": {
+      "word": "challenging",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Difficult, hard to do."
+        ],
+        [
+          "n",
+          "The act of making a challenge."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "climb": {
+      "word": "climb",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(intransitive) To ascend; rise; to go up."
+        ],
+        [
+          "v",
+          "(transitive) To mount; to move upwards on."
+        ],
+        [
+          "v",
+          "(transitive) To scale; to get to the top of something."
+        ],
+        [
+          "v",
+          "(transitive) To move (especially up and down something) by gripping with the hands and using the feet."
+        ],
+        [
+          "v",
+          "(intransitive) To practise the sport of climbing."
+        ],
+        [
+          "n",
+          "An act of climbing."
+        ],
+        [
+          "n",
+          "The act of getting to somewhere more elevated."
+        ],
+        [
+          "n",
+          "An effort of moving upward."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "candidly": {
+      "word": "candidly",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "in a candid manner; frankly."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "climbs": {
+      "word": "climbs",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(intransitive) To ascend; rise; to go up."
+        ],
+        [
+          "v",
+          "(transitive) To mount; to move upwards on."
+        ],
+        [
+          "v",
+          "(transitive) To scale; to get to the top of something."
+        ],
+        [
+          "v",
+          "(transitive) To move (especially up and down something) by gripping with the hands and using the feet."
+        ],
+        [
+          "v",
+          "(intransitive) To practise the sport of climbing."
+        ],
+        [
+          "n",
+          "An act of climbing."
+        ],
+        [
+          "n",
+          "The act of getting to somewhere more elevated."
+        ],
+        [
+          "n",
+          "An effort of moving upward."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "climbing": {
+      "word": "climbing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) The sport of climbing, ascending a wall or a rock or another object using available holds, generally with the safety of a rope and belayer."
+        ],
+        [
+          "n",
+          "(countable) Climb; ascent."
+        ],
+        [
+          "adj",
+          "(botany, of a plant) That climbs; that grows upwards by gripping onto a surface."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "couldn't": {
+      "word": "couldn't",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "could not (negative auxiliary)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "diagnosis": {
+      "word": "diagnosis",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(medicine, countable, uncountable) The process of, or an instance of, identification of the nature and cause of a medical condition or illness."
+        ],
+        [
+          "n",
+          "The process of, or an instance of, identification of the nature and cause of something (of any nature)."
+        ],
+        [
+          "n",
+          "(taxonomy) A written description of a species or other taxon serving to distinguish that species from all others; especially a description written and published in Latin."
+        ],
+        [
+          "v",
+          "(nonstandard, proscribed, rare) Synonym of diagnose."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "disclosed": {
+      "word": "disclosed",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Made known; admitted."
+        ],
+        [
+          "adj",
+          "(heraldry, of wings) Expanded, spread; (of a winged creature) with its wings extended or spread."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "disorientating": {
+      "word": "disorientating",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(sometimes proscribed, chiefly British) Alternative form of disorient. [To cause to lose orientation or direction.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "emotional": {
+      "word": "emotional",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of or relating to the emotions."
+        ],
+        [
+          "adj",
+          "Characterized by emotion."
+        ],
+        [
+          "adj",
+          "Easily affected by emotion."
+        ],
+        [
+          "adj",
+          "Readily displaying emotion."
+        ],
+        [
+          "adj",
+          "Determined by strong emotion rather than purely logical reasoning."
+        ],
+        [
+          "adj",
+          "Appealing to or arousing emotion."
+        ],
+        [
+          "adj",
+          "Overwhelmed by mixed emotions, moved, almost tearful."
+        ],
+        [
+          "n",
+          "An emotional person"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "heal": {
+      "word": "heal",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To make better from a disease, wound, etc.; to revive or cure."
+        ],
+        [
+          "v",
+          "(intransitive) To become better or healthy again."
+        ],
+        [
+          "v",
+          "(transitive, figurative) To reconcile, as a breach or difference; to make whole; to free from guilt."
+        ],
+        [
+          "n",
+          "(roleplaying games, countable) A spell or ability that restores hit points or removes a status ailment."
+        ],
+        [
+          "n",
+          "(roleplaying games, video games, in the plural) Healing; an instance of restoration of health or hit points."
+        ],
+        [
+          "n",
+          "(obsolete, uncountable) health"
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "v",
+          "(rare) Alternative form of hele (“conceal”). [(rare, now chiefly dialectal or archaic) To hide, conceal, and keep secret, especially for a secret society (such as the masons).]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "healing": {
+      "word": "healing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The process where the cells in the body regenerate and repair themselves."
+        ],
+        [
+          "n",
+          "The psychological process of dealing with a problem or problems."
+        ],
+        [
+          "n",
+          "An act of healing, as by a faith healer."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "january": {
+      "word": "january",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The first month of the Gregorian calendar, following the December of the previous year and preceding February."
+        ],
+        [
+          "n",
+          "(rare) A female given name transferred from the month name [in turn from English]."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "holistic": {
+      "word": "holistic",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Relating to a study of the whole instead of a separation into parts."
+        ],
+        [
+          "adj",
+          "Related to holism."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "imagined": {
+      "word": "imagined",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Conceived or envisioned in the mind."
+        ],
+        [
+          "adj",
+          "(rare) Only conceivable in one's mind."
+        ],
+        [
+          "adj",
+          "(rare) Imaginational."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "learning": {
+      "word": "learning",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) An act in which something is learned."
+        ],
+        [
+          "n",
+          "(uncountable) Accumulated knowledge."
+        ],
+        [
+          "n",
+          "(countable, proscribed) Something that has been learned."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "life-threatening": {
+      "word": "life-threatening",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Potentially fatal."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "march": {
+      "word": "march",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A formal, rhythmic way of walking, used especially by soldiers, by bands, and in ceremonies."
+        ],
+        [
+          "n",
+          "A political rally or parade."
+        ],
+        [
+          "n",
+          "Steady forward movement or progression."
+        ],
+        [
+          "v",
+          "(intransitive) To walk with long, regular strides, as a soldier does."
+        ],
+        [
+          "n",
+          "A journey so walked."
+        ],
+        [
+          "n",
+          "Any song in the genre of music written for marching (see Wikipedia's article on this type of music)"
+        ],
+        [
+          "v",
+          "To go to war; to make military advances."
+        ],
+        [
+          "v",
+          "(figurative) To make steady progress."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "middleton": {
+      "word": "middleton",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Any of many placenames in England, Scotland and elsewhere, from the Old English words for \"middle town\", including:"
+        ],
+        [
+          "n",
+          "A number of places in England, including:"
+        ],
+        [
+          "n",
+          "A town in Nova Scotia, Canada."
+        ],
+        [
+          "n",
+          "An earldom in the English peerage."
+        ],
+        [
+          "n",
+          "(countable) An English and Scottish habitational surname from Old English from any of the places."
+        ],
+        [
+          "n",
+          "A rural locality and civil parish (without a council) in Westmorland and Furness district, Cumbria, previously in South Lakeland district, the locality also known as Middleton in Lonsdale or Middleton-on-Lune (OS grid ref SD6286)."
+        ],
+        [
+          "n",
+          "A village and civil parish in Derbyshire Dales district, Derbyshire, otherwise known as Middleton-by-Wirksworth, the name of the parish council (OS grid ref SK2756)."
+        ],
+        [
+          "n",
+          "A village in Middleton and Smerrill parish, Derbyshire Dales district, Derbyshire, otherwise known as Middleton-by-Youlgreave (OS grid ref SK1963)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "minute": {
+      "word": "minute",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A unit of time which is one sixtieth of an hour (sixty seconds)."
+        ],
+        [
+          "n",
+          "(informal) A short but unspecified time period."
+        ],
+        [
+          "n",
+          "(chiefly in the plural, minutes) A (usually formal) written record of a meeting or a part of a meeting."
+        ],
+        [
+          "n",
+          "A point in time; a moment."
+        ],
+        [
+          "n",
+          "A unit of purchase on a telephone or other similar network, especially a cell phone network, roughly equivalent in gross form to sixty seconds' use of the network."
+        ],
+        [
+          "n",
+          "A unit of angle equal to one-sixtieth of a degree."
+        ],
+        [
+          "adj",
+          "Very small."
+        ],
+        [
+          "adj",
+          "Very careful and exact, giving small details."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "mountain": {
+      "word": "mountain",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable) An elevation of land of considerable dimensions rising more or less abruptly, forming a conspicuous figure in the landscape, usually having a small extent of surface at its summit."
+        ],
+        [
+          "n",
+          "(countable) Something very large in size or quantity; a huge amount; a great heap."
+        ],
+        [
+          "n",
+          "(figuratively) A difficult task or challenge."
+        ],
+        [
+          "n",
+          "(countable, slang) A woman's large breast."
+        ],
+        [
+          "n",
+          "(cartomancy) The twenty-first Lenormand card."
+        ],
+        [
+          "n",
+          "(uncountable, now historical) Wine from Malaga made from grapes that grow on a mountain."
+        ],
+        [
+          "n",
+          "A placename:"
+        ],
+        [
+          "n",
+          "A minor city in Pembina County, North Dakota, United States."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "navigate": {
+      "word": "navigate",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To plan, control and record the position and course of a vehicle, ship, aircraft, etc., on a journey; to follow a planned course."
+        ],
+        [
+          "v",
+          "(intransitive) To travel over water in a ship; to sail."
+        ],
+        [
+          "v",
+          "(intransitive) To give directions, as from a map, to someone driving a vehicle."
+        ],
+        [
+          "v",
+          "(transitive, computing) To move between web pages, menus, etc. by means of hyperlinks, mouse clicks, or any other mechanism."
+        ],
+        [
+          "v",
+          "(ambitransitive, figurative) To find a way through a difficult situation or process."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "peaks": {
+      "word": "peaks",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The Peak District"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "recovery": {
+      "word": "recovery",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A return to normal health."
+        ],
+        [
+          "n",
+          "The act or process of regaining or repossession of something lost."
+        ],
+        [
+          "n",
+          "A return to former status or position."
+        ],
+        [
+          "n",
+          "(economics) Renewed growth after a slump."
+        ],
+        [
+          "n",
+          "(finance) The recovery of debt."
+        ],
+        [
+          "n",
+          "(law) A verdict giving somebody the right to recover debts or costs."
+        ],
+        [
+          "n",
+          "(gaming) The ability to recover or regain health."
+        ],
+        [
+          "n",
+          "The act of regaining the position of guard after making an attack, in fencing, sparring, etc."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "remission": {
+      "word": "remission",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(medicine) An abatement or lessening of the manifestations of a disease; a period where the symptoms of a disease are absent."
+        ],
+        [
+          "n",
+          "A lessening of amount due, as in either money or work, or intensity of a thing."
+        ],
+        [
+          "n",
+          "(law) A reduction or cancellation of the penalty for a criminal offence; in particular, the reduction of a prison sentence as a recognition of the prisoner's good behaviour."
+        ],
+        [
+          "n",
+          "A pardon of a sin; (chiefly historical, also figuratively) the forgiveness of an offence, or relinquishment of a (legal) claim or a debt."
+        ],
+        [
+          "n",
+          "(law) A referral of a case back to another (especially a lower or inferior) court of law; a remand, a remittal."
+        ],
+        [
+          "n",
+          "An act of remitting, returning, or sending back."
+        ],
+        [
+          "n",
+          "(spectroscopy) Reflection or back-scattering of light by a material; (to send back)"
+        ],
+        [
+          "v",
+          "(transitive) To change the mission of; to provide with a new mission."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "resilience": {
+      "word": "resilience",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(psychology, neuroscience) The mental ability to recover quickly from depression, illness or misfortune."
+        ],
+        [
+          "n",
+          "The positive capacity of an organizational system or company to adapt and return to equilibrium after a crisis, failure or any kind of disruption, including: an outage, natural disasters, man-made disasters, terrorism, or similar (particularly IT systems, archives)."
+        ],
+        [
+          "n",
+          "(literal or figurative) The capacity to resist destruction or defeat, especially when under extreme pressure."
+        ],
+        [
+          "n",
+          "(physics) The physical property of material that can resume its shape after being stretched or deformed; elasticity."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "scary": {
+      "word": "scary",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(now chiefly informal) Causing fear or anxiety"
+        ],
+        [
+          "adj",
+          "(US, colloquial) Subject to sudden alarm; easily frightened."
+        ],
+        [
+          "adj",
+          "(informal) Uncannily striking or surprising."
+        ],
+        [
+          "adv",
+          "(informal) To a scary extent; scarily."
+        ],
+        [
+          "n",
+          "Barren land having only a thin coat of grass."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "shifts": {
+      "word": "shifts",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A movement to do something, a beginning."
+        ],
+        [
+          "n",
+          "An act of shifting; a slight movement or change."
+        ],
+        [
+          "n",
+          "A simple straight-hanging, loose-fitting dress."
+        ],
+        [
+          "n",
+          "A change of workers, now specifically a set group of workers or period of working time."
+        ],
+        [
+          "n",
+          "(US) The gear mechanism in a motor vehicle."
+        ],
+        [
+          "n",
+          "(computing) A control code or character used to change between different character sets."
+        ],
+        [
+          "n",
+          "(computing) An instance of the use of such a code or character."
+        ],
+        [
+          "n",
+          "(computing) A bit shift."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "wales": {
+      "word": "wales",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One of the four constituent countries of the United Kingdom, formerly a principality."
+        ],
+        [
+          "n",
+          "(historical) The area in which the Welsh language and culture predominated, roughly coincident with the modern country."
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "n",
+          "A number of places in the United States:"
+        ],
+        [
+          "n",
+          "A city in Alaska."
+        ],
+        [
+          "n",
+          "A town in Maine."
+        ],
+        [
+          "n",
+          "A town in Massachusetts."
+        ],
+        [
+          "n",
+          "A town in New York."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "wellbeing": {
+      "word": "wellbeing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Alternative form of well-being. [A state of health, happiness or prosperity.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "within": {
+      "word": "within",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "In or into the interior; inside."
+        ],
+        [
+          "adj",
+          "(law) In the context of which the present document or ruling is made."
         ]
       ],
       "sentences": [],
