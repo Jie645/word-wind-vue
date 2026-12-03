@@ -1,7 +1,7 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3589,
-  "failed": 21,
+  "count": 3605,
+  "failed": 22,
   "words": {
     "ability": {
       "word": "ability",
@@ -121288,6 +121288,542 @@
         [
           "adj",
           "(law) In the context of which the present document or ruling is made."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "casper": {
+      "word": "casper",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A city, the county seat of Natrona County, Wyoming, United States."
+        ],
+        [
+          "n",
+          "A mountain in Wyoming."
+        ],
+        [
+          "n",
+          "A male given name from Old Persian, of occasional usage, variant of Caspar."
+        ],
+        [
+          "n",
+          "(offensive, slang, ethnic slur) A white person."
+        ],
+        [
+          "n",
+          "(skateboarding) Ellipsis of Casper flip."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "describe": {
+      "word": "describe",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To represent in words."
+        ],
+        [
+          "v",
+          "(transitive) To represent by drawing; to draw a plan of; to delineate; to trace or mark out."
+        ],
+        [
+          "v",
+          "(transitive, taxonomy) To introduce a new taxon to science by explaining its characteristics and particularly how it differs from other taxa."
+        ],
+        [
+          "v",
+          "(transitive, mathematics) To give rise to a geometrical structure."
+        ],
+        [
+          "v",
+          "(obsolete, transitive) To distribute into parts, groups, or classes; to mark off; to class."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "drowned": {
+      "word": "drowned",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "That has died by drowning."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "elections": {
+      "word": "elections",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A process of choosing a leader, members of parliament, councillors, or other representatives by popular vote."
+        ],
+        [
+          "n",
+          "The choice of a leader or representative by popular vote."
+        ],
+        [
+          "n",
+          "An option that is selected."
+        ],
+        [
+          "n",
+          "(theology) In Calvinism, God's predestination of saints including all of the elect."
+        ],
+        [
+          "n",
+          "(archaic) Any conscious choice."
+        ],
+        [
+          "n",
+          "(obsolete) Those who are elected."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "fake": {
+      "word": "fake",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Not real; false, fraudulent."
+        ],
+        [
+          "n",
+          "Something which is not genuine, or is presented fraudulently."
+        ],
+        [
+          "adj",
+          "(Of people) Insincere"
+        ],
+        [
+          "v",
+          "(transitive) To make a counterfeit, to counterfeit, to forge, to falsify."
+        ],
+        [
+          "v",
+          "(transitive) To make a false display of, to affect, to feign, to simulate."
+        ],
+        [
+          "n",
+          "(sports) A move meant to deceive an opposing player, used for gaining advantage for example when dribbling an opponent."
+        ],
+        [
+          "n",
+          "(archaic) A trick; a swindle"
+        ],
+        [
+          "v",
+          "(archaic) To cheat; to swindle; to steal; to rob."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "flood": {
+      "word": "flood",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An overflow of a large amount of water (usually disastrous) from a lake or other body of water due to excessive rainfall or other input of water."
+        ],
+        [
+          "v",
+          "To overflow, as by water from excessive rainfall."
+        ],
+        [
+          "n",
+          "(figuratively) A large number or quantity of anything appearing more rapidly than can easily be dealt with."
+        ],
+        [
+          "v",
+          "To cover or partly fill as if by a flood."
+        ],
+        [
+          "n",
+          "The flowing in of the tide, opposed to the ebb."
+        ],
+        [
+          "n",
+          "Menstrual discharge; menses."
+        ],
+        [
+          "v",
+          "To bleed profusely, as after childbirth."
+        ],
+        [
+          "n",
+          "A floodlight."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "low-quality": {
+      "word": "low-quality",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of poor quality; inferior."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "material": {
+      "word": "material",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of, relating to, or consisting of matter, especially physical."
+        ],
+        [
+          "adj",
+          "Of, relating to, or affecting physical well-being; corporeal; bodily."
+        ],
+        [
+          "adj",
+          "Relating to or concerned with what is purely physical rather than intellectual or spiritual, especially excessively so; materialistic."
+        ],
+        [
+          "n",
+          "A basic matter (as metal, wood, plastic, fiber, etc.) from which the whole or the greater part of something physical (as a machine, tool, building, fabric, etc.) is made."
+        ],
+        [
+          "adj",
+          "(especially law) Having real importance or great consequences; significant; substantial."
+        ],
+        [
+          "n",
+          "Something (as data, observations, perceptions or ideas) that may be incorporated, elaborated or otherwise reworked into a finished form or new form, or may serve as the basis for arriving at interpretations, judgments or conclusions."
+        ],
+        [
+          "n",
+          "Cloth to be made into a garment; woven fabric."
+        ],
+        [
+          "n",
+          "The elements, constituents or substance of which something physical or non-physical composed of or can be made of."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "obviously": {
+      "word": "obviously",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "In an obvious or clearly apparent manner."
+        ],
+        [
+          "adv",
+          "(colloquial) Used as a filler word, or to introduce information even when not obvious."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "parties": {
+      "word": "parties",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(law) A person or group of people constituting one side in a legal proceeding, such as in a legal action or a contract."
+        ],
+        [
+          "n",
+          "(dated, slang, vulgar or humorous) A person; an individual."
+        ],
+        [
+          "n",
+          "With to: someone who takes part in an action or affair; an accessory."
+        ],
+        [
+          "n",
+          "(politics) A political group considered as a formal whole, usually organized on a national basis, which contests elections and aims to form or take part in a government; a political party."
+        ],
+        [
+          "n",
+          "(with the and capital initial) The Communist Party, especially as the sole political party of a communist state."
+        ],
+        [
+          "n",
+          "(roleplaying games, online gaming) Active player characters organized into a single group."
+        ],
+        [
+          "n",
+          "(video games) A group of characters controlled by the player."
+        ],
+        [
+          "n",
+          "(military) A detachment of troops selected for a particular service or duty."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "propaganda": {
+      "word": "propaganda",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(as a neutral word dated) Agitation, publicity, public communication aimed at influencing an audience and furthering an agenda."
+        ],
+        [
+          "n",
+          "(derogatory) Such communication specifically when it is biased, misleading, or provoking mainly emotional responses."
+        ],
+        [
+          "n",
+          "(religion, historical) The propagation of the faith by the Catholic Church by means of missionary work etc."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "slop": {
+      "word": "slop",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(South Africa, chiefly in the plural) A flip-flop."
+        ],
+        [
+          "n",
+          "(uncountable) Semi-solid-like substance; goo, paste, mud, pulp."
+        ],
+        [
+          "n",
+          "(sometimes in the plural) Scraps used as food for animals, especially pigs or hogs."
+        ],
+        [
+          "n",
+          "(chiefly in the plural) Inferior, weak drink or semi-liquid food."
+        ],
+        [
+          "n",
+          "(dated) Human urine or excrement."
+        ],
+        [
+          "n",
+          "(sometimes in the plural) Domestic wastewater."
+        ],
+        [
+          "n",
+          "Liquid carelessly spilled upon a surface; a soiled spot."
+        ],
+        [
+          "n",
+          "(slang) Fellatio."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "slopaganda": {
+      "word": "slopaganda",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(as a neutral word dated) Agitation, publicity, public communication aimed at influencing an audience and furthering an agenda."
+        ],
+        [
+          "n",
+          "(derogatory) Such communication specifically when it is biased, misleading, or provoking mainly emotional responses."
+        ],
+        [
+          "n",
+          "(religion, historical) The propagation of the faith by the Catholic Church by means of missionary work etc."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sharing": {
+      "word": "sharing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The act by which something is shared."
+        ],
+        [
+          "n",
+          "Something shared; a point in common."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "term": {
+      "word": "term",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "That which limits the extent of anything; limit, extremity, bound, boundary, terminus."
+        ],
+        [
+          "n",
+          "A chronological limitation or restriction, a limited timespan."
+        ],
+        [
+          "n",
+          "Any of the binding conditions or promises in a legal contract."
+        ],
+        [
+          "n",
+          "Specifically, the conditions in a legal contract that specify the price and also how and when payment must be made."
+        ],
+        [
+          "n",
+          "A word or phrase (e.g., noun phrase, verb phrase, open compound), especially one from a specialised area of knowledge; a name for a concept."
+        ],
+        [
+          "n",
+          "Relations among people."
+        ],
+        [
+          "n",
+          "Part of a year, especially one of the divisions of an academic year."
+        ],
+        [
+          "n",
+          "Duration of officeholding, or its limit; period in office of fixed length."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "truthful": {
+      "word": "truthful",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Honest, and always telling the truth."
+        ],
+        [
+          "adj",
+          "Accurately depicting what is real."
         ]
       ],
       "sentences": [],
