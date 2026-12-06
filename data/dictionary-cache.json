@@ -1,7 +1,7 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3605,
-  "failed": 22,
+  "count": 3638,
+  "failed": 23,
   "words": {
     "ability": {
       "word": "ability",
@@ -121824,6 +121824,984 @@
         [
           "adj",
           "Accurately depicting what is real."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "attracted": {
+      "word": "attracted",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "drawn towards"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "chose": {
+      "word": "chose",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(law) A thing; personal property."
+        ],
+        [
+          "n",
+          "(management) Acronym of confidence, hope, optimism, subjective well-being, and emotional intelligence. [Self-assurance.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "culturally": {
+      "word": "culturally",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "Related to culture."
+        ],
+        [
+          "adv",
+          "In a cultural way."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "considering": {
+      "word": "considering",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "(informal) Given the circumstances; all in all; all things considered."
+        ],
+        [
+          "n",
+          "Consideration."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "contemplating": {
+      "word": "contemplating",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To look at on all sides or in all its aspects; to view or consider with continued attention; to regard with deliberate care; to meditate on; to study, ponder, or consider."
+        ],
+        [
+          "v",
+          "To consider as a possibility."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "eastern": {
+      "word": "eastern",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of, facing, situated in, or related to the east."
+        ],
+        [
+          "adj",
+          "(of a wind) Blowing from the east; easterly."
+        ],
+        [
+          "adj",
+          "(loosely) Oriental."
+        ],
+        [
+          "adj",
+          "Of a region designated as the East by convention or from the perspective of the speaker or author."
+        ],
+        [
+          "adj",
+          "Eastern Orthodox."
+        ],
+        [
+          "adj",
+          "Of the Christian churches originating in the church of the Eastern Roman Empire."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "fees": {
+      "word": "fees",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A surname from German."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "first-choice": {
+      "word": "first-choice",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The most suitable and most optimal choice."
+        ],
+        [
+          "n",
+          "The one with the highest ranking."
+        ],
+        [
+          "n",
+          "The prime cut."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "hub": {
+      "word": "hub",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A point where many routes meet and traffic is distributed, dispensed, or diverted."
+        ],
+        [
+          "n",
+          "A central facility providing a range of related services, such as a medical hub or an educational hub."
+        ],
+        [
+          "n",
+          "(networking) A computer networking device connecting several Ethernet ports. See switch."
+        ],
+        [
+          "n",
+          "The central part, usually cylindrical, of a wheel; the nave."
+        ],
+        [
+          "n",
+          "(video games) An area in a video game from which individual levels are accessed."
+        ],
+        [
+          "n",
+          "A male weasel; a buck; a dog; a jack."
+        ],
+        [
+          "n",
+          "(surveying) A stake with a nail in it, used to mark a temporary point."
+        ],
+        [
+          "n",
+          "(US) A rough protuberance or projecting obstruction."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "ivor": {
+      "word": "ivor",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A male given name from Old Norse."
+        ],
+        [
+          "n",
+          "A town in Virginia."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "interest": {
+      "word": "interest",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) A great attention and concern from someone or something; intellectual curiosity."
+        ],
+        [
+          "n",
+          "(countable) An involvement, claim, right, share, stake in or link with a financial, business, or other undertaking or endeavor."
+        ],
+        [
+          "n",
+          "(countable) Something which, or someone whom, one is interested in."
+        ],
+        [
+          "n",
+          "(uncountable) Attention that is given to or received from someone or something."
+        ],
+        [
+          "n",
+          "(uncountable) Condition or quality of exciting concern or being of importance."
+        ],
+        [
+          "n",
+          "(uncountable, finance) The price paid for obtaining, or price received for providing, money or goods in a credit transaction, calculated as a fraction of the amount or value of what was borrowed."
+        ],
+        [
+          "n",
+          "(uncountable, finance) Any excess over and above an exact equivalent"
+        ],
+        [
+          "n",
+          "(often in the plural) The persons and companies interested in any particular business or measure, taken collectively."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "importance": {
+      "word": "importance",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The quality or condition of being important or worthy of note."
+        ],
+        [
+          "n",
+          "significance or prominence."
+        ],
+        [
+          "n",
+          "Something of importance."
+        ],
+        [
+          "n",
+          "personal status or standing."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "learn": {
+      "word": "learn",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To acquire, or attempt to acquire knowledge or an ability to do something."
+        ],
+        [
+          "v",
+          "To attend a course or other educational activity."
+        ],
+        [
+          "v",
+          "To come to know; to become informed of; to find out."
+        ],
+        [
+          "v",
+          "To study."
+        ],
+        [
+          "v",
+          "To gain knowledge from a bad experience so as to improve."
+        ],
+        [
+          "n",
+          "The act of learning something."
+        ],
+        [
+          "v",
+          "(now only in non-standard speech and dialects) To teach."
+        ],
+        [
+          "n",
+          "A surname from Scottish Gaelic."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "learnt": {
+      "word": "learnt",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To acquire, or attempt to acquire knowledge or an ability to do something."
+        ],
+        [
+          "v",
+          "To attend a course or other educational activity."
+        ],
+        [
+          "v",
+          "To come to know; to become informed of; to find out."
+        ],
+        [
+          "v",
+          "To study."
+        ],
+        [
+          "v",
+          "To gain knowledge from a bad experience so as to improve."
+        ],
+        [
+          "v",
+          "(now only in non-standard speech and dialects) To teach."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "list": {
+      "word": "list",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A strip of fabric, especially from the edge of a piece of cloth."
+        ],
+        [
+          "n",
+          "Material used for cloth selvage."
+        ],
+        [
+          "n",
+          "A register or roll of paper consisting of a compilation or enumeration of a set of possible items; the compilation or enumeration itself."
+        ],
+        [
+          "n",
+          "(computing, programming) A codified representation of a list used to store data or in processing; especially, in the Lisp programming language, a data structure consisting of a sequence of zero or more items."
+        ],
+        [
+          "n",
+          "(architecture) A little square moulding; a fillet or listel."
+        ],
+        [
+          "n",
+          "(carpentry) A narrow strip of wood, especially sapwood, cut from the edge of a board or plank."
+        ],
+        [
+          "n",
+          "(ropemaking) A piece of woollen cloth with which the yarns are grasped by a worker."
+        ],
+        [
+          "n",
+          "(tin-plate manufacture) The first thin coating of tin; a wire-like rim of tin left on an edge of the plate after it is coated."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "migration": {
+      "word": "migration",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An instance of moving to live in another place for a while."
+        ],
+        [
+          "n",
+          "Seasonal moving of animals, as mammals, birds or fish, especially between breeding and non-breeding areas."
+        ],
+        [
+          "n",
+          "Movement in general."
+        ],
+        [
+          "n",
+          "(computing) Instance of changing a platform from an environment to another one."
+        ],
+        [
+          "n",
+          "(biochemistry) The movement of cells in particular directions to specific locations."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "nigeria": {
+      "word": "nigeria",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A country in West Africa, south of the country of Niger. Official name: Federal Republic of Nigeria. Capital: Abuja. Largest city: Lagos. Currency: naira (₦)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "opting": {
+      "word": "opting",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(intransitive) To choose; select."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "opportunities": {
+      "word": "opportunities",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A chance for advancement, progress or profit."
+        ],
+        [
+          "n",
+          "A favorable circumstance or occasion."
+        ],
+        [
+          "n",
+          "(nonstandard, Euro-English) Opportuneness."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "opportunity": {
+      "word": "opportunity",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A chance for advancement, progress or profit."
+        ],
+        [
+          "n",
+          "A favorable circumstance or occasion."
+        ],
+        [
+          "n",
+          "(nonstandard, Euro-English) Opportuneness."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "overtake": {
+      "word": "overtake",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To pass a slower moving object or entity (on the side closest to oncoming traffic)."
+        ],
+        [
+          "v",
+          "(transitive) To become greater than something else in quantity, worth, etc."
+        ],
+        [
+          "n",
+          "An act of overtaking; an overtaking maneuver."
+        ],
+        [
+          "v",
+          "To take by surprise; surprise and overcome; carry away."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "percentage": {
+      "word": "percentage",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The amount, number or rate of something, regarded as part of a total of 100; a part of a whole."
+        ],
+        [
+          "n",
+          "A share of the sales, profits, gross margin or similar."
+        ],
+        [
+          "n",
+          "(informal) Benefit or advantage."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "permanent": {
+      "word": "permanent",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Lasting for an indefinitely long time."
+        ],
+        [
+          "adj",
+          "Without end, eternal."
+        ],
+        [
+          "n",
+          "A chemical hair treatment imparting or removing curliness, whose effects typically last for a period of weeks; a perm."
+        ],
+        [
+          "n",
+          "(collectible card games) A card whose effects persist beyond the turn on which it is played."
+        ],
+        [
+          "n",
+          "(linear algebra, combinatorics) Given an n×n matrix a_ij,, the sum over all permutations π, of ∏ᵢ₌₁ⁿa_iπ(i)."
+        ],
+        [
+          "v",
+          "(transitive, dated) To perm (the hair)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "ranked": {
+      "word": "ranked",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "That has been arranged or organized in ranks or by rank."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "ranking": {
+      "word": "ranking",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One’s relative placement in a list."
+        ],
+        [
+          "adj",
+          "(in combination) Having a specified rank."
+        ],
+        [
+          "adj",
+          "Superior in rank."
+        ],
+        [
+          "adj",
+          "Prominent or outstanding."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "respondent": {
+      "word": "respondent",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One who responds; one who replies."
+        ],
+        [
+          "n",
+          "A person replying to a questionnaire."
+        ],
+        [
+          "n",
+          "(law) A defendant, especially in a case instituted by a petition or in appellate and divorce proceedings."
+        ],
+        [
+          "adj",
+          "Disposed or expected to respond; answering; according; corresponding."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "scholarship": {
+      "word": "scholarship",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A grant-in-aid to a student."
+        ],
+        [
+          "n",
+          "The character or qualities of a scholar."
+        ],
+        [
+          "n",
+          "The activity, methods or attainments of a scholar."
+        ],
+        [
+          "n",
+          "(uncountable) The sum of knowledge accrued by scholars; the realm of refined learning."
+        ],
+        [
+          "v",
+          "(intransitive) To attend an institution on a scholarship."
+        ],
+        [
+          "v",
+          "(transitive) To grant a scholarship to."
+        ],
+        [
+          "n",
+          "(Australia, dated) The first year of high school, often accompanied by exams that needed to be passed before advancement to the higher grades."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "scholarships": {
+      "word": "scholarships",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A grant-in-aid to a student."
+        ],
+        [
+          "n",
+          "The character or qualities of a scholar."
+        ],
+        [
+          "n",
+          "The activity, methods or attainments of a scholar."
+        ],
+        [
+          "n",
+          "(uncountable) The sum of knowledge accrued by scholars; the realm of refined learning."
+        ],
+        [
+          "n",
+          "(Australia, dated) The first year of high school, often accompanied by exams that needed to be passed before advancement to the higher grades."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sixteen": {
+      "word": "sixteen",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "the cardinal number that is the sum of fifteen and one"
+        ],
+        [
+          "adj",
+          "being one more than fifteen"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sought-after": {
+      "word": "sought-after",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Popular, desired, in demand."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sylvia": {
+      "word": "sylvia",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A female given name from Latin, a popular spelling variant of Silvia."
+        ],
+        [
+          "n",
+          "A minor city in Reno County, Kansas, United States."
+        ],
+        [
+          "n",
+          "(astronomy) 87 Sylvia, a main belt asteroid; named for Rhea Silvia, mother of Romulus and Remus."
+        ],
+        [
+          "n",
+          "(Roman mythology) Short for Princess Rhea Silvia, the mother of Romulus and Remus, founders of Rome."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "tuition": {
+      "word": "tuition",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(Canada, US, Philippines) A sum of money paid for instruction (such as in a private school, boarding school, university, or college)."
+        ],
+        [
+          "n",
+          "(Ireland, UK) The training or instruction provided by a teacher or tutor."
+        ],
+        [
+          "n",
+          "(India, Malaysia, Singapore, Australia) Paid private classes taken outside of formal education; tutoring. (also used attributively)"
+        ],
+        [
+          "n",
+          "(archaic) Care, guardianship."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "translator": {
+      "word": "translator",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A person or thing that translates meaning from one language into another, particularly"
+        ],
+        [
+          "n",
+          "A person or thing that translates various forms of text."
+        ],
+        [
+          "n",
+          "(inexact, sometimes proscribed) Synonym of interpreter, a person or thing that immediately interprets direct speech."
+        ],
+        [
+          "n",
+          "(computing) A program that converts commands from one computer language into another."
+        ],
+        [
+          "n",
+          "(chiefly US) A relay station that retransmits incoming television signals after automatically adjusting their frequency to avoid interference."
+        ],
+        [
+          "n",
+          "(chiefly obsolete) Synonym of carrier, a person who transports something, now particularly (Roman Catholicism, rare) holy relics."
+        ],
+        [
+          "n",
+          "(historical) Synonym of repairer, particularly of leather or cloth goods."
+        ],
+        [
+          "n",
+          "(historical, slang) A used and repaired shoe, boot, or other item of clothing."
         ]
       ],
       "sentences": [],

@@ -6,6 +6,20 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261207-african-youth-survey.html",
+      "title": "Young Africans choosing to study and work in China",
+      "url": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html",
+      "date": "7th December",
+      "dateIso": "2026-12-07",
+      "kind": "Harder",
+      "summary": "Young Africans choosing to study and work in China 7th December - \"Harder\"",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html"
+      }
+    },
+    {
       "id": "2612/261203-slopaganda.html",
       "title": "Oxford Word of the Year 2026 is 'slopaganda'",
       "url": "https://breakingnewsenglish.com/2612/261203-slopaganda.html",
@@ -201,7 +215,7 @@
       "date": "19th October",
       "dateIso": "2026-10-19",
       "kind": "Harder",
-      "summary": "One billion meals thrown away every day 19th October - \"Harder\"",
+      "summary": "One billion meals thrown away every day",
       "availableLevels": {
         "4": "https://breakingnewsenglish.com/2610/261019-food-waste-4.html",
         "5": "https://breakingnewsenglish.com/2610/261019-food-waste-5.html",
@@ -715,101 +729,9 @@
         "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
         "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
       }
-    },
-    {
-      "id": "2606/260615-trillionaire-elon-musk.html",
-      "title": "Elon Musk becomes world's first trillionaire",
-      "url": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html",
-      "date": "15th June",
-      "dateIso": "2026-06-15",
-      "kind": "Harder",
-      "summary": "Elon Musk becomes world's first trillionaire",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html": {
-      "id": "2606/260615-trillionaire-elon-musk.html",
-      "title": "Elon Musk becomes world's first trillionaire",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 4 · B1-B2",
-      "levelBand": "B1-B2",
-      "resolvedLevel": 4,
-      "requestedLevel": 4,
-      "fallback": false,
-      "minutes": 1,
-      "words": 161,
-      "published": "15th June",
-      "summary": "Elon Musk becomes world's first trillionaire",
-      "paragraphs": [
-        "Elon Musk is the world's first trillionaire. The initial public offering (IPO) of SpaceX added nearly $870 billion to his wealth. He has also amassed a fortune from Tesla, X, and other companies. Mr Musk is worth more than the world's next four richest people combined. Most of his wealth is tied up in stocks, rather than in cash. SpaceX's IPO was the largest in history. It raised $75 billion. It beat the previous record of $29.4 billion set by the oil company Aramco.",
-        "Elon Musk made his initial fortune with PayPal. He used money from this to start SpaceX in 2002. SpaceX now dominates the space travel industry. It launched more than half of all rockets last year. It also has 10,000 satellites in orbit. Musk's hope is to \"make life multiplanetary\". At the IPO, he said he wanted to take anyone who wanted to go, to the Moon or Mars \"and ultimately beyond\". He said: \"Not just a few astronauts, I mean literally you.\""
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html": {
-      "id": "2606/260615-trillionaire-elon-musk.html",
-      "title": "Elon Musk becomes world's first trillionaire",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 5 · B2-C1",
-      "levelBand": "B2-C1",
-      "resolvedLevel": 5,
-      "requestedLevel": 5,
-      "fallback": false,
-      "minutes": 2,
-      "words": 196,
-      "published": "15th June",
-      "summary": "Elon Musk becomes world's first trillionaire",
-      "paragraphs": [
-        "Elon Musk is the world's first ever trillionaire after the initial public offering (IPO) of SpaceX. The IPO added nearly $870 billion to his wealth. In addition, he has also amassed $290 billion from Tesla. He also has eye-watering equity in X and other companies. Mr Musk is now worth more than the world's next four richest people combined. Most of Musk's incredible wealth is tied up in stocks across his business ventures, rather than in cash. SpaceX's IPO was the largest in history. It raised $75 billion. It beat the previous record of $29.4 billion set by the oil company Aramco in 2019.",
-        "Entrepreneur Elon Musk made his initial fortune by helping to create PayPal. He used money from this to start SpaceX in 2002, and invest in Tesla. SpaceX now dominates the space travel industry. It accounted for more than half of all rocket launches last year. It also has 10,000 Starlink satellites in orbit. Musk's hope is to \"make life multiplanetary\". At the IPO, he said: \"Whoever you are watching this, SpaceX wants to be able to take you to the Moon, take you to Mars, and ultimately beyond.\" He added: \"Not just a few astronauts, I mean literally you.\""
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html": {
-      "id": "2606/260615-trillionaire-elon-musk.html",
-      "title": "Elon Musk becomes world's first trillionaire",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 6 · C1-C2",
-      "levelBand": "C1-C2",
-      "resolvedLevel": 6,
-      "requestedLevel": 6,
-      "fallback": false,
-      "minutes": 2,
-      "words": 228,
-      "published": "15th June",
-      "summary": "Elon Musk becomes world's first trillionaire",
-      "paragraphs": [
-        "Elon Musk has become the world's first ever trillionaire following the initial public offering (IPO) of his rocket company SpaceX. The IPO on Wall Street added nearly $870 billion to Mr Musk's wealth. He has amassed almost $290 billion from Tesla. He also has eye-watering equity in X, Neuralink, and the Boring Company. Musk is now worth more than the world's next four richest individuals combined. The bulk of Musk's unfathomable wealth is tied up in stock holdings across these business ventures, rather than in cash. SpaceX's IPO was the largest in history, raising $75 billion. It surpassed the previous record of $29.4 billion set by the oil company Aramco in 2019.",
-        "Elon Musk is a super-entrepreneur. He made his initial fortune by helping to create PayPal. That netted him about $176 million, which he used to start SpaceX in 2002, and invest in Tesla. SpaceX pioneered the reuse of rocket boosters and now dominates the space travel industry. It accounted for more than half of all rocket launches last year. The company also has 10,000 Starlink satellites in orbit. Musk's aspiration is to \"make life multiplanetary\". He wants anyone to be able to travel to space. At the IPO, he said: \"Whoever you are watching this, SpaceX wants to be able to take you to the Moon, take you to Mars, and ultimately beyond.\" He added: \"Not just a few astronauts, I mean literally you.\""
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260615-trillionaire-elon-musk.html"
-      }
-    },
     "https://breakingnewsenglish.com/2606/260618-google-earth-0.html": {
       "id": "2606/260618-google-earth.html",
       "title": "Google releases free 'Google Earth' flight simulator",
@@ -4093,7 +4015,7 @@
       "minutes": 1,
       "words": 139,
       "published": "19th October",
-      "summary": "One billion meals thrown away every day 19th October - \"Harder\"",
+      "summary": "One billion meals thrown away every day",
       "paragraphs": [
         "A billion meals are thrown away every day, despite millions of people starving. The UN has reported that households are responsible for 60 per cent of food waste. Restaurants and food services waste 28 per cent and shops waste 12 per cent. The Maldives wastes the most, at around 260 kg per person annually. Food waste accounts for 10 per cent of greenhouse gas emissions. Rotting food in landfills releases dangerous gases like methane.",
         "People, businesses and governments can all reduce food waste. People can plan meals, prepare shopping lists, and purchase only what they need. They can store food correctly, freeze surplus food, and turn leftovers into new dishes. Restaurants and supermarkets can donate surplus food to people in need. The UN said wasted food should be put to better use. Reducing waste would save money, improve food security and help climate change."
@@ -4119,7 +4041,7 @@
       "minutes": 2,
       "words": 176,
       "published": "19th October",
-      "summary": "One billion meals thrown away every day 19th October - \"Harder\"",
+      "summary": "One billion meals thrown away every day",
       "paragraphs": [
         "Over a billion meals are thrown away every day, despite famines and people starving. The United Nations recently reported that households are responsible for 60 per cent of food waste. Restaurants and food services waste 28 per cent and shops waste 12 per cent. The Maldives has the highest household food waste per person, at around 260 kilograms annually. Globally, food waste accounts for 8 to 10 per cent of greenhouse gas emissions. As trashed food decomposes in landfills, it releases dangerous greenhouse gases like methane. This accelerates global warming.",
         "People, businesses and governments can take steps to reduce food waste. People should plan meals, prepare shopping lists, and purchase only what they need. They should store food correctly and freeze surplus portions. They should also turn leftovers into new dishes. Restaurants and supermarkets also have a big part to play in reducing food loss. They can donate surplus food to people in need. The UN said: \"Every meal rescued, shared or never wasted is food put to better use.\" Reducing waste would save money, improve food security and help climate change."
@@ -4145,7 +4067,7 @@
       "minutes": 2,
       "words": 210,
       "published": "19th October",
-      "summary": "One billion meals thrown away every day 19th October - \"Harder\"",
+      "summary": "One billion meals thrown away every day",
       "paragraphs": [
         "More than one billion meals are thrown away worldwide every day, despite famine and millions of people starving. The United Nations Environment Programme (UNEP) recently reported that households are responsible for 60 per cent of food waste, followed by restaurants and food services at 28 per cent, and shops at 12 per cent. The Maldives has the highest estimated household food waste per person, at around 260 kilograms annually. Syria, Seychelles, Mexico and Tunisia also recorded high levels. Globally, food waste accounts for 8 to 10 per cent of greenhouse gas emissions. As discarded food decomposes in landfills, it releases the dangerous greenhouse gas methane, which accelerates global warming.",
         "Individuals, businesses and governments can all take practical steps to reduce food waste. People should plan meals, prepare shopping lists, and purchase only what they need. We should store ingredients correctly and freeze surplus portions. We should also turn leftovers into new dishes and compost inedible waste. Restaurants and supermarkets also have a huge part to play in reducing food loss. They can donate surplus food to communities in need. Martin Krause, Director of the Climate Change Division at UNEP, said: \"Every meal rescued, shared or never wasted is food put to better use.\" Reducing waste would save money, improve food security and help curb climate change."
@@ -5380,6 +5302,84 @@
         "1": "https://breakingnewsenglish.com/2612/261203-slopaganda-1.html",
         "2": "https://breakingnewsenglish.com/2612/261203-slopaganda-2.html",
         "3": "https://breakingnewsenglish.com/2612/261203-slopaganda.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html": {
+      "id": "2612/261207-african-youth-survey.html",
+      "title": "Young Africans choosing to study and work in China",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 4 · B1-B2",
+      "levelBand": "B1-B2",
+      "resolvedLevel": 4,
+      "requestedLevel": 4,
+      "fallback": false,
+      "minutes": 1,
+      "words": 138,
+      "published": "7th December",
+      "summary": "Young Africans choosing to study and work in China 7th December - \"Harder\"",
+      "paragraphs": [
+        "More young Africans are going to study and work in China. The African Youth Survey 2026 questioned 4,901 young people across Africa. Sixteen per cent of those wanting to leave Africa chose China as their first-choice destination. This was up three percentage points since 2024. China was third on the list. The USA was the most popular choice and Western Europe was second. Should the survey trend continue, China may overtake Western Europe.",
+        "China has become an important hub for work and education. People are attracted by its universities, jobs, tuition fees, and scholarships. Its workplace culture attracts people worldwide. A survey spokesperson said China was becoming \"culturally more accessible\". One woman from Nigeria said she learnt Chinese to be a translator and do business in China. Most survey participants viewed migration as a temporary thing rather than a permanent move."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html": {
+      "id": "2612/261207-african-youth-survey.html",
+      "title": "Young Africans choosing to study and work in China",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 5 · B2-C1",
+      "levelBand": "B2-C1",
+      "resolvedLevel": 5,
+      "requestedLevel": 5,
+      "fallback": false,
+      "minutes": 2,
+      "words": 176,
+      "published": "7th December",
+      "summary": "Young Africans choosing to study and work in China 7th December - \"Harder\"",
+      "paragraphs": [
+        "A survey has revealed that more young Africans are going to study and work in China. The African Youth Survey 2026 questioned 4,901 young people across 16 African countries. It found that 16 per cent of those considering leaving Africa chose China as their preferred destination. This was up three percentage points since 2024. China was third on the list, ranking ahead of Eastern Europe, Russia and India. The USA was the most popular choice and Western Europe was second. Should the survey trend continue, China may overtake Western Europe as a sought-after location.",
+        "The growing interest in China reflects the country's importance as a hub for work and education. People are attracted by its universities, employment opportunities, tuition fees, and scholarships. China's workplace culture is now a magnet for people worldwide. A survey spokesperson said China was becoming \"culturally more accessible\". One survey respondent from Nigeria said: \"I decided to learn Chinese because I want to be a translator and also to do business in China.\" Most survey participants viewed migration as a temporary opportunity rather than a permanent move."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html": {
+      "id": "2612/261207-african-youth-survey.html",
+      "title": "Young Africans choosing to study and work in China",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 6 · C1-C2",
+      "levelBand": "C1-C2",
+      "resolvedLevel": 6,
+      "requestedLevel": 6,
+      "fallback": false,
+      "minutes": 2,
+      "words": 203,
+      "published": "7th December",
+      "summary": "Young Africans choosing to study and work in China 7th December - \"Harder\"",
+      "paragraphs": [
+        "A new survey has revealed that more and more young Africans are opting to study and work in China. The African Youth Survey 2026 questioned 4,901 people aged between 18 and 24 across 16 African countries. It discovered that 16 per cent of those contemplating leaving Africa chose China as their preferred destination. This was a rise of three percentage points since 2024. China was third on the list and ranked ahead of Eastern Europe, Russia and India. The USA was the most popular choice, with 45 per cent. Western Europe was second on the list of desired destinations. Should the survey trend continue, China will soon overtake Western Europe as a sought-after location.",
+        "The growing interest in China reflects the country's increasing importance as a hub for work and education. Young Africans are attracted by its universities, employment opportunities, affordable tuition fees, and scholarship programmes. China's workplace culture is becoming a magnet for people worldwide. Survey spokesperson Ivor Ichikowitz said China was becoming \"culturally more accessible\". One survey respondent, Sylvia Okunamiri, 21, from Nigeria, said: \"I decided to learn Chinese because I want to be a translator and also to do business in China.\" The survey said that most participants viewed migration as a temporary opportunity rather than a permanent move."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html"
       }
     }
   }
