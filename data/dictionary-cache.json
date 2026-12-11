@@ -1,6 +1,6 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3638,
+  "count": 3662,
   "failed": 23,
   "words": {
     "ability": {
@@ -122802,6 +122802,850 @@
         [
           "n",
           "(historical, slang) A used and repaired shoe, boot, or other item of clothing."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "advance": {
+      "word": "advance",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To help the progress of (something); to further."
+        ],
+        [
+          "v",
+          "To move forward in space or time."
+        ],
+        [
+          "v",
+          "To move or push (something) forwards, especially forcefully."
+        ],
+        [
+          "v",
+          "To make (something) happen at an earlier time or date; to bring forward, to hasten."
+        ],
+        [
+          "v",
+          "(intransitive) To make progress; to do well, to succeed."
+        ],
+        [
+          "v",
+          "(intransitive) To move forward in time; to progress towards completion."
+        ],
+        [
+          "v",
+          "To raise (someone) in rank or office; to prefer, to promote."
+        ],
+        [
+          "v",
+          "To promote or advantage."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "der": {
+      "word": "der",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A nickname for Derek, Derrick, etc."
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "adv",
+          "Nonstandard form of there. [(location) In or at a place or location (stated, implied or otherwise indicated) that is perceived to be away from, or at a relative distance from, the speaker (compare here).]"
+        ],
+        [
+          "n",
+          "Nonstandard form of there. [That place (previously mentioned or otherwise implied).]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "billionaire": {
+      "word": "billionaire",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Somebody whose wealth is at least one billion (10⁹) currency units."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "define": {
+      "word": "define",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To state the meaning of a word, phrase, sign, or symbol."
+        ],
+        [
+          "v",
+          "To express the essential nature of something."
+        ],
+        [
+          "v",
+          "To determine with precision; to mark out with distinctness; to ascertain or exhibit clearly."
+        ],
+        [
+          "v",
+          "To describe, explain, or make definite and clear; used to request the listener or other person to elaborate or explain more clearly his or her intended meaning of a word or expression."
+        ],
+        [
+          "v",
+          "To demark sharply the outlines or limits of an area or concept."
+        ],
+        [
+          "v",
+          "(mathematics) To establish the referent of a term or notation."
+        ],
+        [
+          "n",
+          "(programming) A kind of macro in source code that replaces one text string with another wherever it occurs."
+        ],
+        [
+          "v",
+          "(obsolete) To settle, decide (an argument etc.)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "election": {
+      "word": "election",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A process of choosing a leader, members of parliament, councillors, or other representatives by popular vote."
+        ],
+        [
+          "n",
+          "The choice of a leader or representative by popular vote."
+        ],
+        [
+          "n",
+          "An option that is selected."
+        ],
+        [
+          "n",
+          "(theology) In Calvinism, God's predestination of saints including all of the elect."
+        ],
+        [
+          "n",
+          "(archaic) Any conscious choice."
+        ],
+        [
+          "n",
+          "(obsolete) Those who are elected."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "entertainer": {
+      "word": "entertainer",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A person who entertains others, esp. as a profession, as a singer, actor, presenter, dancer, musician, magician, comedian, etc."
+        ],
+        [
+          "n",
+          "Someone who puts on a show for the entertainment or enjoyment of others."
+        ],
+        [
+          "n",
+          "One who accommodates guests."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "female": {
+      "word": "female",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Belonging to the sex which typically produces eggs (ova), or to the gender which is typically associated with it."
+        ],
+        [
+          "adj",
+          "Characteristic of this sex/gender. (Compare feminine, womanly.)"
+        ],
+        [
+          "n",
+          "One of the female (feminine) sex or gender."
+        ],
+        [
+          "n",
+          "An animal of the sex that produces eggs."
+        ],
+        [
+          "n",
+          "(sometimes proscribed) A human of feminine gender; a girl or woman."
+        ],
+        [
+          "adj",
+          "Tending to lead to or regulate the development of sexual characteristics typical of this sex."
+        ],
+        [
+          "n",
+          "(botany) A plant which produces only that kind of reproductive organ capable of developing into fruit after impregnation or fertilization; a pistillate plant."
+        ],
+        [
+          "adj",
+          "(figuratively) Having an internal socket, as in a connector or pipe fitting."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "forbes": {
+      "word": "forbes",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A ghost town in California."
+        ],
+        [
+          "n",
+          "A town and local government area (Forbes Shire) in central-west New South Wales, Australia."
+        ],
+        [
+          "n",
+          "A township and village in Holt County, Missouri, named after John Murray Forbes."
+        ],
+        [
+          "n",
+          "A minor city in Dickey County, North Dakota, United States."
+        ],
+        [
+          "n",
+          "A neighbourhood of Ottawa, Ontario, Canada."
+        ],
+        [
+          "n",
+          "A surname from Scottish Gaelic."
+        ],
+        [
+          "n",
+          "A unisex given name from Scottish Gaelic."
+        ],
+        [
+          "n",
+          "A locality in the Shire of Mitchell, central Victoria, Australia."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "giorgia": {
+      "word": "giorgia",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "Giorgia Todrani (born 26 April 1971), best known as simply Giorgia, is an Italian singer and songwriter."
+        ],
+        [
+          "N",
+          "the Italian cognate of the female name Georgia."
+        ],
+        [
+          "N",
+          "a monotypic moth genus of the family Crambidae described by John Frederick Gates Clarke in 1965."
+        ],
+        [
+          "N",
+          "the first album by Italian singer Giorgia, released in 1994."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "grow": {
+      "word": "grow",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(ergative) To become larger, to increase in magnitude."
+        ],
+        [
+          "v",
+          "(transitive) To cause or allow something to become bigger, especially to cultivate plants."
+        ],
+        [
+          "v",
+          "(intransitive) To develop, to mature."
+        ],
+        [
+          "v",
+          "(ergative, of plants) To undergo growth; to be present (somewhere)"
+        ],
+        [
+          "v",
+          "(intransitive) To appear or sprout."
+        ],
+        [
+          "v",
+          "(copulative) To assume a condition or quality over time."
+        ],
+        [
+          "v",
+          "(intransitive, obsolete) To become attached or fixed; to adhere."
+        ],
+        [
+          "n",
+          "A surname."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "highest-ranked": {
+      "word": "highest-ranked",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "the fourth studio album by Ghanaian rapper Sarkodie."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "leyen": {
+      "word": "leyen",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "eleven"
+        ],
+        [
+          "n",
+          "A coastal town in Fife council area, Scotland (OS grid ref NO3800)."
+        ],
+        [
+          "n",
+          "A village and civil parish in the East Riding of Yorkshire, England (OS grid ref TA1045)."
+        ],
+        [
+          "n",
+          "A river in Perth and Kinross council area and Fife council area, Scotland, which flows from Loch Leven to the Firth of Forth at the town of Leven."
+        ],
+        [
+          "n",
+          "A short river in Dunbartonshire, Scotland, which flows from Loch Lomond to the Firth of Clyde."
+        ],
+        [
+          "n",
+          "A short river in Cumbria, England, which flows from Lake Windermere to Morecambe Bay on the Irish Sea."
+        ],
+        [
+          "n",
+          "A river in North Yorkshire, England, which flows into the River Tees."
+        ],
+        [
+          "n",
+          "A Scottish earldom."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "meloni": {
+      "word": "meloni",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A surname."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "moira": {
+      "word": "moira",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A female given name from Irish."
+        ],
+        [
+          "n",
+          "(Greek mythology) The personification of fate, especially as Clotho, Lachesis and Atropos."
+        ],
+        [
+          "n",
+          "A village in County Down, Northern Ireland (Irish grid ref J 1460)."
+        ],
+        [
+          "n",
+          "A village in Ashby Woulds parish, North West Leicestershire district, Leicestershire, England, named after the earldom of Moira in Northern Ireland (OS grid ref SK3115)."
+        ],
+        [
+          "n",
+          "A local government area in northern Victoria, Australia; in full, the Shire of Moira."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "party": {
+      "word": "party",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(law) A person or group of people constituting one side in a legal proceeding, such as in a legal action or a contract."
+        ],
+        [
+          "n",
+          "(dated, slang, vulgar or humorous) A person; an individual."
+        ],
+        [
+          "n",
+          "With to: someone who takes part in an action or affair; an accessory."
+        ],
+        [
+          "n",
+          "(politics) A political group considered as a formal whole, usually organized on a national basis, which contests elections and aims to form or take part in a government; a political party."
+        ],
+        [
+          "n",
+          "(with the and capital initial) The Communist Party, especially as the sole political party of a communist state."
+        ],
+        [
+          "n",
+          "(roleplaying games, online gaming) Active player characters organized into a single group."
+        ],
+        [
+          "n",
+          "(video games) A group of characters controlled by the player."
+        ],
+        [
+          "n",
+          "(military) A detachment of troops selected for a particular service or duty."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "powerful": {
+      "word": "powerful",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Having, or capable of exerting, power or influence."
+        ],
+        [
+          "adj",
+          "Leading to many or important deductions."
+        ],
+        [
+          "adv",
+          "(dialect, Southern US or archaic) very; extremely"
+        ],
+        [
+          "adj",
+          "(mining) Large; capacious; said of veins of ore."
+        ],
+        [
+          "adj",
+          "(mathematics, not comparable) Being a powerful number."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "swift": {
+      "word": "swift",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Fast; quick; rapid."
+        ],
+        [
+          "adj",
+          "Capable of moving at high speeds."
+        ],
+        [
+          "n",
+          "A small plain-colored bird of the family Apodidae that resembles a swallow and is noted for its rapid flight."
+        ],
+        [
+          "n",
+          "(entomology) Any of various fast-flying hesperiid butterflies."
+        ],
+        [
+          "n",
+          "Any of certain lizards of the genus Sceloporus."
+        ],
+        [
+          "n",
+          "(entomology) A moth of the family Hepialidae, swift moth, ghost moth."
+        ],
+        [
+          "n",
+          "(textiles) A light, collapsible reel used to hold a hank of yarn in order to wind off skeins or balls."
+        ],
+        [
+          "n",
+          "The main cylinder of a carding-machine."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "spokeswoman": {
+      "word": "spokeswoman",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A woman who speaks as the voice of a group of people."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "taylor": {
+      "word": "taylor",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An English and Scottish surname originating as an occupation; variant form Tailor."
+        ],
+        [
+          "n",
+          "A unisex given name transferred from the surname; variant form Tayler."
+        ],
+        [
+          "n",
+          "A suburb of Canberra, Australian Capital Territory, Australia; named for architect Florence Mary Taylor."
+        ],
+        [
+          "n",
+          "A district municipality in Peace River Regional District, British Columbia, Canada; named for trapper Herbert Taylor."
+        ],
+        [
+          "n",
+          "Numerous places in the United States:"
+        ],
+        [
+          "n",
+          "A town in Geneva County and Houston County, Alabama; named for an early settler family."
+        ],
+        [
+          "n",
+          "A town in Navajo County, Arizona; named for John Taylor, 3rd President of the LDS Church."
+        ],
+        [
+          "n",
+          "A minor city in Columbia County, Arkansas."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "ten": {
+      "word": "ten",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A set or group with ten elements."
+        ],
+        [
+          "n",
+          "(countable) A denomination of currency, such as a banknote, with a value of ten units."
+        ],
+        [
+          "n",
+          "(countable, card games) A card in a given suit with a value of ten."
+        ],
+        [
+          "n",
+          "(in the plural) An inexact quantity, typically understood to be between 20 and 100."
+        ],
+        [
+          "n",
+          "(countable, US, slang) A perfect specimen, (particularly) a physically attractive person."
+        ],
+        [
+          "n",
+          "(countable, US, slang) A high level of intensity."
+        ],
+        [
+          "n",
+          "(countable, rowing) The act of rowing ten strokes flat out."
+        ],
+        [
+          "n",
+          "(sports) Abbreviation of Tennessee. [A state of the United States.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "ursula": {
+      "word": "ursula",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A female given name from Latin."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "victory": {
+      "word": "victory",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) The condition or state of having won a battle or competition, or having succeeded in an effort; (countable) an instance of this."
+        ],
+        [
+          "v",
+          "(transitive, obsolete or rare) To defeat or triumph over (someone or something)."
+        ],
+        [
+          "n",
+          "(uncountable, Roman mythology) Synonym of Victoria (“the Roman goddess of victory, the counterpart of the Greek goddess Nike”); also (countable), an artistic depiction of her, chiefly as a winged woman."
+        ],
+        [
+          "n",
+          "(uncountable) The 48th sura (chapter) of the Qur'an."
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "n",
+          "A number of places in the United States:"
+        ],
+        [
+          "n",
+          "A town in Cayuga County, New York."
+        ],
+        [
+          "n",
+          "A village in Saratoga County, New York."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "von": {
+      "word": "von",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "(Hope) the debut studio album by Icelandic post-rock band Sigur Rós, released on 14 June 1997 by Smekkleysa Records."
+        ],
+        [
+          "N",
+          "The term is used in German surnames either as a nobiliary particle indicating a noble patrilineality, or as a simple preposition used by commoners that means or ."
+        ],
+        [
+          "N",
+          "a Germanic-language preposition that approximately means of or from."
+        ],
+        [
+          "N",
+          "an American black metal band formed in 1987 in O'ahu, Hawaii, and later relocating to San Francisco."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "women": {
+      "word": "women",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The fourth sura (chapter) of the Qur'an."
+        ],
+        [
+          "n",
+          "Misspelling of woman. [An adult female human.]"
+        ],
+        [
+          "n",
+          "(sports) Clipping of women's team, used in club names, as in [Club Name] Women."
         ]
       ],
       "sentences": [],

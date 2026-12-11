@@ -6,6 +6,21 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261210-most-powerful-women.html",
+      "title": "Japan's Takaichi tops list of most powerful women",
+      "url": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html",
+      "date": "10th December",
+      "dateIso": "2026-12-10",
+      "kind": "Easier",
+      "summary": "Japan's Takaichi tops list of most powerful women 10th December - \"Easier\"",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html"
+      }
+    },
+    {
       "id": "2612/261207-african-youth-survey.html",
       "title": "Young Africans choosing to study and work in China",
       "url": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html",
@@ -200,7 +215,7 @@
       "date": "22nd October",
       "dateIso": "2026-10-22",
       "kind": "Easier",
-      "summary": "Man sells everything for AI dream \"partner\" 22nd October - \"Easier\"",
+      "summary": "Man sells everything for AI dream \"partner\"",
       "availableLevels": {
         "0": "https://breakingnewsenglish.com/2610/261022-ai-partner-0.html",
         "1": "https://breakingnewsenglish.com/2610/261022-ai-partner-1.html",
@@ -714,132 +729,9 @@
         "5": "https://breakingnewsenglish.com/2606/260622-hydration-breaks-world-cup-5.html",
         "6": "https://breakingnewsenglish.com/2606/260622-hydration-breaks-world-cup.html"
       }
-    },
-    {
-      "id": "2606/260618-google-earth.html",
-      "title": "Google releases free 'Google Earth' flight simulator",
-      "url": "https://breakingnewsenglish.com/2606/260618-google-earth.html",
-      "date": "18th June",
-      "dateIso": "2026-06-18",
-      "kind": "Easier",
-      "summary": "Google releases free 'Google Earth' flight simulator",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2606/260618-google-earth-0.html": {
-      "id": "2606/260618-google-earth.html",
-      "title": "Google releases free 'Google Earth' flight simulator",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 0 · A2",
-      "levelBand": "A2",
-      "resolvedLevel": 0,
-      "requestedLevel": 0,
-      "fallback": false,
-      "minutes": 1,
-      "words": 110,
-      "published": "18th June",
-      "summary": "Google releases free 'Google Earth' flight simulator",
-      "paragraphs": [
-        "Google's flight simulator is now available to everyone. It was first released for desktops in 2007, but people had to download it. Now, it is browser based. There is no need to install anything. You will be able to fly anywhere using Google's maps. People may have problems \"flying near ground level in regions below sea level\".",
-        "To use the flight simulator, you open Google Earth and click on \"Explore Earth\". You then type where you want to fly to in the search bar, click on \"Tools, \"and select \"Flight simulator\" from the drop-down menu. CNET.com said people can \"fly to almost anywhere on Earth and check out various landmarks\"."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260618-google-earth-1.html": {
-      "id": "2606/260618-google-earth.html",
-      "title": "Google releases free 'Google Earth' flight simulator",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 1 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 1,
-      "requestedLevel": 1,
-      "fallback": false,
-      "minutes": 1,
-      "words": 155,
-      "published": "18th June",
-      "summary": "Google releases free 'Google Earth' flight simulator",
-      "paragraphs": [
-        "Google is making its flight simulator available to everyone. It was first released in 2007, but only for desktop versions of Google Earth. People had to download it. The new version is browser-based. There is no need to install anything. Google said: \"The flight simulator is designed for casual exploration.\" You will be able to fly anywhere using Google's maps. People may have issues \"when flying near ground level in regions below sea level\".",
-        "To use the flight simulator, you need to open Google Earth and click on \"Explore Earth\". This takes you to a page with a picture of Earth. You then type where you want to fly to in the search bar. Then, you click on \"Tools\" in the menu bar and select \"Flight simulator\" from the drop-down menu. CNET.com wrote people can access \"the entire Google Earth database, so you can fly to almost anywhere on Earth and check out various landmarks\"."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260618-google-earth-2.html": {
-      "id": "2606/260618-google-earth.html",
-      "title": "Google releases free 'Google Earth' flight simulator",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 2 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 2,
-      "requestedLevel": 2,
-      "fallback": false,
-      "minutes": 2,
-      "words": 195,
-      "published": "18th June",
-      "summary": "Google releases free 'Google Earth' flight simulator",
-      "paragraphs": [
-        "Google will make its flight simulator available to the public. The simulator was first released in 2007, but has only been on desktop versions of Google Earth. People had to download and install it. The new version is browser-based. Anyone can access it on a web browser. There is no need to install anything. Google said: \"The flight simulator is designed for casual exploration.\" You will be able to fly anywhere using Google's maps. Google said people may experience issues \"when flying near ground level in regions below sea level\".",
-        "To use the flight simulator, you need to open Google Earth and click on \"Explore Earth\" in the top right corner. This takes you to a page with a picture of Earth against the black of space. You then choose where you want to fly around by typing your desired location in the search bar. To start flying, you need to click on \"Tools\" in the menu bar and then select \"Flight simulator\" from the drop-down menu. CNET.com wrote: \"Google Earth's flight simulator has access to the entire Google Earth database, so you can fly to almost anywhere on Earth and check out various landmarks.\""
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260618-google-earth.html": {
-      "id": "2606/260618-google-earth.html",
-      "title": "Google releases free 'Google Earth' flight simulator",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 3 · B1",
-      "levelBand": "B1",
-      "resolvedLevel": 3,
-      "requestedLevel": 3,
-      "fallback": false,
-      "minutes": 2,
-      "words": 241,
-      "published": "18th June",
-      "summary": "Google releases free 'Google Earth' flight simulator",
-      "paragraphs": [
-        "Google has announced it will make a flight simulator available to the public. The simulator has existed since 2007, but has only been on the desktop version of Google Earth. People had to download the program and install it on their desktop. The new version will be browser-based. Anyone can now access the flight simulator on a web browser, without having to download or install anything. On its website, Google said: \"The flight simulator is designed for casual exploration rather than high-fidelity aerodynamic training.\" You will be able to fly all over the world using Google's map technology. Google said users may experience issues \"when flying near ground level in regions below sea level\".",
-        "To use the flight simulator, you will have to open the Google Earth website and click on the \"Explore Earth\" button in the top right corner. This will take you to a page showing a picture of Earth set against the black of space. You can then choose where in the world you want to fly to, from, or around by typing your desired location in the search bar. To start flying, you need to click on \"Tools\" in the menu bar and then select \"Flight simulator\" from the drop-down menu. The controls are shown on Google's developer website. CNET.com wrote: \"Google Earth's flight simulator has access to the entire Google Earth database, so you can fly to almost anywhere on Earth and check out various landmarks.\""
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260618-google-earth.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260618-google-earth-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260618-google-earth-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260618-google-earth-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260618-google-earth.html"
-      }
-    },
     "https://breakingnewsenglish.com/2606/260622-hydration-breaks-world-cup-4.html": {
       "id": "2606/260622-hydration-breaks-world-cup.html",
       "title": "Hydration breaks booed at World Cup",
@@ -4093,7 +3985,7 @@
       "minutes": 1,
       "words": 114,
       "published": "22nd October",
-      "summary": "Man sells everything for AI dream \"partner\" 22nd October - \"Easier\"",
+      "summary": "Man sells everything for AI dream \"partner\"",
       "paragraphs": [
         "A man had a sad experience looking for love. He sold everything he owned to meet a woman he met online. He travelled 2,000 kilometres to see her. When the man went to meet her, he could not find her. He showed people photos of her, but nobody knew her. He found out that she was not real. She was made by AI.",
         "The man's story shows that online love is risky. People can be tricked. AI can make people look real. The online woman looked like a real person. Mr X hopes people do not make the mistake he made. He said that loneliness can cause people to have \"many problems\" in their life."
@@ -4120,7 +4012,7 @@
       "minutes": 1,
       "words": 167,
       "published": "22nd October",
-      "summary": "Man sells everything for AI dream \"partner\" 22nd October - \"Easier\"",
+      "summary": "Man sells everything for AI dream \"partner\"",
       "paragraphs": [
         "A man, Mr X, had a sad experience looking for love. He sold everything he owned to get money to see a woman. He met her online. He travelled 2,000 kilometres by bus to see her. Her name was Jessica. Her online profile read: \"I want you to come to my farm and never work again in your life.\" Mr X went to meet her, but he could not find her. He showed people photos of her, but nobody knew her. He found out that she was not real. She was made by AI.",
         "Mr X's story shows that online love is risky. People try to find a partner online, but they can be tricked. This is because AI can make people look real. Jessica looked like a real woman. The person who made her wanted her to help sell things on their website. Mr X hopes people do not make the mistake he made. He said: \"Sometimes, loneliness at home causes many problems in a person's life.\""
@@ -4147,7 +4039,7 @@
       "minutes": 2,
       "words": 226,
       "published": "22nd October",
-      "summary": "Man sells everything for AI dream \"partner\" 22nd October - \"Easier\"",
+      "summary": "Man sells everything for AI dream \"partner\"",
       "paragraphs": [
         "A man, Mr X, had a sad experience in his search for love. Mr X sold everything he owned to get money to see a woman he met online. He travelled over 2,000 kilometres by bus to see her. Her name was Jessica. Her online profile read: \"I really want to support you. I want you to come to my farm and never work again in your life.\" Mr X went to a city in Brazil to meet her, but he could not find her. He showed people photos of her. However, nobody knew who she was. He then found out that she was not real. She was made by AI. The man was sad. He said: \"I came here to find happiness.\"",
         "Mr X's story shows that it is risky to look for love online. Many people try to find a partner online, but they can be tricked. This is because AI can make people look real. Jessica had over 300,000 followers. She looked like a real woman. The person who created her wanted to get people's attention online. They wanted to use Jessica to help sell things. Mr X hopes people do not make a similar mistake in the future. It is important to check the identity of someone you meet online. Mr X said: \"Sometimes, loneliness at home causes many problems in a person's life.\""
@@ -4174,7 +4066,7 @@
       "minutes": 2,
       "words": 261,
       "published": "22nd October",
-      "summary": "Man sells everything for AI dream \"partner\" 22nd October - \"Easier\"",
+      "summary": "Man sells everything for AI dream \"partner\"",
       "paragraphs": [
         "A man in Brazil had a sad experience in his search for love. Mr X, 49, sold everything he owned to get enough money to see a woman he met online. He travelled over 2,000 kilometres by bus. He first met her online in 2020 and fell in love with her. He wanted to marry her. Her name was Jessica. Her online profile read: \"I really want to support you. I want you to come to my farm and never work again in your life.\" Mr X went to meet her in the city of Belo Horizonte, but he could not find her. He showed people photos of her, but nobody knew who she was. He then found out that she was not real. She was created by AI. The man was sad. He said: \"I came here to find happiness.\"",
         "Mr X's story shows how risky it can be to look for love online. Many people feel lonely and want to find a partner. However, they can be easily tricked because AI can make people who look and sound real. Jessica's social media account had over 300,000 followers. She looked like a real woman. The person who created Jessica said they made her to get people's attention online. They wanted to use the AI Jessica to help sell things. Mr X wants people to be careful so they don't make a similar mistake in the future. It is important to check the identity of a person you meet online carefully. The man said: \"Sometimes, loneliness at home causes many problems in a person's life.\""
@@ -5380,6 +5272,114 @@
         "4": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-4.html",
         "5": "https://breakingnewsenglish.com/2612/261207-african-youth-survey-5.html",
         "6": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html": {
+      "id": "2612/261210-most-powerful-women.html",
+      "title": "Japan's Takaichi tops list of most powerful women",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 0 · A2",
+      "levelBand": "A2",
+      "resolvedLevel": 0,
+      "requestedLevel": 0,
+      "fallback": false,
+      "minutes": 1,
+      "words": 108,
+      "published": "10th December",
+      "summary": "Japan's Takaichi tops list of most powerful women 10th December - \"Easier\"",
+      "paragraphs": [
+        "Japan's leader Sanae Takaichi is number one on the Forbes list of The World's Most Powerful Women of 2026. Forbes chose her for her plan to make Japan stronger. She wants to use AI to help Japan's economy grow. She also won a big election this year. Takaichi is the only Japanese woman on the list.",
+        "The European Commission President and the Italian Prime Minister were second and third on the list. Singer Taylor Swift was number 23. The list had eleven heads of state and 48 CEOs. The women on the list are leaders in global businesses, governments, technology, and other areas. They will help to make our world better."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html": {
+      "id": "2612/261210-most-powerful-women.html",
+      "title": "Japan's Takaichi tops list of most powerful women",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 1 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 1,
+      "requestedLevel": 1,
+      "fallback": false,
+      "minutes": 1,
+      "words": 143,
+      "published": "10th December",
+      "summary": "Japan's Takaichi tops list of most powerful women 10th December - \"Easier\"",
+      "paragraphs": [
+        "Japan's leader Sanae Takaichi is the world's most powerful woman. She was top of the Forbes list of The World's Most Powerful Women of 2026. Forbes chose her for several reasons. One reason was Takaichi's plan to make Japan stronger. It wrote that Takaichi wants to use AI to help Japan's economy grow. She also won a big victory in an election this year. Takaichi is the only Japanese woman on the list, which includes people from 26 countries.",
+        "The European Commission President and Italian Prime Minister were second and third on the list. American singer Taylor Swift was number 23. She was the highest-ranked entertainer. The list had eleven heads of state and 48 CEOs. Forbes said the women on the list would lead global businesses, make government decisions, and advance artificial intelligence. She said the women will shape our world over the next ten years."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html": {
+      "id": "2612/261210-most-powerful-women.html",
+      "title": "Japan's Takaichi tops list of most powerful women",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 2 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 2,
+      "requestedLevel": 2,
+      "fallback": false,
+      "minutes": 2,
+      "words": 186,
+      "published": "10th December",
+      "summary": "Japan's Takaichi tops list of most powerful women 10th December - \"Easier\"",
+      "paragraphs": [
+        "Japan's leader Sanae Takaichi was named the world's most powerful woman by a famous business magazine. She was top of the Forbes list of The World's Most Powerful Women of 2026. Forbes gave several reasons for choosing her. One reason was her plan to make Japan stronger. It wrote: \"Takaichi has put AI and chips at the centre of her plan for the world's fourth-largest economy.\" She also won a big victory in a Japanese election earlier this year. Takaichi is the only woman from Japan on the top 100 list, which included people from 26 countries.",
+        "European Commission President Ursula von der Leyen was second on the list and Italian Prime Minister Giorgia Meloni was third. American singer Taylor Swift was number 23. She was the highest-ranked entertainer. Swift is a billionaire. There were eleven heads of state on the list and 48 CEOs. A Forbes spokeswoman spoke about the role the women would play in the future. She said they would lead global businesses, make government decisions, and advance artificial intelligence. She said the women will help to shape the world we live in over the next ten years."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html": {
+      "id": "2612/261210-most-powerful-women.html",
+      "title": "Japan's Takaichi tops list of most powerful women",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 3 · B1",
+      "levelBand": "B1",
+      "resolvedLevel": 3,
+      "requestedLevel": 3,
+      "fallback": false,
+      "minutes": 2,
+      "words": 219,
+      "published": "10th December",
+      "summary": "Japan's Takaichi tops list of most powerful women 10th December - \"Easier\"",
+      "paragraphs": [
+        "Japan's Prime Minister Sanae Takaichi has been named the world's most powerful woman by a famous American business magazine. She topped the Forbes list of The World's Most Powerful Women of 2026. Takaichi is Japan's first female prime minister. Forbes gave several reasons for choosing her. One reason was her plans to make Japan stronger. It wrote: \"Takaichi has put AI and chips at the centre of her plan for the world's fourth-largest economy.\" It also pointed out that she helped her party win a big victory in a Japanese election earlier this year. Takaichi was the only person from Japan on the top 100 list, which looks at money and power. The list included women from 26 countries.",
+        "European Commission President Ursula von der Leyen was second on the list. Italian Prime Minister Giorgia Meloni came in at number three. American singer Taylor Swift was number 23. She was the highest-ranked entertainer. Swift is a billionaire. Forbes estimated that she earned $202 million in 2026. There were eleven heads of state on the list and 48 CEOs. Moira Forbes, the magazine's executive vice-president, spoke about the role the women would play in the future. She said they would lead global businesses, make government decisions, and advance artificial intelligence. She added that these women will shape economies and technology that will define the next ten years."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261210-most-powerful-women-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html"
       }
     }
   }
