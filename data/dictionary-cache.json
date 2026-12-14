@@ -1,7 +1,7 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3662,
-  "failed": 23,
+  "count": 3695,
+  "failed": 22,
   "words": {
     "ability": {
       "word": "ability",
@@ -123646,6 +123646,1127 @@
         [
           "n",
           "(sports) Clipping of women's team, used in club names, as in [Club Name] Women."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "allies": {
+      "word": "allies",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(history) The countries allied against the Axis Powers during World War II. The major signatories included the United Kingdom, Soviet Union, United States, and China."
+        ],
+        [
+          "n",
+          "(history) The countries allied against the Central Powers during World War I, including especially the United Kingdom, the Russian Empire, and France."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "carney": {
+      "word": "carney",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A surname from Irish."
+        ],
+        [
+          "n",
+          "A unisex given name."
+        ],
+        [
+          "n",
+          "A male given name."
+        ],
+        [
+          "n",
+          "A female given name."
+        ],
+        [
+          "n",
+          "A number of places in the United States."
+        ],
+        [
+          "n",
+          "A number of places in Ireland."
+        ],
+        [
+          "n",
+          "(pathology) A rare disorder characterized by increased risk of tumors, dark blotches on the skin, and endocrine overactivity."
+        ],
+        [
+          "n",
+          "Alternative spelling of carny. [(informal, countable) A person who works in a carnival (often one who uses exaggerated showmanship or fraud).]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "alliance": {
+      "word": "alliance",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable) A union or connection of interests between families, states, parties, etc., especially between families by marriage and states by compact, treaty, or league."
+        ],
+        [
+          "n",
+          "(countable) The act of allying or uniting."
+        ],
+        [
+          "n",
+          "(uncountable) The state of being allied."
+        ],
+        [
+          "n",
+          "(countable) Any union resembling that of families or states; union by relationship in qualities; affinity."
+        ],
+        [
+          "n",
+          "(with the definite article) The persons or parties allied."
+        ],
+        [
+          "n",
+          "(dated or India) Marriage."
+        ],
+        [
+          "n",
+          "(taxonomy, dated) Synonym of cohort (“group of orders of organisms”)."
+        ],
+        [
+          "v",
+          "(obsolete) To connect or unite by alliance; to ally."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "broaden": {
+      "word": "broaden",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(intransitive) To become broad or broader."
+        ],
+        [
+          "v",
+          "(transitive) To make broad or broader."
+        ],
+        [
+          "n",
+          "A surname from Old English."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "capabilities": {
+      "word": "capabilities",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The power or ability to generate an outcome."
+        ],
+        [
+          "n",
+          "(computing) A digital token allowing a user or process to interact in a specified way with an object that is subject to access control."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "canadian": {
+      "word": "canadian",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of, belonging to, or relating to Canada, its culture, or people."
+        ],
+        [
+          "n",
+          "A native or inhabitant of Canada."
+        ],
+        [
+          "adj",
+          "(informal) Of, belonging to, or relating to Canadian English."
+        ],
+        [
+          "n",
+          "(informal) The English language (spoken or written) as used in Canada; Canadian English."
+        ],
+        [
+          "adj",
+          "(informal, nonstandard) Of, belonging to, or relating to Canadian French."
+        ],
+        [
+          "n",
+          "(sports, informal) Canadian national championship."
+        ],
+        [
+          "n",
+          "(sports) canoe (short for Canadian canoe, as opposed to kayak)"
+        ],
+        [
+          "n",
+          "The Canadian River, a river in New Mexico, the Texas Panhandle, and Oklahoma in the United States, which is a tributary of the Arkansas River."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "contribute": {
+      "word": "contribute",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(ambitransitive) To give something that is or becomes part of a larger whole."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "csis": {
+      "word": "csis",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(US) Acronym of Center for Strategic and International Studies."
+        ],
+        [
+          "n",
+          "(Indonesia) Acronym of Centre for Strategic and International Studies."
+        ],
+        [
+          "n",
+          "(Canada) Acronym of Canadian Security Intelligence Service."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "cooperation": {
+      "word": "cooperation",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(usually uncountable) The act of cooperating."
+        ],
+        [
+          "n",
+          "Active help from a person, organization, etc., such as an orderly sharing of space or resources."
+        ],
+        [
+          "n",
+          "Association for mutual benefit, such as for purposes of production or purchase."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "contributing": {
+      "word": "contributing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(ambitransitive) To give something that is or becomes part of a larger whole."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "determine": {
+      "word": "determine",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To ascertain definitely; to figure out, find out, or conclude by analyzing, calculating, or investigating."
+        ],
+        [
+          "v",
+          "To bring to a conclusion, as a question or controversy; to settle authoritative or judicial sentence; to decide."
+        ],
+        [
+          "v",
+          "To resolve (to do something); to establish a fixed intention; to cause (something) to come to a conclusion or decision; to lead."
+        ],
+        [
+          "v",
+          "To fix the form or character of; to shape; to prescribe imperatively; to regulate; to settle."
+        ],
+        [
+          "v",
+          "To set the boundaries or limits of."
+        ],
+        [
+          "v",
+          "To fix the course of; to impel and direct; with a remoter object preceded by to."
+        ],
+        [
+          "v",
+          "(logic) To define or limit by adding a differentia."
+        ],
+        [
+          "v",
+          "(transitive or intransitive, law, otherwise obsolete) To bring to an end, finish; to come to an end, stop, end."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "discover": {
+      "word": "discover",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To find or learn something for the first time."
+        ],
+        [
+          "v",
+          "(transitive, chess) To create by moving a piece out of another piece's line of attack."
+        ],
+        [
+          "v",
+          "(transitive, law) To question (a person) as part of discovery in a lawsuit."
+        ],
+        [
+          "v",
+          "(transitive, now rare) To expose, uncover."
+        ],
+        [
+          "v",
+          "(transitive, archaic) To reveal (information); to divulge, make known."
+        ],
+        [
+          "v",
+          "(transitive, obsolete) To remove the cover from; to uncover (a head, building etc.)."
+        ],
+        [
+          "v",
+          "(transitive, obsolete) To reconnoitre, explore (an area)."
+        ],
+        [
+          "v",
+          "(transitive, obsolete) To manifest without design; to show; to exhibit."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "destiny": {
+      "word": "destiny",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One's eventual fate (not necessarily inevitable or predestined)."
+        ],
+        [
+          "n",
+          "That to which any person or thing is destined; a predetermined state; a condition predestined by the Divine or by human will."
+        ],
+        [
+          "n",
+          "That which is inevitable in the fullness of time."
+        ],
+        [
+          "n",
+          "The fixed order of things; invincible necessity; an irresistible power or agency conceived of as determining the future, whether in general or of an individual."
+        ],
+        [
+          "n",
+          "A female given name from English."
+        ],
+        [
+          "n",
+          "An unincorporated community in Osceola County, Florida, United States."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "disputes": {
+      "word": "disputes",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An argument or disagreement, a failure to agree."
+        ],
+        [
+          "n",
+          "(uncountable) Verbal controversy or disagreement; altercation; debate."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "gather": {
+      "word": "gather",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To collect normally separate things."
+        ],
+        [
+          "v",
+          "Especially, to harvest food."
+        ],
+        [
+          "v",
+          "To accumulate over time, to amass little by little."
+        ],
+        [
+          "v",
+          "(intransitive) To congregate, or assemble."
+        ],
+        [
+          "v",
+          "(intransitive) To grow gradually larger by accretion."
+        ],
+        [
+          "v",
+          "To bring parts of a whole closer."
+        ],
+        [
+          "v",
+          "(sewing) To add pleats or folds to a piece of cloth, normally to reduce its width."
+        ],
+        [
+          "v",
+          "(knitting) To bring stitches closer together."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "function": {
+      "word": "function",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "What something does or is used for."
+        ],
+        [
+          "n",
+          "A professional or official position."
+        ],
+        [
+          "n",
+          "An official or social occasion."
+        ],
+        [
+          "n",
+          "(slang) A party."
+        ],
+        [
+          "n",
+          "Something which is dependent on or stems from another thing; a result or concomitant."
+        ],
+        [
+          "n",
+          "A relation where one thing is dependent on another for its existence, value, or significance."
+        ],
+        [
+          "n",
+          "(mathematics) A relation in which each element of the domain is associated with exactly one element of the codomain."
+        ],
+        [
+          "n",
+          "(computing) A routine that receives zero or more arguments and may return a result."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "headquarters": {
+      "word": "headquarters",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The center of an organization's operations or administration."
+        ],
+        [
+          "n",
+          "A place of concentrated activity or influence."
+        ],
+        [
+          "n",
+          "The military installation from which troops are commanded and orders are issued; the military unit consisting of a commander and his support staff."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "intelligence-gathering": {
+      "word": "intelligence-gathering",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "implications": {
+      "word": "implications",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable) A possible, or indirect, effect or result of a decision or action."
+        ],
+        [
+          "n",
+          "(countable, uncountable) An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words."
+        ],
+        [
+          "n",
+          "(countable, logic) The connective in propositional calculus that, when joining two predicates A and B in that order, has the meaning \"if A is true, then B is true\"."
+        ],
+        [
+          "n",
+          "Logical consequence."
+        ],
+        [
+          "n",
+          "(uncountable) The act of implicating."
+        ],
+        [
+          "n",
+          "(uncountable) The state of being implicated."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "intentions": {
+      "word": "intentions",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A course of action that a person intends to follow."
+        ],
+        [
+          "n",
+          "The goal or purpose."
+        ],
+        [
+          "n",
+          "(medicine) The process of the healing of a wound."
+        ],
+        [
+          "n",
+          "(obsolete) Tension; straining, stretching."
+        ],
+        [
+          "n",
+          "(obsolete) A stretching or bending of the mind toward an object or a purpose (an intent); closeness of application; fixedness of attention; earnestness."
+        ],
+        [
+          "n",
+          "(obsolete) The object toward which the thoughts are directed; end; aim."
+        ],
+        [
+          "n",
+          "(obsolete) Any mental apprehension of an object."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "interference": {
+      "word": "interference",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The act of interfering with something, or something that interferes."
+        ],
+        [
+          "n",
+          "(sports) The illegal obstruction of an opponent in some ball games."
+        ],
+        [
+          "n",
+          "(physics) An effect caused by the superposition of two systems of waves."
+        ],
+        [
+          "n",
+          "A distortion on a broadcast signal due to atmospheric or other effects."
+        ],
+        [
+          "n",
+          "(US, law) In United States patent law, an inter partes proceeding to determine the priority issues of multiple patent applications; a priority contest."
+        ],
+        [
+          "n",
+          "(chess) The interruption of the line between an attacked piece and its defender by sacrificially interposing a piece."
+        ],
+        [
+          "n",
+          "(linguistics) A negative or inappropriate language transfer."
+        ],
+        [
+          "v",
+          "(nonstandard) To interfere."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "monitor": {
+      "word": "monitor",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(computing) A device similar to a television set used as to give a graphical display of the output from a computer."
+        ],
+        [
+          "n",
+          "Someone who watches over something; a person in charge of something or someone."
+        ],
+        [
+          "n",
+          "A device that detects and informs on the presence, quantity, etc., of something."
+        ],
+        [
+          "v",
+          "(transitive) To watch over; to guard."
+        ],
+        [
+          "n",
+          "(computing) A program for viewing and editing."
+        ],
+        [
+          "n",
+          "A studio monitor or loudspeaker."
+        ],
+        [
+          "n",
+          "(nautical) A relatively small armored warship with only one or two turrets (but often carrying unusually large guns for a warship of its size), usually designed for shore bombardment or riverine warfare rather than open-ocean combat."
+        ],
+        [
+          "n",
+          "A monitor lizard (Varanus spp. and extinct relatives in family Varanidae)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "intelligence-sharing": {
+      "word": "intelligence-sharing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(chiefly uncountable) The capacity of mind, especially to understand principles, truths, facts or meanings, acquire knowledge, and apply it to practice; the ability to comprehend and learn; the ability to process sentient experience to generate true beliefs with a justified degree of confidence."
+        ],
+        [
+          "n",
+          "(chiefly uncountable) The quality of making use or having made use of such capacities: depth of understanding, mental quickness."
+        ],
+        [
+          "n",
+          "(countable) An entity that has such capacities."
+        ],
+        [
+          "n",
+          "(chiefly uncountable) Information, often secret, about an enemy or about hostile activities."
+        ],
+        [
+          "n",
+          "(countable) A political or military department, agency or unit designed to gather information, usually secret, about the enemy or about hostile activities."
+        ],
+        [
+          "n",
+          "(dated) Acquaintance; intercourse; familiarity."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "nation": {
+      "word": "nation",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(collective) A historically constituted, stable community of people, formed based on a common language, territory, economic life, ethnicity and/or psychological make-up manifested in a common culture."
+        ],
+        [
+          "n",
+          "(international law, metonymic) A sovereign state; (loosely, metonymic, proscribed) a country."
+        ],
+        [
+          "n",
+          "(by extension, informal, often humorous) A community united by some trait (especially an interest) but not historically constituted."
+        ],
+        [
+          "n",
+          "In North America, an Indigenous people and their federally recognized territory."
+        ],
+        [
+          "n",
+          "(chiefly historical) An association of students based on the birthplace or ethnicity of its members."
+        ],
+        [
+          "n",
+          "(obsolete) A great number; a great deal."
+        ],
+        [
+          "n",
+          "(rare) Damnation."
+        ],
+        [
+          "adv",
+          "(rare, dialectal) Extremely, very."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "offensive": {
+      "word": "offensive",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Causing offense; arousing a visceral reaction of disgust, anger, hatred, sadness, or indignation."
+        ],
+        [
+          "adj",
+          "Relating to an offense or attack, as opposed to defensive."
+        ],
+        [
+          "adj",
+          "(sports) Having to do with play directed at scoring."
+        ],
+        [
+          "n",
+          "(uncountable) The posture of attacking or being able to attack."
+        ],
+        [
+          "n",
+          "(countable, military) An attack."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "partnership": {
+      "word": "partnership",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An association of two or more people to conduct a business."
+        ],
+        [
+          "n",
+          "The state of being associated with a partner."
+        ],
+        [
+          "n",
+          "(cricket) The period when two specific batsmen are batting, from the fall of one wicket until the fall of the next; the number of runs scored during this period."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "perspective": {
+      "word": "perspective",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(figuratively) The choice of a single angle or point of view from which to sense, categorize, measure or codify experience."
+        ],
+        [
+          "n",
+          "The ability to consider things in such relative perspective."
+        ],
+        [
+          "n",
+          "A view, vista or outlook."
+        ],
+        [
+          "n",
+          "The appearance of depth in objects, especially as perceived using binocular vision."
+        ],
+        [
+          "n",
+          "The technique of representing three-dimensional objects on a two-dimensional surface."
+        ],
+        [
+          "adj",
+          "Of, in or relating to perspective."
+        ],
+        [
+          "n",
+          "(dated) An artwork that represents three-dimensional objects in this way."
+        ],
+        [
+          "n",
+          "A sound recording technique to adjust and integrate sound sources seemingly naturally."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "relied": {
+      "word": "relied",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(with on or upon, formerly also with in) to trust; to have confidence in; to depend."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "rethink": {
+      "word": "rethink",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To think again about something, with the intention of changing or replacing it."
+        ],
+        [
+          "n",
+          "The act of thinking again about something."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "remit": {
+      "word": "remit",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To transmit or send (e.g. money in payment); to supply."
+        ],
+        [
+          "v",
+          "(transitive) To forgive, pardon (a wrong, offence, etc.)."
+        ],
+        [
+          "v",
+          "(transitive) To refrain from exacting or enforcing; to cancel."
+        ],
+        [
+          "v",
+          "(transitive) To refer (something or someone) for deliberation, judgment, etc. (to a particular body or person)."
+        ],
+        [
+          "v",
+          "(transitive) To postpone."
+        ],
+        [
+          "n",
+          "(chiefly British) Terms of reference; set of responsibilities; scope."
+        ],
+        [
+          "n",
+          "(law) A communication from a superior court to a subordinate court."
+        ],
+        [
+          "v",
+          "(transitive) To allow (something) to slacken, to relax (one's attention etc.)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sovereignty": {
+      "word": "sovereignty",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(by extension) Of a nation or other polity: the state of being able to control resources, make laws independently, and otherwise govern itself without the coercion or concurrence of other polities."
+        ],
+        [
+          "n",
+          "Of a ruler (especially a monarch): supreme authority or dominion over something."
+        ],
+        [
+          "n",
+          "(countable) A territory under the rule of a sovereign; an independent or self-governing nation or other polity."
+        ],
+        [
+          "n",
+          "(chiefly uncountable) The quality or state of being sovereign."
+        ],
+        [
+          "n",
+          "(by extension) Of a person: the liberty to decide one's actions and thoughts."
+        ],
+        [
+          "n",
+          "Pre-eminent or superior excellence; also, superior ability to achieve something; mastery."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "specified": {
+      "word": "specified",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Thoroughly explained."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "spy": {
+      "word": "spy",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A person who secretly watches and examines the actions of other individuals or organizations and gathers information on them (usually to gain an advantage)."
+        ],
+        [
+          "v",
+          "(intransitive) To act as a spy."
+        ],
+        [
+          "v",
+          "(transitive) To spot; to catch sight of; to espy."
+        ],
+        [
+          "v",
+          "(intransitive) To search narrowly; to scrutinize."
+        ],
+        [
+          "n",
+          "(American football) A defensive player assigned to cover an offensive backfield player man-to-man when they are expected to engage in a running play, but the offensive player does not run with the ball immediately."
+        ],
+        [
+          "v",
+          "(transitive) To explore; to see; to view; inspect and examine secretly, as a country."
         ]
       ],
       "sentences": [],
