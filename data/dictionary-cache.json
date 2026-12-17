@@ -1,6 +1,6 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3695,
+  "count": 3702,
   "failed": 22,
   "words": {
     "ability": {
@@ -124767,6 +124767,276 @@
         [
           "v",
           "(transitive) To explore; to see; to view; inspect and examine secretly, as a country."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "adam": {
+      "word": "adam",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(Abrahamism, religion) The first man and the progenitor of the human race."
+        ],
+        [
+          "n",
+          "A male given name from Hebrew."
+        ],
+        [
+          "n",
+          "(figuratively) Original sin or human frailty."
+        ],
+        [
+          "n",
+          "(with second or last) Jesus Christ, whose sacrifice, in Christian theology, makes possible the forgiveness of Adam's original sin."
+        ],
+        [
+          "n",
+          "Designating a neoclassical style of furniture and architecture in the style of Robert and James Adam."
+        ],
+        [
+          "n",
+          "An English surname originating as a patronymic."
+        ],
+        [
+          "n",
+          "A Scottish surname originating as a patronymic."
+        ],
+        [
+          "n",
+          "A French surname originating as a patronymic."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "chatbots": {
+      "word": "chatbots",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(Internet, artificial intelligence) A computer program that holds conversations through a chat room."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "creative": {
+      "word": "creative",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Tending to create things, or having the ability to create; often, excellently, in a novel fashion, or any or all of these."
+        ],
+        [
+          "adj",
+          "(of a created thing) Original, expressive and imaginative."
+        ],
+        [
+          "n",
+          "(countable) A person directly involved in a creative marketing process."
+        ],
+        [
+          "n",
+          "(uncountable) Artistic material used in advertising, e.g. photographs, drawings, or video."
+        ],
+        [
+          "adj",
+          "Designed or executed to deceive or mislead."
+        ],
+        [
+          "adj",
+          "(euphemistic, of art) bad, unartistic, busy."
+        ],
+        [
+          "adj",
+          "(set theory) A type of set of natural numbers, related to mathematical logic."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "fail": {
+      "word": "fail",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(intransitive) To be unsuccessful."
+        ],
+        [
+          "v",
+          "(transitive) Not to achieve a particular stated goal. (Usage note: The direct object of this word is usually an infinitive.)"
+        ],
+        [
+          "v",
+          "(transitive) To neglect."
+        ],
+        [
+          "v",
+          "(intransitive) Of a machine, etc.: to cease to operate correctly."
+        ],
+        [
+          "v",
+          "(transitive) To be wanting to, to be insufficient for, to disappoint, to desert; to disappoint one's expectations."
+        ],
+        [
+          "v",
+          "(ambitransitive) To receive one or more non-passing grades in academic pursuits."
+        ],
+        [
+          "v",
+          "(transitive) To give a student a non-passing grade in an academic endeavour."
+        ],
+        [
+          "v",
+          "To be wanting; to fall short; to be or become deficient in any measure or degree up to total absence."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "georgetown": {
+      "word": "georgetown",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The capital city of Guyana; named for George III of the United Kingdom."
+        ],
+        [
+          "n",
+          "A town in Saint Vincent, Saint Vincent and the Grenadines."
+        ],
+        [
+          "n",
+          "The capital city of Ascension Island; named for George III."
+        ],
+        [
+          "n",
+          "Places in the United States of America:"
+        ],
+        [
+          "n",
+          "A village in Alaska; named for traders George Hoffman, George Fredericks, and George Morgan."
+        ],
+        [
+          "n",
+          "A town in Arkansas."
+        ],
+        [
+          "n",
+          "A census-designated place in El Dorado County, California, United States; named for British politician George Phipps, 2nd Marquess of Normanby."
+        ],
+        [
+          "n",
+          "A territorial charter municipality, the county seat of Clear Creek County, Colorado; named for founder George Griffith."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "imaginative": {
+      "word": "imaginative",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Having a lively or creative imagination."
+        ],
+        [
+          "adj",
+          "Tending to be fanciful or inventive."
+        ],
+        [
+          "adj",
+          "False or imagined."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sucked": {
+      "word": "sucked",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To use the mouth and lips to pull in (a liquid, especially milk from the breast)."
+        ],
+        [
+          "v",
+          "(intransitive) To perform such an action; to feed from a breast or teat."
+        ],
+        [
+          "v",
+          "(transitive) To put the mouth or lips to (a breast, a mother etc.) to draw in milk."
+        ],
+        [
+          "v",
+          "(transitive) To work the lips and tongue on (an object) to extract moisture or nourishment; to absorb (something) in the mouth."
+        ],
+        [
+          "v",
+          "(transitive) To extract, draw in (a substance) from or out of something."
+        ],
+        [
+          "v",
+          "(transitive) To pull (something) in a given direction, especially without direct contact."
+        ],
+        [
+          "v",
+          "(chiefly Canada, US, intransitive, stative, colloquial, sometimes vulgar) To be inferior or objectionable: a general term of disparagement, sometimes used with at to indicate a particular area of deficiency."
+        ],
+        [
+          "v",
+          "(transitive, slang, vulgar) To perform fellatio."
         ]
       ],
       "sentences": [],

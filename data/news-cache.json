@@ -6,6 +6,21 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261217-ai-and-creativity.html",
+      "title": "Scientist warns AI could harm creativity",
+      "url": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html",
+      "date": "17th December",
+      "dateIso": "2026-12-17",
+      "kind": "Easier",
+      "summary": "Scientist warns AI could harm creativity 17th December - \"Easier\"",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
+      }
+    },
+    {
       "id": "2612/261214-canada-spy-service.html",
       "title": "Canada to create its first 'spy agency'",
       "url": "https://breakingnewsenglish.com/2612/261214-canada-spy-service.html",
@@ -200,7 +215,7 @@
       "date": "29th October",
       "dateIso": "2026-10-29",
       "kind": "Easier",
-      "summary": "World-famous London shopping street pedestrianized 29th October - \"Easier\"",
+      "summary": "World-famous London shopping street pedestrianized",
       "availableLevels": {
         "0": "https://breakingnewsenglish.com/2610/261029-oxford-street-pedestrianized-0.html",
         "1": "https://breakingnewsenglish.com/2610/261029-oxford-street-pedestrianized-1.html",
@@ -714,132 +729,9 @@
         "5": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
         "6": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html"
       }
-    },
-    {
-      "id": "2606/260625-strength-training.html",
-      "title": "Lifting weights helps you to live longer",
-      "url": "https://breakingnewsenglish.com/2606/260625-strength-training.html",
-      "date": "25th June",
-      "dateIso": "2026-06-25",
-      "kind": "Easier",
-      "summary": "Lifting weights helps you to live longer",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260625-strength-training.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2606/260625-strength-training-0.html": {
-      "id": "2606/260625-strength-training.html",
-      "title": "Lifting weights helps you to live longer",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 0 · A2",
-      "levelBand": "A2",
-      "resolvedLevel": 0,
-      "requestedLevel": 0,
-      "fallback": false,
-      "minutes": 1,
-      "words": 113,
-      "published": "25th June",
-      "summary": "Lifting weights helps you to live longer",
-      "paragraphs": [
-        "Strength training helps us live longer. Scientists looked at exercise data on 150,000 adults. The adults who often did strength training had a lower risk of dying younger. The training protected the adults from heart disease. People who did up to two hours of training a week had a 19 per cent lower risk of dying from heart disease.",
-        "Muscles are important. They help us live longer. Stronger muscles give many benefits. If our muscles are not active, they do not burn up so much fat and sugar. Instead, these become body fat. This can lead to heart disease. A website said people should walk, cycle, swim, \"or do whatever gets your heart rate up\"."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260625-strength-training.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260625-strength-training-1.html": {
-      "id": "2606/260625-strength-training.html",
-      "title": "Lifting weights helps you to live longer",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 1 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 1,
-      "requestedLevel": 1,
-      "fallback": false,
-      "minutes": 1,
-      "words": 147,
-      "published": "25th June",
-      "summary": "Lifting weights helps you to live longer",
-      "paragraphs": [
-        "Researchers say strength training helps us live longer. Scientists looked at exercise data on 150,000 adults for 30 years. They found that adults who did regular amounts of strength training had a lower risk of dying younger. The researchers say the exercise protected people from heart disease, strokes, and mental illnesses. People who did up to two hours of training every week had a 19 per cent reduced risk of dying from heart disease.",
-        "Muscles are important. They help us live longer. Stronger muscles give many benefits. Muscles control how much sugar and harmful fats we burn. If our muscles are not active, they do not burn up so much sugar. Instead, this is turned into body fat. This can lead to heart disease and other health problems. A website said people should walk, cycle, swim, \"or do whatever gets your heart rate up\". It also said weights were good."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260625-strength-training.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260625-strength-training-2.html": {
-      "id": "2606/260625-strength-training.html",
-      "title": "Lifting weights helps you to live longer",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 2 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 2,
-      "requestedLevel": 2,
-      "fallback": false,
-      "minutes": 2,
-      "words": 187,
-      "published": "25th June",
-      "summary": "Lifting weights helps you to live longer",
-      "paragraphs": [
-        "Researchers say regular strength training may help us live longer. Scientists followed the exercise habits of 150,000 adults for 30 years. The study found that people who did regular amounts of strength training had a lower risk of dying at a younger age. The researchers believe that the exercise protected people from problems like heart disease, strokes, and mental illnesses. People who did up to two hours of training every week had a 19 per cent reduced risk of dying from heart disease and a 27 per cent lower risk of dying from a mental illness.",
-        "The researchers said our muscles are important for helping us live longer. Stronger muscles give many health benefits. Muscles control how much sugar and harmful fats are in our body. If our muscles are not active, they do not burn up so much sugar. Instead, this is turned into body fat. This can lead to diabetes, heart disease and other health problems. A website advised people to walk, cycle, swim, \"or do whatever gets your heart rate up\". It also said weights were good. The study is published in the British Journal of Sports Medicine."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260625-strength-training.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260625-strength-training.html": {
-      "id": "2606/260625-strength-training.html",
-      "title": "Lifting weights helps you to live longer",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 3 · B1",
-      "levelBand": "B1",
-      "resolvedLevel": 3,
-      "requestedLevel": 3,
-      "fallback": false,
-      "minutes": 2,
-      "words": 235,
-      "published": "25th June",
-      "summary": "Lifting weights helps you to live longer",
-      "paragraphs": [
-        "Researchers have reported that regular strength training may help us to live longer. Scientists followed the exercise habits and health of nearly 150,000 adults for 30 years. The study found that people who did moderate amounts of strength training on a regular basis had a lower risk of dying at a younger age. The researchers suggested that such exercise protected people from cardiovascular problems, such as heart disease and strokes, and mental illnesses. People in the study who did up to two hours of strength training every week had a 13 per cent lower risk of dying. There was a 19 per cent reduced risk of dying from cardiovascular disease and a 27 per cent lower risk of dying from mental illnesses.",
-        "The researchers said our muscles play an important part in keeping us alive for longer. Stronger muscles provide many health benefits. Muscles help to control how much glucose, sugar, and harmful fats are in our body. If we do not keep our muscles active, they do not burn up so much sugar and fat. Instead, they are turned into body fat. Too much body fat can lead to diabetes, heart disease and other health problems. The website ZME Science advised people to do a variety of exercises. It wrote: \"Keep walking, cycling, swimming, or doing whatever gets your heart rate up. But add some resistance work too.\" The study is published in the British Journal of Sports Medicine."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260625-strength-training.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2606/260625-strength-training-0.html",
-        "1": "https://breakingnewsenglish.com/2606/260625-strength-training-1.html",
-        "2": "https://breakingnewsenglish.com/2606/260625-strength-training-2.html",
-        "3": "https://breakingnewsenglish.com/2606/260625-strength-training.html"
-      }
-    },
     "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html": {
       "id": "2606/260629-memory-chip-price-hikes.html",
       "title": "Rising memory chip prices to push up tech costs",
@@ -4093,7 +3985,7 @@
       "minutes": 1,
       "words": 114,
       "published": "29th October",
-      "summary": "World-famous London shopping street pedestrianized 29th October - \"Easier\"",
+      "summary": "World-famous London shopping street pedestrianized",
       "paragraphs": [
         "London's famous Oxford Street is now only for people. No cars, buses, trucks, etc. can drive on it. Oxford Street is well known for shopping. It used to be full of traffic. London's mayor decided to make around one kilometre of the street only for people. He hopes many shoppers will go to the street. He will plant more trees.",
         "Many people are happy that the street will be less polluted. The mayor said no cars would help make London greener. Around half a million people visit the street every day. However, many Londoners are unhappy. One man said cars would be \"pushed\" to small streets nearby. He said this would harm the environment."
@@ -4120,7 +4012,7 @@
       "minutes": 1,
       "words": 155,
       "published": "29th October",
-      "summary": "World-famous London shopping street pedestrianized 29th October - \"Easier\"",
+      "summary": "World-famous London shopping street pedestrianized",
       "paragraphs": [
         "A famous London shopping street is now only for people. No cars, buses, trucks, etc. can drive on it. Oxford Street is known all over the world. It used to be full of traffic. The Mayor of London decided to make around one kilometre of the street only for people. However, delivery trucks can use it after midnight. The mayor hopes many shoppers will go to the street. He called it a very important event for London. He will plant more trees on the street.",
         "Many people are happy that the area will be less polluted. The mayor said a traffic-free Oxford Street would help make a better and greener city. Around half a million people visit the street every day. However, many Londoners are unhappy. A local official said: \"Traffic will be pushed to the small streets nearby causing economic and environmental harm.\" A magazine warned that life for car drivers would be harder."
@@ -4147,7 +4039,7 @@
       "minutes": 2,
       "words": 189,
       "published": "29th October",
-      "summary": "World-famous London shopping street pedestrianized 29th October - \"Easier\"",
+      "summary": "World-famous London shopping street pedestrianized",
       "paragraphs": [
         "London's most famous shopping street has been pedestrianized. No cars, buses, trucks, or motorbikes can drive on it. Oxford Street is well known all over the world. It used to be full of traffic. The Mayor of London decided to make it pedestrian-only. Around one kilometre of the street is only for people, not cars. However, delivery trucks can use the area after midnight. The mayor hopes the pedestrianization will bring shoppers back to the area. He called it a very important event for London. He will plant more trees along the street, and add more seats and tables.",
         "Some people are happy and others are unhappy about the pedestrianization. Many people are happy that the area will be less polluted. The mayor said a traffic-free Oxford Street would help make a better, greener, and richer London. Around half a million people visit the street every day. However, many Londoners are unhappy no cars can go on the street. Local official Tim Barnes said: \"Traffic will be pushed to the small streets nearby causing economic and environmental harm.\" A magazine warned that life for car drivers would be harder."
@@ -4174,7 +4066,7 @@
       "minutes": 2,
       "words": 234,
       "published": "29th October",
-      "summary": "World-famous London shopping street pedestrianized 29th October - \"Easier\"",
+      "summary": "World-famous London shopping street pedestrianized",
       "paragraphs": [
         "One of London's most famous shopping streets has been pedestrianized. This means no cars, buses, trucks, or motorbikes can enter it. The street is called Oxford Street. It is well known all over the world. It used to be full of traffic. The Mayor of London, Sir Sadiq Khan, decided to make it pedestrian-only. Around one kilometre of the street is off limits to vehicles. However, delivery trucks can use the area between midnight and 7 am. Mayor Khan hopes the pedestrianization will bring more shoppers back to the area. He called it a very important event for London. Mr Khan also plans to plant more trees along the street, create public squares, and add more seats and tables.",
         "There have been mixed reactions to the pedestrianization of Oxford Street. Many people support the plan. They are happy that the area will be less polluted. Khan said a traffic-free Oxford Street would \"unlock the full potential\" of an important area of London and help make a better, greener, and richer London. Around half a million people visit the street every day. However, many Londoners are unhappy that the street has been closed to traffic. Local official Tim Barnes said: \"Traffic will be pushed to the small streets nearby causing economic and environmental harm.\" The Spectator magazine warned that life for car drivers would be harder. It wrote: \"London is now officially the world's slowest city.\""
@@ -5380,6 +5272,114 @@
         "4": "https://breakingnewsenglish.com/2612/261214-canada-spy-service-4.html",
         "5": "https://breakingnewsenglish.com/2612/261214-canada-spy-service-5.html",
         "6": "https://breakingnewsenglish.com/2612/261214-canada-spy-service.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html": {
+      "id": "2612/261217-ai-and-creativity.html",
+      "title": "Scientist warns AI could harm creativity",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 0 · A2",
+      "levelBand": "A2",
+      "resolvedLevel": 0,
+      "requestedLevel": 0,
+      "fallback": false,
+      "minutes": 1,
+      "words": 99,
+      "published": "17th December",
+      "summary": "Scientist warns AI could harm creativity 17th December - \"Easier\"",
+      "paragraphs": [
+        "A professor said AI could harm creativity. He studied the relationship between AI and creativity. The professor measured the brain activity of students when they used chatbots. He found that their attention moved away from their own thoughts. He said: \"Their attention is being sucked away.\"",
+        "The professor said people should not stop using AI because it can support creativity. He hopes people will use their own ideas more and be imaginative. He also thinks people should learn from their mistakes. He said: \"You have to fail and get better.\" The professor believes people must develop their own ideas."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html": {
+      "id": "2612/261217-ai-and-creativity.html",
+      "title": "Scientist warns AI could harm creativity",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 1 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 1,
+      "requestedLevel": 1,
+      "fallback": false,
+      "minutes": 1,
+      "words": 145,
+      "published": "17th December",
+      "summary": "Scientist warns AI could harm creativity 17th December - \"Easier\"",
+      "paragraphs": [
+        "A scientist has warned that AI could harm our creativity. He studied the relationship between AI and human creativity. The professor studied how students used AI. He measured their brain activity when they used chatbots. He found that their attention moved away from their own thoughts. He added: \"Their attention is being sucked away.\" He is worried that young people might be using AI too much for ideas and answers.",
+        "The professor said people should not stop using AI. He said it can support creativity, but people should use their own ideas more. He said people should be imaginative and produce more original work. He added that people should learn from their mistakes. He said: \"You have to practice those skills. You have to fail and get better.\" The professor believes AI can be useful, but people must be in control of their own thoughts."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html": {
+      "id": "2612/261217-ai-and-creativity.html",
+      "title": "Scientist warns AI could harm creativity",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 2 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 2,
+      "requestedLevel": 2,
+      "fallback": false,
+      "minutes": 2,
+      "words": 192,
+      "published": "17th December",
+      "summary": "Scientist warns AI could harm creativity 17th December - \"Easier\"",
+      "paragraphs": [
+        "A scientist has warned that AI could harm our creativity. Professor Adam Green studied the relationship between AI and human creativity. He is worried that AI might be harming people's ability to develop ideas. Green studied how students used AI. He measured the students' brain activity when they used chatbots. He found that their brain activity changed when they used AI. Their attention moved away from their own thoughts. He added: \"Their attention is being sucked away.\" He worries that young people might be relying on AI too much for ideas and answers.",
+        "Professor Green said people should not stop using AI. He said it should support creativity, not replace it. He believes people should use their own ideas more and then use AI to help them. He said people should be imaginative and produce more original work. Green said that people needed to learn from their mistakes. He warned that relying on AI could stop people from developing their creativity. He added: \"You have to practice those skills. You have to fail and get better.\" Green believes AI can be useful, but people must be in control of their own thoughts."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html": {
+      "id": "2612/261217-ai-and-creativity.html",
+      "title": "Scientist warns AI could harm creativity",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 3 · B1",
+      "levelBand": "B1",
+      "resolvedLevel": 3,
+      "requestedLevel": 3,
+      "fallback": false,
+      "minutes": 2,
+      "words": 228,
+      "published": "17th December",
+      "summary": "Scientist warns AI could harm creativity 17th December - \"Easier\"",
+      "paragraphs": [
+        "A scientist has warned that artificial intelligence (AI) could harm human creativity. Professor Adam Green, from Georgetown University in the USA, has been studying the relationship between AI and human creativity. He expressed concern that AI might be affecting people's ability to develop their own ideas. Green studied how students used AI. His research measured the students' brain activity when they used chatbots. Professor Green found that their brain activity changed when they used AI. He said their attention often moved away from their own thoughts. He added: \"Their attention is being sucked away.\" He worries young people may rely on AI too much for ideas and answers.",
+        "Despite his concerns about AI and creativity, Professor Green said people did not need to stop using AI. He said they should use it to support their creativity, not replace it. He believes people should start creative projects using their own ideas and then use AI to help them. This would allow them to be more imaginative and produce more original work. Green stressed that people needed to make mistakes and learn from them. He warned that relying on AI could stop people from developing these creative abilities. He said: \"You have to practice those skills. You have to fail and get better.\" Green believes AI can be useful, but people must be in control of their own thought processes."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
       }
     }
   }
