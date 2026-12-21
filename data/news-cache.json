@@ -6,6 +6,20 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261221-star-of-bethlehem.html",
+      "title": "Star of Bethlehem may not have existed, says study",
+      "url": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html",
+      "date": "21st December",
+      "dateIso": "2026-12-21",
+      "kind": "Harder",
+      "summary": "Star of Bethlehem may not have existed, says study 21st December - \"Harder\"",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html"
+      }
+    },
+    {
       "id": "2612/261217-ai-and-creativity.html",
       "title": "Scientist warns AI could harm creativity",
       "url": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html",
@@ -201,7 +215,7 @@
       "date": "2nd November",
       "dateIso": "2026-11-02",
       "kind": "Harder",
-      "summary": "Study finds majority of pilots nod off mid-flight 2nd November - \"Harder\"",
+      "summary": "Study finds majority of pilots nod off mid-flight",
       "availableLevels": {
         "4": "https://breakingnewsenglish.com/2611/261102-pilot-fatigue-4.html",
         "5": "https://breakingnewsenglish.com/2611/261102-pilot-fatigue-5.html",
@@ -715,101 +729,9 @@
         "2": "https://breakingnewsenglish.com/2607/260702-tipping-world-cup-2.html",
         "3": "https://breakingnewsenglish.com/2607/260702-tipping-world-cup.html"
       }
-    },
-    {
-      "id": "2606/260629-memory-chip-price-hikes.html",
-      "title": "Rising memory chip prices to push up tech costs",
-      "url": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html",
-      "date": "29th June",
-      "dateIso": "2026-06-29",
-      "kind": "Harder",
-      "summary": "Rising memory chip prices to push up tech costs",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html": {
-      "id": "2606/260629-memory-chip-price-hikes.html",
-      "title": "Rising memory chip prices to push up tech costs",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 4 · B1-B2",
-      "levelBand": "B1-B2",
-      "resolvedLevel": 4,
-      "requestedLevel": 4,
-      "fallback": false,
-      "minutes": 1,
-      "words": 158,
-      "published": "29th June",
-      "summary": "Rising memory chip prices to push up tech costs",
-      "paragraphs": [
-        "Smartphones and computers are a big part of our lives. People spend a small fortune on them. However, keeping up to date with the latest models will be more expensive. This is because of the huge rise in demand for AI memory chips. AI data centres need to store huge amounts of data and move it much faster than before. Chip makers cannot keep up with demand. Yahoo.com wrote: \"The enormous sums of money going into the AI race are driving up costs.\"",
-        "Apple announced price rises for its products. However, the iPhone will be protected from price rises. Apple said: \"We have never seen a component price increase this much, this quickly.\" It added: \"We have shielded our customers... but we have now reached a point where we need to begin raising prices.\" People are worried about rising tech prices. In addition, the growth of AI data centres has increased demand for and price of electricity."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html": {
-      "id": "2606/260629-memory-chip-price-hikes.html",
-      "title": "Rising memory chip prices to push up tech costs",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 5 · B2-C1",
-      "levelBand": "B2-C1",
-      "resolvedLevel": 5,
-      "requestedLevel": 5,
-      "fallback": false,
-      "minutes": 2,
-      "words": 186,
-      "published": "29th June",
-      "summary": "Rising memory chip prices to push up tech costs",
-      "paragraphs": [
-        "Smartphones and computers have become essential parts of our lives. People spend a small fortune on the latest tech. However, keeping up to date with the latest gadgets will become more expensive. This is because of the huge rise in demand for servers in AI data centres. These need to store massive amounts of data and move it much faster than before. Chip makers are struggling to keep up with demand. Yahoo.com wrote: \"The enormous sums of money going into the AI race are driving up costs for resources and components.\"",
-        "Apple and Microsoft have announced price rises for their products. However, the iPhone will be insulated from the price rises. Apple said: \"We have never seen a component price increase this much, this quickly.\" It added: \"We have shielded our customers... but we have now reached a point where we need to begin raising prices.\" Microsoft said: \"The entire consumer electronics industry is struggling.\" People are now worried about rising tech prices. In addition, the growth of AI data centres has increased demand for electricity, which is pushing up utility bills in some areas."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html": {
-      "id": "2606/260629-memory-chip-price-hikes.html",
-      "title": "Rising memory chip prices to push up tech costs",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 6 · C1-C2",
-      "levelBand": "C1-C2",
-      "resolvedLevel": 6,
-      "requestedLevel": 6,
-      "fallback": false,
-      "minutes": 2,
-      "words": 219,
-      "published": "29th June",
-      "summary": "Rising memory chip prices to push up tech costs",
-      "paragraphs": [
-        "Smartphones, computers and other devices have become indispensable parts of our lives. Many people spend a small fortune on ensuring they have the latest tech. However, keeping up to date with the latest gadgets is set to become more expensive. This is because of the explosive rise in demand for servers in AI data centres. AI systems need to store huge amounts of data and move it much faster than traditional computing requires. Suppliers are struggling to keep up with demand. Yahoo.com wrote: \"The enormous sums of money going into the AI race are driving up costs for resources and components throughout the economy.\"",
-        "Tech giants Apple and Microsoft have announced price rises for their products. However, Apple said its iPhone would be insulated from the price hikes. Apple said: \"We have never seen a component price increase this much, this quickly.\" It added: \"We have shielded our customers from these increases so far, but we have now reached a point where we need to begin raising prices on a number of products.\" Microsoft said: \"The entire consumer electronics industry is struggling with the current components crisis.\" People are now worrying about rising tech prices affecting their pockets. In addition, the growth of AI data centres has increased demand for electricity, pushing up utility bills in some areas."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-4.html",
-        "5": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes-5.html",
-        "6": "https://breakingnewsenglish.com/2606/260629-memory-chip-price-hikes.html"
-      }
-    },
     "https://breakingnewsenglish.com/2607/260702-tipping-world-cup-0.html": {
       "id": "2607/260702-tipping-world-cup.html",
       "title": "Soccer World Cup fans struggle with tipping culture",
@@ -4093,7 +4015,7 @@
       "minutes": 1,
       "words": 138,
       "published": "2nd November",
-      "summary": "Study finds majority of pilots nod off mid-flight 2nd November - \"Harder\"",
+      "summary": "Study finds majority of pilots nod off mid-flight",
       "paragraphs": [
         "A new report has raised concerns about pilot fatigue. A European pilots' association conducted a survey of 7,200 pilots. It found that exhaustion was widespread and underreported. More than three-quarters of respondents said they had dozed off while being in control of an airplane. Almost a quarter of them said they had flown even when they were too tired. Tiredness can result from long working hours, not having enough rest, and changing schedules.",
         "The pilots were honest in their answers. Many said they didn't report fatigue because they were worried about being punished. A pilots' spokesperson said: \"When pilots fear career consequences, fatigue goes unreported and the risk returns to the cockpit.\" Safety experts say fatigue can slow judgement and reaction times. The experts said pilots should be able to report fatigue without worrying. Airlines should prioritise passenger safety."
@@ -4119,7 +4041,7 @@
       "minutes": 2,
       "words": 174,
       "published": "2nd November",
-      "summary": "Study finds majority of pilots nod off mid-flight 2nd November - \"Harder\"",
+      "summary": "Study finds majority of pilots nod off mid-flight",
       "paragraphs": [
         "A new report has raised concerns about pilot fatigue. The European Cockpit Association (ECA) conducted a survey of 7,200 pilots. It found that pilot exhaustion is both widespread and underreported. More than three-quarters of respondents said they had briefly dozed off while flying an aircraft. Almost a quarter of them admitted to flying even when they were too tired. Furthermore, half said they had flown when they should have declared themselves unfit for duty. Tiredness can result from long working hours, not enough rest, and unpredictable schedules.",
         "The pilots were very honest in their survey answers. Many said they were reluctant to report fatigue because they feared punishment from their bosses. A director of the ECA warned: \"When pilots fear career consequences, fatigue goes unreported and the risk returns to the cockpit.\" Safety experts say exhaustion can impair judgement, slow reaction times and prevent pilots from responding effectively to unexpected situations. The experts urged airlines to create a culture in which pilots can report tiredness without worries. Airlines should make passenger safety their top priority."
@@ -4145,7 +4067,7 @@
       "minutes": 2,
       "words": 205,
       "published": "2nd November",
-      "summary": "Study finds majority of pilots nod off mid-flight 2nd November - \"Harder\"",
+      "summary": "Study finds majority of pilots nod off mid-flight",
       "paragraphs": [
         "A new report has raised serious concerns about pilot fatigue. The European Cockpit Association (ECA) conducted a survey of nearly 7,200 pilots across 32 countries. It discovered that exhaustion in the cockpit is a widespread and underreported problem. More than three-quarters of respondents said they had briefly dozed off while operating an aircraft in the month before the survey. Almost a quarter of them admitted they continued flying even when they were too tired. Furthermore, half said they had operated a flight when they should have declared themselves unfit for duty. Tiredness can result from long working hours, insufficient rest, and unpredictable schedules.",
         "The pilots were very frank in their answers to the survey questions. Many said they were reluctant to report fatigue because they feared punishment or other negative reactions from their bosses. Captain Coen George, a director of the ECA, warned: \"When pilots fear career consequences, fatigue goes unreported and the risk returns to the cockpit.\" Aviation safety experts say exhaustion can impair judgement, slow reaction times and prevent pilots from responding effectively to unexpected in-flight situations. The experts urged airlines to foster a culture in which pilots can report tiredness without fear of repercussions. Carriers should ensure that passenger safety is their top priority."
@@ -5380,6 +5302,84 @@
         "1": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-1.html",
         "2": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity-2.html",
         "3": "https://breakingnewsenglish.com/2612/261217-ai-and-creativity.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html": {
+      "id": "2612/261221-star-of-bethlehem.html",
+      "title": "Star of Bethlehem may not have existed, says study",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 4 · B1-B2",
+      "levelBand": "B1-B2",
+      "resolvedLevel": 4,
+      "requestedLevel": 4,
+      "fallback": false,
+      "minutes": 1,
+      "words": 169,
+      "published": "21st December",
+      "summary": "Star of Bethlehem may not have existed, says study 21st December - \"Harder\"",
+      "paragraphs": [
+        "A key part of the birth of Jesus is the Star of Bethlehem guiding three wise men to Bethlehem. This is told in the Gospel of Matthew. However, new research says the star may not have existed. A historian of astronomy says the star's supposed movements do not match those of a natural space object. He looked at 529 million possible orbits of planets and comets. He said none of the orbits matched Matthew's description of the Star of Bethlehem's orbit.",
+        "The historian also examined 24 texts on astronomy dating back 2,400 years. He searched for descriptions of events in space. He did not find anything that would have guided the three wise men and stopped above Jesus' birthplace. The historian believes the star was probably an image Matthew used to tell his story rather than a real object in space. The research isn't an argument about faith. It does not question the religious meaning of the Nativity story. It might get people to look at the events in a new light."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html": {
+      "id": "2612/261221-star-of-bethlehem.html",
+      "title": "Star of Bethlehem may not have existed, says study",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 5 · B2-C1",
+      "levelBand": "B2-C1",
+      "resolvedLevel": 5,
+      "requestedLevel": 5,
+      "fallback": false,
+      "minutes": 2,
+      "words": 200,
+      "published": "21st December",
+      "summary": "Star of Bethlehem may not have existed, says study 21st December - \"Harder\"",
+      "paragraphs": [
+        "Many Christians celebrate the birth of Jesus. A key part of the Nativity story is the Star of Bethlehem guiding three wise men to Jesus' birthplace. The story is told in the Gospel of Matthew. However, new research says the star may not have existed. Dr Aaron M. Adair, a historian of astronomy from MIT, says the star's supposed movements do not match those of a natural celestial body. Dr Adair looked at 529 million possible orbits of planets and comets. He said \"no candidate came close\" to how Matthew described the movements of the Star of Bethlehem.",
+        "Dr Adair examined 24 texts on astronomy dating back to the fourth century BCE. He searched the records for descriptions of events in space. He did not find any object that would have guided the three wise men and stopped above Jesus' birthplace. Adair believes the star was most likely an image used by Matthew to tell his story rather than a real object in space. Adair says his research isn't an argument about faith. It does not challenge the religious meaning of the Nativity story. He hopes his findings might get people to look at Matthew's description of events in a new light."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html": {
+      "id": "2612/261221-star-of-bethlehem.html",
+      "title": "Star of Bethlehem may not have existed, says study",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 6 · C1-C2",
+      "levelBand": "C1-C2",
+      "resolvedLevel": 6,
+      "requestedLevel": 6,
+      "fallback": false,
+      "minutes": 2,
+      "words": 229,
+      "published": "21st December",
+      "summary": "Star of Bethlehem may not have existed, says study 21st December - \"Harder\"",
+      "paragraphs": [
+        "At Christmas time, many Christians celebrate the birth of Jesus. One of the most famous parts of the Nativity story is the Star of Bethlehem guiding the three wise men to the birthplace of Jesus. The story is told in the Gospel of Matthew. However, new research suggests that the Star of Bethlehem may not have existed. Dr Aaron M. Adair, a historian of astronomy from the Massachusetts Institute of Technology, found that the star's supposed movements do not match those of a natural celestial body. Dr Adair examined 529 million possible orbits of planets and comets. He said \"no candidate came close\" to how Matthew described the movements of the Star of Bethlehem.",
+        "To further his research, Dr Adair examined 24 ancient astronomical texts dating as far back as the fourth century BCE. He scoured the records for descriptions of events in the night sky. He said he did not find any object that would have guided the three wise men and then stopped above Jesus' birthplace. Adair believes the star was most likely an image used by Saint Matthew to tell his story rather than a real object in space. Adair said his research wasn't an argument about faith. His study does not challenge the religious meaning of the Nativity story. Adair hopes his findings might encourage people to look at Matthew's description of events in a new light."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html"
       }
     }
   }

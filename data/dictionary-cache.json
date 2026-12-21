@@ -1,6 +1,6 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3702,
+  "count": 3735,
   "failed": 22,
   "words": {
     "ability": {
@@ -125037,6 +125037,1156 @@
         [
           "v",
           "(transitive, slang, vulgar) To perform fellatio."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "adair": {
+      "word": "adair",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A Scottish surname from Scottish Gaelic."
+        ],
+        [
+          "n",
+          "A male given name from Scottish Gaelic, of Scottish usage, equivalent to English Edgar."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "aaron": {
+      "word": "aaron",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A male given name from Hebrew."
+        ],
+        [
+          "n",
+          "(biblical) The elder brother of Moses in the Book of the Exodus, and in the Quran."
+        ],
+        [
+          "n",
+          "A surname transferred from the given name."
+        ],
+        [
+          "n",
+          "(archaic, thieves' cant) The leader of a group of thieves."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "birthplace": {
+      "word": "birthplace",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The location where a person was born."
+        ],
+        [
+          "n",
+          "(by extension) The location where something was created or devised."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "bce": {
+      "word": "bce",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "(chronology) Initialism of Before the Common Era, Before the Current Era, or Before the Christian Era."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "argument": {
+      "word": "argument",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable, also figuratively) A fact or statement used to support a proposition; a reason."
+        ],
+        [
+          "n",
+          "(countable) A verbal dispute; a quarrel."
+        ],
+        [
+          "n",
+          "(countable) A process of reasoning; argumentation."
+        ],
+        [
+          "n",
+          "(logic, philosophy) A series of propositions organized so that the final proposition is a conclusion which is intended to follow logically from the preceding propositions, which function as premises."
+        ],
+        [
+          "n",
+          "(countable, programming) A value, or a reference to a value, passed to a function."
+        ],
+        [
+          "n",
+          "(countable, programming) A parameter at a function call; an actual parameter, as opposed to a formal parameter."
+        ],
+        [
+          "n",
+          "(countable) An abstract or summary of the content of a literary work such as a book, a poem or a major section such as a chapter, included in the work before the content itself; (figuratively) the contents themselves."
+        ],
+        [
+          "n",
+          "(by extension, humorous or euphemistic) Any dispute, altercation, or collision."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "astronomical": {
+      "word": "astronomical",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(comparable) Very large; of vast measure."
+        ],
+        [
+          "adj",
+          "(not comparable, astronomy) Of or relating to astronomy."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "astronomy": {
+      "word": "astronomy",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The study of the physical universe beyond the Earth's atmosphere, including the process of mapping locations and properties of the matter and radiation in the universe."
+        ],
+        [
+          "n",
+          "(obsolete) Astrology."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "candidate": {
+      "word": "candidate",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A person who seeks to be elected or appointed to a position or privilege."
+        ],
+        [
+          "n",
+          "(figurative) A person who is thought likely or worthy to gain a position or privilege."
+        ],
+        [
+          "n",
+          "A participant in an examination."
+        ],
+        [
+          "n",
+          "Someone or something likely or suited to undergo or be chosen for a purpose."
+        ],
+        [
+          "n",
+          "(education) A student taking a degree who has finished the coursework but has other remaining requirements such as a dissertation."
+        ],
+        [
+          "n",
+          "(education) The recipient of certain academic degrees, now mainly awarded in Scandinavia."
+        ],
+        [
+          "n",
+          "(genetics) A gene which may play a role in a given disease."
+        ],
+        [
+          "v",
+          "To stand as a candidate for an office, typically for a religious one."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "century": {
+      "word": "century",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A period of one hundred consecutive years; often specifically a numbered period with conventional start and end dates, e.g., the twentieth century, which stretches from (strictly) 1901 through 2000, or (informally) 1900 through 1999. The first century AD was from 1 to 100."
+        ],
+        [
+          "n",
+          "A hundred things of the same kind; a hundred."
+        ],
+        [
+          "n",
+          "(cricket) A hundred runs scored either by a single player in one innings, or by two players in a partnership."
+        ],
+        [
+          "n",
+          "(snooker) A score of one hundred points."
+        ],
+        [
+          "n",
+          "A unit in ancient Roman army, originally of one hundred army soldiers as part of a cohort, later of more varied sizes (but typically containing sixty to seventy or eighty) soldiers or other men (guards, police, firemen), commanded by a centurion."
+        ],
+        [
+          "n",
+          "A political division of ancient Rome, meeting in the Centuriate Assembly."
+        ],
+        [
+          "n",
+          "(sports) A race a hundred units (as meters, kilometres, miles) in length."
+        ],
+        [
+          "n",
+          "(US, informal) A banknote in the denomination of one hundred dollars."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "celebrate": {
+      "word": "celebrate",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive or intransitive) To engage in joyful activity in appreciation of an event."
+        ],
+        [
+          "v",
+          "(transitive) To honour by rites, by ceremonies of joy and respect, or by refraining from ordinary business; to observe duly."
+        ],
+        [
+          "v",
+          "(transitive) To extol or honour in a solemn manner."
+        ],
+        [
+          "v",
+          "(transitive) To perform or participate in, as a sacrament or solemn rite; to perform with appropriate rites."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "celestial": {
+      "word": "celestial",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Relating to the sky or outer space, regarded as the realm of the sun, moon, planets, and stars."
+        ],
+        [
+          "adj",
+          "Synonym of heavenly: of or related to Heaven and the divine."
+        ],
+        [
+          "adj",
+          "Extremely good, pleasant, or blissful; heavenly."
+        ],
+        [
+          "n",
+          "An inhabitant of heaven."
+        ],
+        [
+          "adj",
+          "(Mormonism) Of or pertaining to the highest degree of glory."
+        ],
+        [
+          "n",
+          "(obsolete, sometimes capitalized) A native of China."
+        ],
+        [
+          "n",
+          "(obsolete, slang) by extension, an East Asian person."
+        ],
+        [
+          "n",
+          "(historical) a person from the Celestial Empire (usually associated with the period of the Qing Dynasty)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "bethlehem": {
+      "word": "bethlehem",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A city in the West Bank, Palestine, believed to be the birthplace of Jesus."
+        ],
+        [
+          "n",
+          "A number of other places around the world:"
+        ],
+        [
+          "n",
+          "A number of places in the United States:"
+        ],
+        [
+          "n",
+          "A city in Northampton County and Lehigh County, Pennsylvania."
+        ],
+        [
+          "n",
+          "(architecture) In the Ethiopic church, a small building attached to a church edifice, in which the bread for the Eucharist is made."
+        ],
+        [
+          "n",
+          "(obsolete) A lunatic asylum."
+        ],
+        [
+          "n",
+          "A town in the Free State province, South Africa."
+        ],
+        [
+          "n",
+          "A quarter of Bümpliz-Oberbottigen, city of Bern, Switzerland."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "christians": {
+      "word": "christians",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "A Christian is a person who follows or adheres to Christianity, a monotheistic Abrahamic religion based on the life and teachings of Jesus Christ."
+        ],
+        [
+          "N",
+          "The (Stone Movement) a group arising during the Second Great Awakening of the early 19th century."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "christmas": {
+      "word": "christmas",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(originally Christianity) A festival or holiday commemorating the birth of Jesus Christ and incorporating various Christian, pre-Christian, pagan, and secular customs, which in Western Christianity is celebrated on December 25 (Christmas Day) in most places."
+        ],
+        [
+          "v",
+          "(intransitive) To celebrate Christmas."
+        ],
+        [
+          "v",
+          "(intransitive) To spend Christmas or the Christmas season in some place."
+        ],
+        [
+          "v",
+          "(transitive, informal) To decorate (a place) with Christmas (“sprigs of holly and other evergreen plants used as Christmas decorations, or any Christmas decorations”)."
+        ],
+        [
+          "v",
+          "(colloquial) To subject to Christmas celebrations."
+        ],
+        [
+          "n",
+          "A number of places in the United States:"
+        ],
+        [
+          "n",
+          "An uninhabited mining community in Gila County, Arizona."
+        ],
+        [
+          "n",
+          "A census-designated place in Orange County, Florida."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "comets": {
+      "word": "comets",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "an anthology of science fiction short stories edited by Isaac Asimov, Martin H. Greenberg and Charles G. Waugh as the fourth volume in their Isaac Asimov's Wonderful Worlds of Science Fiction series."
+        ],
+        [
+          "N",
+          "(Georgian: კომეტები, K'omet'ebi) a 2019 Georgian drama film written and directed by Tamar Shavgulidze in her screen debut."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "examined": {
+      "word": "examined",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "To observe or inspect carefully or critically."
+        ],
+        [
+          "v",
+          "To check the health or condition of something or someone."
+        ],
+        [
+          "v",
+          "To determine the aptitude, skills or qualifications of someone by subjecting them to an examination."
+        ],
+        [
+          "v",
+          "To interrogate."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "faith": {
+      "word": "faith",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(metonymic) A religious or spiritual belief system."
+        ],
+        [
+          "n",
+          "A conviction about abstractions, ideas, or beliefs, without empirical evidence, experience, or observation."
+        ],
+        [
+          "n",
+          "A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence."
+        ],
+        [
+          "n",
+          "An obligation of loyalty or fidelity and the observance of such an obligation."
+        ],
+        [
+          "n",
+          "(obsolete) Credibility or truth."
+        ],
+        [
+          "n",
+          "A female given name from English."
+        ],
+        [
+          "n",
+          "A surname, also used as a stage name."
+        ],
+        [
+          "n",
+          "A place in the United States:"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "fourth": {
+      "word": "fourth",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "The ordinal form of the number four."
+        ],
+        [
+          "n",
+          "(in the singular) The person or thing in the fourth position."
+        ],
+        [
+          "n",
+          "(chiefly US) A quarter, one of four equal parts of a whole."
+        ],
+        [
+          "n",
+          "(in the singular) The fourth gear of an engine."
+        ],
+        [
+          "n",
+          "(music) A musical interval which spans four degrees of the diatonic scale, for example C to F (C D E F)."
+        ],
+        [
+          "v",
+          "(informal) To agree with a proposition or statement after it has already been thirded."
+        ],
+        [
+          "n",
+          "(astronomy, rare) One sixtieth of a third or tierce."
+        ],
+        [
+          "n",
+          "(US) The Fourth of July."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "gospel": {
+      "word": "gospel",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The first section of the Christian New Testament scripture, comprising the books of Matthew, Mark, Luke and John, concerned with the birth, ministry, passion, and resurrection of Jesus."
+        ],
+        [
+          "n",
+          "An account of those aspects of Jesus' life, generally written during the first several centuries of the Common Era."
+        ],
+        [
+          "n",
+          "(Protestantism) The teaching of Divine grace as distinguished from the Law or Divine commandments."
+        ],
+        [
+          "n",
+          "A message expected to have positive reception or effect, one promoted as offering important (or even infallible) guiding principles."
+        ],
+        [
+          "n",
+          "(uncountable) Gospel music."
+        ],
+        [
+          "n",
+          "(uncountable) That which is absolutely authoritative (definitive)."
+        ],
+        [
+          "v",
+          "(transitive) To instruct in, declare, or communicate the gospel; to evangelise."
+        ],
+        [
+          "n",
+          "(Christianity) Alternative form of gospel. [The first section of the Christian New Testament scripture, comprising the books of Matthew, Mark, Luke and John, concerned with the birth, ministry, passion, and resurrection of Jesus.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "historian": {
+      "word": "historian",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A writer of history."
+        ],
+        [
+          "n",
+          "One who studies or researches history."
+        ],
+        [
+          "n",
+          "(medicine) One who recounts their own medical history."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "jesus": {
+      "word": "jesus",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Jesus of Nazareth, a first-century Jewish religious preacher and craftsman (commonly understood to have been a carpenter) from Galilee held to be a prophet, teacher, the son of God, and the Messiah, or Christ, in Christianity; also called \"Jesus Christ\" by Christians. Held to be a prophet by Muslims and Baháʼís. Also called \"the historical Jesus\" from a historiographic viewpoint or a secular one."
+        ],
+        [
+          "n",
+          "The Christian savior."
+        ],
+        [
+          "n",
+          "A male given name from Spanish in Spanish culture; an anglicized spelling of Jesús."
+        ],
+        [
+          "n",
+          "A male given name from Aramaic."
+        ],
+        [
+          "v",
+          "(transitive, colloquial, often derogatory or humorous) To subject to (excessive) Christian proselytizing, preaching, or moralizing."
+        ],
+        [
+          "v",
+          "(transitive, informal) To exclaim Jesus at someone."
+        ],
+        [
+          "n",
+          "(historical, religion) One of a variety of persons or entities in western Manichaeism, of whom some correspond closely to the Christian conception of Jesus of Nazareth."
+        ],
+        [
+          "n",
+          "(Cambridge University, informal) Ellipsis of Jesus College, Cambridge."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "massachusetts": {
+      "word": "massachusetts",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A state of the United States. Capital and largest city: Boston."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "match": {
+      "word": "match",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(sports) A competitive sporting event such as a boxing meet (commonly called a \"bout\"), a baseball game, or a cricket match."
+        ],
+        [
+          "n",
+          "Any contest or trial of strength or skill, or to determine superiority."
+        ],
+        [
+          "n",
+          "Someone with a measure of an attribute equaling or exceeding the object of comparison."
+        ],
+        [
+          "n",
+          "A marriage."
+        ],
+        [
+          "n",
+          "A candidate for matrimony; one to be gained in marriage."
+        ],
+        [
+          "n",
+          "Suitability."
+        ],
+        [
+          "n",
+          "Equivalence; a state of correspondence."
+        ],
+        [
+          "n",
+          "Equality of conditions in contest or competition."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "matched": {
+      "word": "matched",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(informal, uncountable, music) Ellipsis of matched grip. [(music) A method of holding drum sticks in which the stick is held the same way in both hands.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "mit": {
+      "word": "mit",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Dated form of mitt [A mitten]"
+        ],
+        [
+          "n",
+          "Initialism of Massachusetts Institute of Technology. [A private university located in Cambridge, Massachusetts.]"
+        ],
+        [
+          "n",
+          "Ellipsis of MIT License. [(copyright law) A free-software license originating at the Massachusetts Institute of Technology.]"
+        ],
+        [
+          "n",
+          "Initialism of Manukau Institute of Technology."
+        ],
+        [
+          "n",
+          "(biochemistry) Abbreviation of monoiodotyrosine. [(organic chemistry) A precursor of thyroid hormone that results from iodization of tyrosine at the metaposition of the phenol ring.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "none": {
+      "word": "none",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "To no extent, in no way."
+        ],
+        [
+          "adv",
+          "Not at all, not very."
+        ],
+        [
+          "n",
+          "(chiefly American) A person without religious affiliation."
+        ],
+        [
+          "adv",
+          "(obsolete) No, not."
+        ],
+        [
+          "n",
+          "(obsolete) Synonym of midafternoon: the time around or following noon or nones."
+        ],
+        [
+          "n",
+          "Alternative form of nones: the ninth hour after dawn; (Christianity) the religious service appointed to this hour. [(historical, often capitalized) The notional first-quarter day of a Roman month, occurring on the 7th day of the four original 31-day months (March, May, Quintilis or July, and October) and on the 5th day of all other months.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "object": {
+      "word": "object",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A thing that has physical existence but is not alive."
+        ],
+        [
+          "n",
+          "Objective; goal, end or purpose of something."
+        ],
+        [
+          "n",
+          "(grammar) The noun phrase which is an internal complement of a verb phrase or a prepositional phrase. In a verb phrase with a transitive action verb, it is typically the receiver of the action."
+        ],
+        [
+          "n",
+          "A person or thing toward which an emotion is directed."
+        ],
+        [
+          "n",
+          "(chiefly in the negative) A cause for attention or concern."
+        ],
+        [
+          "n",
+          "(object-oriented programming) An instantiation of a class or structure."
+        ],
+        [
+          "n",
+          "(category theory) An instance of one of the two kinds of entities that form a category, the other kind being the arrows (also called morphisms)."
+        ],
+        [
+          "v",
+          "(intransitive) To disagree with or oppose something or someone; (especially in a Court of Law) to raise an objection."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "nativity": {
+      "word": "nativity",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(also with capital initial) The birth of Jesus."
+        ],
+        [
+          "n",
+          "(Christianity, also with capital initial) The festival celebrating the birth of Jesus, Christmas Day; the festival celebrating the birth of the Virgin Mary or the birth of Saint John the Baptist."
+        ],
+        [
+          "n",
+          "(now dated) Someone's birth; the place, time and circumstances of a birth."
+        ],
+        [
+          "n",
+          "(astrology) Someone's birth considered as a means of astrology; a horoscope associated with a person's birth."
+        ],
+        [
+          "n",
+          "(also with capital initial) A set of figurines used to create a nativity scene."
+        ],
+        [
+          "n",
+          "Place of origin; place to which a species is native."
+        ],
+        [
+          "n",
+          "(figuratively) Origin; founding."
+        ],
+        [
+          "n",
+          "The quality of being native or innate."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "saint": {
+      "word": "saint",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(religion, generally) A deceased person whom a church or another religious group has officially recognised as especially holy or godly; one eminent for piety and virtue."
+        ],
+        [
+          "n",
+          "(Christianity) One of the blessed in heaven."
+        ],
+        [
+          "n",
+          "(Christianity) A Christian; a faithful believer in the present world."
+        ],
+        [
+          "n",
+          "(figuratively, by extension) A person with similarly overwhelming positive qualities; one who does good."
+        ],
+        [
+          "v",
+          "(transitive) Synonym of canonize: to honor, formally name, or revere as a saint."
+        ],
+        [
+          "n",
+          "(archaic) A holy object."
+        ],
+        [
+          "n",
+          "A title given to a saint, often prefixed to the person's name."
+        ],
+        [
+          "n",
+          "(Mormonism) A Latter-day Saint, a Mormon."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "scoured": {
+      "word": "scoured",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Wool that has undergone scouring to remove grease."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "sky": {
+      "word": "sky",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The atmosphere above a given point, especially as visible from the surface of the Earth as the place where the sun, moon, stars, and clouds are seen."
+        ],
+        [
+          "n",
+          "With a descriptive word: the part of the sky which can be seen from a specific place or at a specific time; its climate, condition, etc."
+        ],
+        [
+          "n",
+          "(chiefly literary and poetic, archaic) Usually preceded by the: the abode of God or the gods, angels, the souls of deceased people, etc.; heaven; also, powers emanating from heaven."
+        ],
+        [
+          "n",
+          "(mathematics, theoretical physics) The set of all lightlike lines (or directions) passing through a given point in space-time."
+        ],
+        [
+          "v",
+          "(intransitive) To move quickly, as if by flying; to fly; also, to escape, to flee (especially by airplane)."
+        ],
+        [
+          "v",
+          "(intransitive) (sports) (ball games) To hit, kick, or throw a ball extremely high."
+        ],
+        [
+          "v",
+          "(transitive) (sports) To clear (a high jump bar, hurdle, etc.) by a large margin."
+        ],
+        [
+          "v",
+          "(transitive) (sports) (ball games) To hit, kick, or throw (a ball) extremely high."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "supposed": {
+      "word": "supposed",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(idiomatic) Only used in supposed to"
+        ],
+        [
+          "adj",
+          "Alleged; assumed."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "wise": {
+      "word": "wise",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Showing good judgement or the benefit of experience."
+        ],
+        [
+          "adj",
+          "(colloquial, ironic, sarcastic) Disrespectful."
+        ],
+        [
+          "adj",
+          "(colloquial) Aware, informed (to something)."
+        ],
+        [
+          "v",
+          "To become wise."
+        ],
+        [
+          "v",
+          "(ergative, slang) Usually with \"up\", to inform or learn."
+        ],
+        [
+          "v",
+          "(dialectal) To instruct."
+        ],
+        [
+          "v",
+          "(dialectal) To advise; induce."
+        ],
+        [
+          "v",
+          "(dialectal) To show the way, guide."
         ]
       ],
       "sentences": [],
