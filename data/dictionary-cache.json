@@ -1,6 +1,6 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3735,
+  "count": 3758,
   "failed": 22,
   "words": {
     "ability": {
@@ -126187,6 +126187,764 @@
         [
           "v",
           "(dialectal) To show the way, guide."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "archaeologists": {
+      "word": "archaeologists",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Someone who studies or practises archaeology."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "alexander": {
+      "word": "alexander",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A male given name from Ancient Greek, most famously held by Alexander the Great."
+        ],
+        [
+          "n",
+          "A Scottish surname originating as a patronymic, anglicized from Scottish Gaelic Mac Alasdair (“son of Alexander”)."
+        ],
+        [
+          "n",
+          "A place in the United States:"
+        ],
+        [
+          "n",
+          "A city in Pulaski County and Saline County, Arkansas."
+        ],
+        [
+          "n",
+          "An unincorporated community in Burke County, Georgia; named for early settler Hugh Alexander."
+        ],
+        [
+          "n",
+          "A minor city in Franklin County, Iowa."
+        ],
+        [
+          "n",
+          "A minor city in Rush County, Kansas; named for early settler Alexander Harvey."
+        ],
+        [
+          "n",
+          "A town in Washington County, Maine; named for British politician and financier Alexander Baring, 1st Baron Ashburton."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "asia": {
+      "word": "asia",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The largest continent, located east of Europe (typically delimited by the Urals), west of the Pacific Ocean, north of Oceania and south of the Arctic Ocean."
+        ],
+        [
+          "n",
+          "A female given name transferred from the place name, of modern usage."
+        ],
+        [
+          "n",
+          "(Greek mythology) A daughter of Oceanus and Tethys, the wife of the Titan Iapetus, and mother of Atlas, Prometheus, Epimetheus and Menoetius."
+        ],
+        [
+          "n",
+          "(Greek mythology) An epithet of Athena."
+        ],
+        [
+          "n",
+          "(Greek mythology) One of the Nereids."
+        ],
+        [
+          "n",
+          "(astronomy) 67 Asia, a main belt asteroid."
+        ],
+        [
+          "n",
+          "(historical) An ancient province of the Roman Empire in western Anatolia, existing between 133 BC (during the Roman Republic) and the 7th century AD."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "aristotle": {
+      "word": "aristotle",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An ancient Greek philosopher, logician, and scientist (382–322 BCE), student of Plato and teacher of Alexander the Great."
+        ],
+        [
+          "n",
+          "A male given name."
+        ],
+        [
+          "n",
+          "(Cockney rhyming slang) A bottle."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "architecture": {
+      "word": "architecture",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The art and science of designing and managing the construction of buildings and other structures, particularly if they are well proportioned and decorated."
+        ],
+        [
+          "n",
+          "Any particular style of building design."
+        ],
+        [
+          "n",
+          "Construction, in a more general sense; frame or structure; workmanship."
+        ],
+        [
+          "n",
+          "The structure and design of a system or product."
+        ],
+        [
+          "n",
+          "(computing) A family of CPUs sharing a common instruction set and having partial or full compatibility with software built on each other."
+        ],
+        [
+          "n",
+          "(computing) A specific model of a microchip or CPU."
+        ],
+        [
+          "n",
+          "A unifying structure."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "empire": {
+      "word": "empire",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A political state, often a monarchy, that has achieved a much greater current size than its initial size by conquering surrounding territories, cities or nations."
+        ],
+        [
+          "n",
+          "A political unit ruled by an emperor or empress."
+        ],
+        [
+          "n",
+          "The group of states or other territories that owe allegiance to an imperial power (foreign to them), when distinguished from the native territory of that power; imperial possessions."
+        ],
+        [
+          "n",
+          "An expansive and powerful enterprise under the control of one person or group."
+        ],
+        [
+          "n",
+          "(Absolute) control, dominion, sway."
+        ],
+        [
+          "n",
+          "A number of places in the United States:"
+        ],
+        [
+          "adj",
+          "(fashion, furniture, art) Following or imitating a style popular during the First French Empire (1804–1814)."
+        ],
+        [
+          "adj",
+          "(of a woman's dress) Having the waistline just below the bust; featuring an empire waist."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "colourful": {
+      "word": "colourful",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "British standard spelling of colorful."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "greece": {
+      "word": "greece",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A country in Southeast Europe. Official name: Hellenic Republic. Capital and largest city: Athens."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "gymnasium": {
+      "word": "gymnasium",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(formal) A large room or building for indoor sports."
+        ],
+        [
+          "n",
+          "A type of secondary school in some European countries which typically prepares students for university."
+        ],
+        [
+          "n",
+          "(historical) A public place or building where Ancient Greek youths took exercise, with running and wrestling grounds, baths, and halls for conversation."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "lina": {
+      "word": "lina",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A female given name, occasionally used in English."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "macedon": {
+      "word": "macedon",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Ancient Macedonia."
+        ],
+        [
+          "n",
+          "Other places:"
+        ],
+        [
+          "n",
+          "A town in the Shire of Macedon Ranges, Victoria, Australia."
+        ],
+        [
+          "n",
+          "A town, and hamlet, and census-designated place therein, in Wayne County, New York, United States."
+        ],
+        [
+          "n",
+          "An unincorporated community in Mercer County, Ohio, United States."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "mendoni": {
+      "word": "mendoni",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A village and town in Illinois, United States."
+        ],
+        [
+          "n",
+          "A village and town in Michigan, United States."
+        ],
+        [
+          "n",
+          "A town in Massachusetts, United States."
+        ],
+        [
+          "n",
+          "A town in New York, United States."
+        ],
+        [
+          "n",
+          "A village and town in Ohio, United States."
+        ],
+        [
+          "n",
+          "A city and town in Missouri, United States."
+        ],
+        [
+          "n",
+          "A city in Utah, United States."
+        ],
+        [
+          "n",
+          "A town in Vermont, United States."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "mieza": {
+      "word": "mieza",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(historical) An educated man in India or Iran (Persia); an official, a clerk."
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "n",
+          "A title denoting the rank of a high nobleman or prince, signifying a male-line descent and relationship to the Imperial Families of Turkey, Persia and later South Asia, and was the title borne by members of the highest aristocracies in Tatar states, such as the khanates of Kazan and Astrakhan."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "model": {
+      "word": "model",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A person who serves as a human template for artwork or fashion."
+        ],
+        [
+          "n",
+          "A person, usually an attractive male or female, who is hired to show items or goods to the public, such as items that are given away as prizes on a TV game show."
+        ],
+        [
+          "n",
+          "A representation of a physical object."
+        ],
+        [
+          "n",
+          "A simulation used to analyze the workings of a real world system or event."
+        ],
+        [
+          "n",
+          "A style, type, or design."
+        ],
+        [
+          "n",
+          "The structural design of a complex system."
+        ],
+        [
+          "n",
+          "A successful example to be copied, with or without modifications."
+        ],
+        [
+          "n",
+          "(logic) An interpretation function which assigns a truth value to each atomic proposition."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "mosaic": {
+      "word": "mosaic",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A piece of artwork created by placing colored squares (usually tiles) in a pattern so as to create a picture."
+        ],
+        [
+          "n",
+          "(figurative) Any composite structure made from diverse elements."
+        ],
+        [
+          "n",
+          "A composite picture made from overlapping photographs."
+        ],
+        [
+          "n",
+          "Pixelization. (a method of censorship)"
+        ],
+        [
+          "n",
+          "(genetics) An individual composed of two or more cell lines of different genetic or chromosomal constitution, but from the same zygote."
+        ],
+        [
+          "n",
+          "(phytopathology) Any of several viral diseases that cause mosaic-like patterns to appear on leaves."
+        ],
+        [
+          "adj",
+          "(of an individual) Containing cells of varying genetic constitution."
+        ],
+        [
+          "v",
+          "(transitive) To arrange in a mosaic."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "philip": {
+      "word": "philip",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable) A male given name from Ancient Greek."
+        ],
+        [
+          "n",
+          "(uncountable) One of the twelve disciples of Jesus in the Bible; one of the seven deacons."
+        ],
+        [
+          "n",
+          "A small city, the county seat of Haakon County, South Dakota, United States."
+        ],
+        [
+          "n",
+          "(countable, rare compared to given name) A surname originating as a patronymic."
+        ],
+        [
+          "n",
+          "English sparrow, house sparrow (Passer domesticus)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "philosopher": {
+      "word": "philosopher",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A student of philosophy."
+        ],
+        [
+          "n",
+          "A scholar or expert engaged in or contributing to philosophical inquiry."
+        ],
+        [
+          "n",
+          "(originally) A lover of wisdom."
+        ],
+        [
+          "n",
+          "(archaic) A person who applies the principles of philosophy to the conduct of their life, as by acting calmly and rationally in the face of inevitable change."
+        ],
+        [
+          "n",
+          "(archaic) A student, scholar, or expert in any branch of knowledge, especially those branches studied prior to being considered part of pure science."
+        ],
+        [
+          "n",
+          "(obsolete) An alchemist."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "reminds": {
+      "word": "reminds",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To cause one to experience a memory (of someone or something); to bring to the notice or consideration (of a person)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "son": {
+      "word": "son",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One's male offspring."
+        ],
+        [
+          "n",
+          "A male adopted person in relation to his adoptive parents."
+        ],
+        [
+          "n",
+          "A male person who has such a close relationship with an older or otherwise more authoritative person that he can be regarded as a son of the other person."
+        ],
+        [
+          "n",
+          "A familiar address to a male person from an older or otherwise more authoritative person."
+        ],
+        [
+          "n",
+          "(UK, New York City, colloquial) An informal address to a friend or person of equal authority."
+        ],
+        [
+          "n",
+          "A person regarded as the product of some place."
+        ],
+        [
+          "n",
+          "A male person considered to have been significantly shaped by social conflict."
+        ],
+        [
+          "v",
+          "(transitive) To produce (i.e. bear, father, beget) a son."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "stones": {
+      "word": "stones",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The Rolling Stones, a very successful British rock band formed in the 1960s, still together in the 21st century"
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "n",
+          "(slang) Courage."
+        ],
+        [
+          "n",
+          "(slang) Testicles; balls."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "teach": {
+      "word": "teach",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(ditransitive) To pass on knowledge to."
+        ],
+        [
+          "v",
+          "(ditransitive) To cause (someone) to learn or understand (something)."
+        ],
+        [
+          "v",
+          "(intransitive, stative) To pass on knowledge generally, especially as one's profession; to act as a teacher."
+        ],
+        [
+          "n",
+          "(informal, usually as a term of address) teacher"
+        ],
+        [
+          "v",
+          "(ditransitive) To cause to know the disagreeable consequences of some action."
+        ],
+        [
+          "v",
+          "(obsolete, transitive) To show (someone) the way; to guide, conduct; to point, indicate."
+        ],
+        [
+          "n",
+          "A surname. Most commonly associated with the pirate Blackbeard, who gave his real name as Edward Teach, Thatch, or Tack."
+        ],
+        [
+          "n",
+          "(slang) Nickname for a teacher."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "taught": {
+      "word": "taught",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Misspelling of taut. [(also figuratively) Under tension, like a stretched bowstring, rope, or sail; tight.]"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "thinkers": {
+      "word": "thinkers",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One who spends time thinking, contemplating or meditating."
+        ],
+        [
+          "n",
+          "An intellectual, such as a philosopher or theologian."
+        ],
+        [
+          "n",
+          "(slang) The brain; the mind."
+        ],
+        [
+          "n",
+          "(slang) A poser; a conundrum that requires some thinking."
         ]
       ],
       "sentences": [],
