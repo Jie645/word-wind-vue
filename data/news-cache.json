@@ -6,6 +6,20 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261228-harry-potter-series.html",
+      "title": "Critics review first episodes of new Harry Potter series",
+      "url": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html",
+      "date": "28th December",
+      "dateIso": "2026-12-28",
+      "kind": "Harder",
+      "summary": "Critics review first episodes of new Harry Potter series 28th December - \"Harder\"",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html"
+      }
+    },
+    {
       "id": "2612/261224-greek-mosaic.html",
       "title": "Mosaic found where Aristotle taught Alexander the Great",
       "url": "https://breakingnewsenglish.com/2612/261224-greek-mosaic.html",
@@ -201,7 +215,7 @@
       "date": "9th November",
       "dateIso": "2026-11-09",
       "kind": "Harder",
-      "summary": "Chef fired for refusing to put pineapple on pizza 9th November - \"Harder\"",
+      "summary": "Chef fired for refusing to put pineapple on pizza",
       "availableLevels": {
         "4": "https://breakingnewsenglish.com/2611/261109-pineapple-on-pizza-4.html",
         "5": "https://breakingnewsenglish.com/2611/261109-pineapple-on-pizza-5.html",
@@ -715,101 +729,9 @@
         "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
         "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
       }
-    },
-    {
-      "id": "2607/260706-flamingo-revolution.html",
-      "title": "'Flamingo Revolution' protestors clash with police",
-      "url": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html",
-      "date": "6th July",
-      "dateIso": "2026-07-06",
-      "kind": "Harder",
-      "summary": "'Flamingo Revolution' protestors clash with police",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html",
-        "5": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html",
-        "6": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html": {
-      "id": "2607/260706-flamingo-revolution.html",
-      "title": "'Flamingo Revolution' protestors clash with police",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 4 · B1-B2",
-      "levelBand": "B1-B2",
-      "resolvedLevel": 4,
-      "requestedLevel": 4,
-      "fallback": false,
-      "minutes": 1,
-      "words": 141,
-      "published": "6th July",
-      "summary": "'Flamingo Revolution' protestors clash with police",
-      "paragraphs": [
-        "Protestors in Albania have clashed with police over a planned luxury resort. Police responded with tear gas and water cannon. The resort is backed by Donald Trump's son-in-law. The protests are being dubbed the 'flamingo revolution'. This is because the planned complex is in a wildlife area that is home to thousands of flamingos. It would destroy habitat used by the birds. Protestors want Albania's prime minister to resign or stop the resort.",
-        "The resort could be built on the Albanian coast. However, there is neither planning permission nor an environmental impact assessment. Despite this, bulldozers are on the site and large areas have been fenced off. Woodland and sand dunes have been cleared. In addition, a 7 km-long road has been built. Albania's government said the resort would transform the economy. However, the resort could be bad for Albania's EU membership."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html",
-        "5": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html",
-        "6": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html": {
-      "id": "2607/260706-flamingo-revolution.html",
-      "title": "'Flamingo Revolution' protestors clash with police",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 5 · B2-C1",
-      "levelBand": "B2-C1",
-      "resolvedLevel": 5,
-      "requestedLevel": 5,
-      "fallback": false,
-      "minutes": 2,
-      "words": 179,
-      "published": "6th July",
-      "summary": "'Flamingo Revolution' protestors clash with police",
-      "paragraphs": [
-        "Protestors in Albania have clashed with police over a planned luxury resort on a nature reserve. Police responded with tear gas and water cannon. The proposed resort is backed by Donald Trump's son-in-law, Jared Kushner. The daily protests are being dubbed the 'flamingo revolution'. This is because the planned hotel complex is in a wildlife area that is home to thousands of flamingos. Demonstrators say construction would destroy habitat used by migratory birds. Many protestors are calling for Prime Minister Edi Rama to resign. They want him to stop the resort going ahead.",
-        "The resort could be built on the coast of Albania's Adriatic Sea. However, there is no planning permission and an environmental impact assessment has not been conducted. Despite this, many bulldozers are on the site and large areas have been fenced off. Woodland has been cut down and sand dunes have been cleared. A 7 km-long road has also been constructed. Albania's government said the resort was necessary to transform the country's economy. However, the European Union has warned construction could cause problems for Albania's EU membership."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html",
-        "5": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html",
-        "6": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html": {
-      "id": "2607/260706-flamingo-revolution.html",
-      "title": "'Flamingo Revolution' protestors clash with police",
-      "titleZh": "",
-      "tag": "Harder",
-      "level": "Level 6 · C1-C2",
-      "levelBand": "C1-C2",
-      "resolvedLevel": 6,
-      "requestedLevel": 6,
-      "fallback": false,
-      "minutes": 2,
-      "words": 221,
-      "published": "6th July",
-      "summary": "'Flamingo Revolution' protestors clash with police",
-      "paragraphs": [
-        "Thousands of protestors in Albania have clashed with police over the planned construction of a luxury resort on a nature reserve. Police have responded with tear gas and water cannon. The proposed development is backed by Donald Trump's son-in-law, Jared Kushner. The protests are part of daily rallies that are being dubbed the 'flamingo revolution'. This is because the planned resort is on a pristine wildlife area that is home to thousands of flamingos. Demonstrators say the project would destroy habitats used by migratory birds. Many of those taking to the streets are calling for the resignation of Prime Minister Edi Rama. They want him to reverse his decision to allow the resort to go ahead.",
-        "The land at the heart of the demonstrations is at the Narta Lagoon on the coast of Albania's Adriatic Sea. Even though planning permission has not been granted and an environmental impact assessment has not been conducted, work has gone ahead. There are many bulldozers on the site and large areas have been fenced off. Protestors report that woodland has been cut down and sand dunes have been cleared. A 7 km-long road has also been constructed along a peninsula. Albania's government said the resort was necessary to help transform the country's economy. However, the European Union has warned the resort could hinder Albania's EU membership."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html",
-      "availableLevels": {
-        "4": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-4.html",
-        "5": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution-5.html",
-        "6": "https://breakingnewsenglish.com/2607/260706-flamingo-revolution.html"
-      }
-    },
     "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html": {
       "id": "2607/260709-buckingham-palace.html",
       "title": "Prince Harry not allowed to stay at Buckingham Palace",
@@ -4093,7 +4015,7 @@
       "minutes": 1,
       "words": 156,
       "published": "9th November",
-      "summary": "Chef fired for refusing to put pineapple on pizza 9th November - \"Harder\"",
+      "summary": "Chef fired for refusing to put pineapple on pizza",
       "paragraphs": [
         "An Italian chef in Australia has been fired for refusing to put ham and pineapple on pizzas. He tried to get his job back, but he failed. The chef said topping pizzas with pineapple was an \"insult to his culture\". His employer stated that the chef's refusal was just one of several workplace issues. The chef did not get his job back because he submitted the paperwork after the deadline. The chef has since found a job at a different Italian restaurant.",
         "The Hawaiian pizza was reportedly created in Canada in 1962 after a chef used ham and pineapple as toppings. The issue of pineapple on pizza has divided public opinion since then. Pizza lovers are shocked at the idea. The restaurant owner in Australia said pineapple was not his \"absolute favourite\" topping, but he would not \"turn his nose up at it\". Many restaurant owners say customers should be able to choose whatever toppings they like."
@@ -4119,7 +4041,7 @@
       "minutes": 2,
       "words": 201,
       "published": "9th November",
-      "summary": "Chef fired for refusing to put pineapple on pizza 9th November - \"Harder\"",
+      "summary": "Chef fired for refusing to put pineapple on pizza",
       "paragraphs": [
         "An Italian chef in Australia has been fired for refusing to put pineapple on pizzas. He tried to fight his dismissal and get his job back, but he failed. The chef said topping pizzas with the tropical fruit was an \"insult to his culture\". He claimed he was sacked from a restaurant after repeatedly refusing to make pineapple and ham pizzas for diners. His employer stated that the chef's refusal was one of several workplace issues. The chef's application to get his job back failed because he submitted it after the deadline. The chef has since found a job at another Italian restaurant.",
         "The question of whether pineapple belongs on a pizza divides public opinion. Pizza lovers are shocked at the idea, but pineapple on pizza is on menus in many countries. The Hawaiian pizza was reportedly created in Canada in 1962 after a chef used ham and pineapple as toppings. The restaurant owner in Australia admitted that while pineapple was not his \"absolute favourite\" topping, he would not \"turn his nose up at it\". Many restaurant owners say customers should be free to enjoy whatever toppings they choose. Hawaiian pizza is very popular, but many Italians dislike the idea of it."
@@ -4145,7 +4067,7 @@
       "minutes": 2,
       "words": 224,
       "published": "9th November",
-      "summary": "Chef fired for refusing to put pineapple on pizza 9th November - \"Harder\"",
+      "summary": "Chef fired for refusing to put pineapple on pizza",
       "paragraphs": [
         "An Italian chef in Brisbane, Australia, has been fired for refusing to put pineapple on pizzas, among other reasons. He went to the Fair Work Commission to fight his dismissal, but failed to get his job back. The chef stated that topping pizzas with the tropical fruit was an \"insult to his culture\". He claimed he was sacked from a restaurant in May after repeatedly refusing his boss's instructions to make pineapple and ham pizzas for diners. His employer contended that the refusal was one of several workplace issues. The commission rejected the chef's application because it was submitted after the deadline. The chef has since found a job at another Italian restaurant.",
         "The question of whether pineapple belongs on pizza is a controversial one. It continues to divide public opinion. Pizza purists are aghast at the idea, but it is an established menu staple in many countries. The Hawaiian pizza was reportedly invented in Canada in 1962 after a chef used ham and pineapple as toppings. The restaurant owner expressed his opinion on it. He admitted that while the pizza was not his \"absolute favourite,\" he would not \"turn his nose up at it\". Many restaurateurs insist that customers should be free to enjoy whatever ingredients and toppings they choose. Although the Hawaiian pizza is popular internationally, many Italians regard it as \"culinary heresy\"."
@@ -5380,6 +5302,84 @@
         "1": "https://breakingnewsenglish.com/2612/261224-greek-mosaic-1.html",
         "2": "https://breakingnewsenglish.com/2612/261224-greek-mosaic-2.html",
         "3": "https://breakingnewsenglish.com/2612/261224-greek-mosaic.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html": {
+      "id": "2612/261228-harry-potter-series.html",
+      "title": "Critics review first episodes of new Harry Potter series",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 4 · B1-B2",
+      "levelBand": "B1-B2",
+      "resolvedLevel": 4,
+      "requestedLevel": 4,
+      "fallback": false,
+      "minutes": 1,
+      "words": 155,
+      "published": "28th December",
+      "summary": "Critics review first episodes of new Harry Potter series 28th December - \"Harder\"",
+      "paragraphs": [
+        "The new Harry Potter series has received many positive reviews. The first two episodes of Harry Potter and the Philosopher's Stone were released on Christmas Day. The show is the second screen version of J.K. Rowling's first novel. The series will eventually cover all seven of the Harry Potter novels. It will take 10 years to make. Each season will have eight hour-long episodes. This gives the producers more time to explore the books' stories.",
+        "J.K. Rowling was \"delighted\" with the new episodes. Hardcore fans were too. They liked how the shows stayed faithful to the books, and the extra details in the backstories. One fan said the series was \"more believable than the films\". A UK newspaper gave the series four stars and said it was \"quite a thrill\". In contrast, another newspaper gave it two stars and called it a \"cash grab\". However, the paper said the attention to detail was \"breathtaking\"."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html": {
+      "id": "2612/261228-harry-potter-series.html",
+      "title": "Critics review first episodes of new Harry Potter series",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 5 · B2-C1",
+      "levelBand": "B2-C1",
+      "resolvedLevel": 5,
+      "requestedLevel": 5,
+      "fallback": false,
+      "minutes": 2,
+      "words": 191,
+      "published": "28th December",
+      "summary": "Critics review first episodes of new Harry Potter series 28th December - \"Harder\"",
+      "paragraphs": [
+        "The new Harry Potter series has received many positive reviews from critics and fans. The first two episodes of Harry Potter and the Philosopher's Stone were released on Christmas Day. The show is the second screen version of J.K. Rowling's first novel. The movie was released in 2001 and was a great commercial success. The series will eventually cover all seven of the Harry Potter novels. It will take 10 years to complete. Each season will have eight hour-long episodes. This gives the producers more opportunities to explore the books' characters and storylines.",
+        "J.K. Rowling was \"delighted\" with the new episodes. She hoped fans would also love it. Hardcore fans praised the shows staying faithful to the books, and the extra details in the backstories. One fan said the series was \"more believable than the films\". The Times newspaper in the UK gave it four stars and said it was \"quite a thrill\". In contrast, The Independent gave it two stars and called it a \"pointless cash grab\". However, the newspaper said the attention to detail was \"breathtaking\". On Rotten Tomatoes, the series received initial scores of 83 per cent from critics."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html": {
+      "id": "2612/261228-harry-potter-series.html",
+      "title": "Critics review first episodes of new Harry Potter series",
+      "titleZh": "",
+      "tag": "Harder",
+      "level": "Level 6 · C1-C2",
+      "levelBand": "C1-C2",
+      "resolvedLevel": 6,
+      "requestedLevel": 6,
+      "fallback": false,
+      "minutes": 2,
+      "words": 223,
+      "published": "28th December",
+      "summary": "Critics review first episodes of new Harry Potter series 28th December - \"Harder\"",
+      "paragraphs": [
+        "The much-anticipated new Harry Potter series has received largely positive reviews from critics and fans. The first two episodes of Harry Potter and the Philosopher's Stone were released on Christmas Day by the streaming platform HBO Max. The show is the second screen adaptation of J.K. Rowling's first novel. The first was the 2001 movie released to great acclaim and commercial success. The HBO series will eventually adapt all seven of the Harry Potter novels. It will take a decade to complete. Each season will consist of eight hour-long episodes. This gives the producers more opportunities to explore the books' characters and storylines than the films did.",
+        "J.K. Rowling said she was \"delighted\" with the new production and hoped \"fans love it as much as I do\". Hardcore fans praised the show's faithful adaptation of the books and the extra details in the backstories. One fan called it a \"wonderful adaptation\", while another said it was \"more believable than the films\". The Times newspaper in the UK awarded it four stars, describing it as \"quite a thrill\". In contrast, The Independent gave it two stars and called it a \"pointless cash grab\". However, the newspaper did say that the \"attention to detail is breathtaking\". On Rotten Tomatoes, the series received initial scores of 83 per cent from critics and 78 per cent from audiences."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html",
+      "availableLevels": {
+        "4": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+        "5": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
+        "6": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html"
       }
     }
   }

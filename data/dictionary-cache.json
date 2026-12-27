@@ -1,7 +1,7 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3758,
-  "failed": 22,
+  "count": 3797,
+  "failed": 23,
   "words": {
     "ability": {
       "word": "ability",
@@ -126945,6 +126945,1387 @@
         [
           "n",
           "(slang) A poser; a conundrum that requires some thinking."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "acclaim": {
+      "word": "acclaim",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To express great approval (for)."
+        ],
+        [
+          "v",
+          "(Canada, politics) To elect (a politician, etc.) to an office automatically because no other candidates run; elect by acclamation."
+        ],
+        [
+          "v",
+          "(transitive, rare) To salute or praise with great approval; to compliment; to applaud; to welcome enthusiastically."
+        ],
+        [
+          "v",
+          "(transitive) To declare by acclamations."
+        ],
+        [
+          "n",
+          "(poetic) An acclamation; a shout of applause."
+        ],
+        [
+          "v",
+          "(archaic, transitive) To shout; to call out."
+        ],
+        [
+          "v",
+          "(transitive, obsolete) To claim."
+        ],
+        [
+          "n",
+          "(obsolete) A claim."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "adapt": {
+      "word": "adapt",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To fit by alteration; to modify or remodel for a different purpose; to adjust."
+        ],
+        [
+          "v",
+          "(transitive) To make suitable; to make to correspond; to fit or suit."
+        ],
+        [
+          "v",
+          "(transitive) To make by altering or fitting something else; to produce by change of form or character."
+        ],
+        [
+          "v",
+          "(intransitive) To make oneself comfortable to a new thing."
+        ],
+        [
+          "adj",
+          "Adapted; fit; suited; suitable; apt."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "breathtaking": {
+      "word": "breathtaking",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "stunningly beautiful; amazing"
+        ],
+        [
+          "adj",
+          "(by extension) Very surprising or shocking; to such a degree as to cause astonishment."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "audiences": {
+      "word": "audiences",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A group of people within hearing; specifically, a large gathering of people listening to or watching a performance, speech, etc."
+        ],
+        [
+          "n",
+          "A widespread or nationwide viewing or listening public, as of a TV or radio network or program."
+        ],
+        [
+          "n",
+          "The readership of a book or other written publication."
+        ],
+        [
+          "n",
+          "A following."
+        ],
+        [
+          "n",
+          "A formal meeting with a state or religious dignitary."
+        ],
+        [
+          "n",
+          "(now rare) Hearing; the condition or state of hearing or listening."
+        ],
+        [
+          "n",
+          "(historical) An audiencia (judicial court of the Spanish empire), or the territory administered by it."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "adaptation": {
+      "word": "adaptation",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) The process of adapting something or becoming adapted to a situation; adjustment, modification."
+        ],
+        [
+          "n",
+          "(countable) A change that is made or undergone to suit a condition or environment."
+        ],
+        [
+          "n",
+          "(uncountable, evolutionary theory) The process of change that an organism undergoes to be better suited to its environment."
+        ],
+        [
+          "n",
+          "(countable, evolutionary theory) An instance of an organism undergoing change, or the structure or behavior that is changed."
+        ],
+        [
+          "n",
+          "(uncountable) The process of adapting an artistic work from a different medium."
+        ],
+        [
+          "n",
+          "(countable, authorship) An artistic work that has been adapted from a different medium."
+        ],
+        [
+          "n",
+          "(sociology) The means by which social groups adapt to different social and physical environments."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "characters": {
+      "word": "characters",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "the twenty-first studio album by American singer-songwriter Stevie Wonder, released in late 1987 on Tamla Records."
+        ],
+        [
+          "N",
+          "a solo album by guitarist John Abercrombie, recorded in May 1977 and released on ECM Records in May of the following year."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "consist": {
+      "word": "consist",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(rail transport) A lineup or sequence of railroad carriages or cars, with or without a locomotive, that form a unit."
+        ],
+        [
+          "v",
+          "(archaic, intransitive) To exist or be compatible."
+        ],
+        [
+          "v",
+          "(obsolete, copulative) To be."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "contrast": {
+      "word": "contrast",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(countable) A difference between two objects, people or concepts."
+        ],
+        [
+          "n",
+          "(countable) Something that is opposite of or strikingly different from something else."
+        ],
+        [
+          "n",
+          "(countable) A difference in lightness, brightness or hue between two colours that makes them more or less distinguishable."
+        ],
+        [
+          "n",
+          "(uncountable) The degree of this difference."
+        ],
+        [
+          "n",
+          "(countable) A control on a television, etc, that adjusts the amount of contrast in the images being displayed."
+        ],
+        [
+          "v",
+          "(transitive) To set in opposition in order to show the difference or differences between; to counterpoint."
+        ],
+        [
+          "v",
+          "(intransitive, often with with) To form a contrast."
+        ],
+        [
+          "n",
+          "(countable, uncountable, rhetoric) Antithesis."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "delighted": {
+      "word": "delighted",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Greatly pleased."
+        ],
+        [
+          "adj",
+          "Filled with wonder and delight."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "detail": {
+      "word": "detail",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An individual feature, fact, or other item, considered separately from the whole of which it is a part."
+        ],
+        [
+          "n",
+          "(countable) A part small enough to escape casual notice."
+        ],
+        [
+          "n",
+          "(uncountable) The small parts that can escape casual notice."
+        ],
+        [
+          "n",
+          "(uncountable) A profusion of details."
+        ],
+        [
+          "n",
+          "A part considered trivial enough to ignore."
+        ],
+        [
+          "n",
+          "(countable) A person's name, address and other personal information."
+        ],
+        [
+          "v",
+          "(transitive) To explain in detail."
+        ],
+        [
+          "v",
+          "(transitive) To clean carefully (particularly of road vehicles, always pronounced. /ˈdiːteɪl/)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "backstories": {
+      "word": "backstories",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "believable": {
+      "word": "believable",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Capable of being believed; credible."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "episodes": {
+      "word": "episodes",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "the quarterly journal of the International Union of Geological Sciences, published in Seoul, Korea."
+        ],
+        [
+          "N",
+          "a ballet choreographed by Martha Graham and George Balanchine, to compositions by Anton Webern."
+        ],
+        [
+          "N",
+          "a television sitcom created by David Crane and Jeffrey Klarik and produced by Hat Trick Productions."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "faithful": {
+      "word": "faithful",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Loyal; adhering firmly to person or cause."
+        ],
+        [
+          "adj",
+          "Having faith."
+        ],
+        [
+          "adj",
+          "Reliable; worthy of trust."
+        ],
+        [
+          "adj",
+          "Consistent with reality."
+        ],
+        [
+          "adj",
+          "Engaging in sexual relations only with one's spouse or long-term sexual partner."
+        ],
+        [
+          "adj",
+          "(mathematics) Injective in specific contexts, e.g. of representations in representation or functors in category theory."
+        ],
+        [
+          "adj",
+          "(ring theory) Of a module, whose annihilator is zero."
+        ],
+        [
+          "n",
+          "(in the plural) The practicing members of a religion or followers of a cause."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "grab": {
+      "word": "grab",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(transitive) To grip suddenly; to seize; to clutch."
+        ],
+        [
+          "v",
+          "(intransitive) To make a sudden grasping or clutching motion (at something)."
+        ],
+        [
+          "v",
+          "(informal) To quickly collect, retrieve, or take."
+        ],
+        [
+          "v",
+          "(transitive) To grip the attention of; to enthrall or interest."
+        ],
+        [
+          "v",
+          "To take the opportunity of."
+        ],
+        [
+          "v",
+          "To restrain someone; to arrest."
+        ],
+        [
+          "n",
+          "(countable) A sudden snatch at something."
+        ],
+        [
+          "v",
+          "(informal) To consume something quickly."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "hbo": {
+      "word": "hbo",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(television) Initialism of Home Box Office, a premium movie and entertainment channel."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "hardcore": {
+      "word": "hardcore",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Having an extreme dedication to a certain activity."
+        ],
+        [
+          "adj",
+          "(colloquial) Particularly intense; thrillingly dangerous or erratic; desirably violent in appearance; pleasing or \"cool\" due to intensity or danger."
+        ],
+        [
+          "adj",
+          "So hard as to require extreme dedication to complete."
+        ],
+        [
+          "adj",
+          "Obscene or explicit."
+        ],
+        [
+          "adj",
+          "(pornography) Depicting penetration and abnormal sexual activity."
+        ],
+        [
+          "adj",
+          "(music) Faster or more intense than the regular style."
+        ],
+        [
+          "adj",
+          "Resistant to change."
+        ],
+        [
+          "adv",
+          "(colloquial) In a hardcore manner; intensely or extremely."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "hour-long": {
+      "word": "hour-long",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "An hour in length; lasting for an hour."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "independent": {
+      "word": "independent",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Not dependent; not contingent or depending on something else; free."
+        ],
+        [
+          "adj",
+          "(politics) Not affiliated with any political party."
+        ],
+        [
+          "n",
+          "A candidate or voter not affiliated with any political party, a freethinker, free of a party platform."
+        ],
+        [
+          "adj",
+          "Not subject to bias or influence; self-directing."
+        ],
+        [
+          "adj",
+          "Separate from; exclusive; irrespective."
+        ],
+        [
+          "adj",
+          "Providing a comfortable livelihood."
+        ],
+        [
+          "n",
+          "A neutral or uncommitted person."
+        ],
+        [
+          "n",
+          "A small, privately owned business."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "max": {
+      "word": "max",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(informal) Maximum; maximal."
+        ],
+        [
+          "adv",
+          "(informal) at the most; maximum."
+        ],
+        [
+          "n",
+          "(informal) An extreme, a great extent."
+        ],
+        [
+          "v",
+          "(usually with out) To reach the limit; to reach the maximum."
+        ],
+        [
+          "v",
+          "(informal, especially in present particple) To relax."
+        ],
+        [
+          "n",
+          "(obsolete, slang) Gin."
+        ],
+        [
+          "n",
+          "A male given name from Latin."
+        ],
+        [
+          "n",
+          "A diminutive of the male given names Maximilian or Maxwell."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "novel": {
+      "word": "novel",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A work of prose fiction, longer than a novella."
+        ],
+        [
+          "adj",
+          "Original, especially in an interesting way; new and striking; not of the typical or ordinary type."
+        ],
+        [
+          "adj",
+          "Newly made, formed or evolved; having no precedent; of recent origin; new."
+        ],
+        [
+          "n",
+          "(obsolete) A novelty; something new."
+        ],
+        [
+          "n",
+          "(historical) A fable; a short tale, especially one of many making up a larger work."
+        ],
+        [
+          "n",
+          "(classical studies, historical) A new legal constitution in ancient Rome."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "novels": {
+      "word": "novels",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A work of prose fiction, longer than a novella."
+        ],
+        [
+          "n",
+          "(obsolete) A novelty; something new."
+        ],
+        [
+          "n",
+          "(historical) A fable; a short tale, especially one of many making up a larger work."
+        ],
+        [
+          "n",
+          "(classical studies, historical) A new legal constitution in ancient Rome."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "paper": {
+      "word": "paper",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A sheet material typically used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water."
+        ],
+        [
+          "n",
+          "A written document, generally shorter than a book; usually written as a school assignment or a government report."
+        ],
+        [
+          "n",
+          "A written document that reports scientific or academic research and is usually subjected to peer review before publication in a scientific journal (as a journal article or the manuscript for one) or in the proceedings of a scientific or academic meeting (such as a conference, workshop, or symposium)."
+        ],
+        [
+          "n",
+          "(rock paper scissors) An open hand (a handshape resembling a sheet of paper), that beats rock and loses to scissors. It loses to lizard and beats Spock in rock-paper-scissors-lizard-Spock."
+        ],
+        [
+          "n",
+          "(slang) Money."
+        ],
+        [
+          "n",
+          "(finance, uncountable) Any financial assets other than specie, including paper money, commercial paper, and others."
+        ],
+        [
+          "n",
+          "(British, Hong Kong) A set of examination questions to be answered at one session."
+        ],
+        [
+          "n",
+          "(New Zealand, countable or uncountable) A university course."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "platform": {
+      "word": "platform",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A raised stage from which speeches are made and on which musical and other performances are made."
+        ],
+        [
+          "n",
+          "A raised floor for any purpose, e.g. for workmen during construction, or formerly for military cannon."
+        ],
+        [
+          "n",
+          "(figurative) A place or an opportunity to express one's opinion."
+        ],
+        [
+          "n",
+          "(figurative) Something that allows an enterprise to advance."
+        ],
+        [
+          "n",
+          "(politics, figurative) A political stance on a broad set of issues, which are called planks."
+        ],
+        [
+          "n",
+          "(transport) A raised structure or other area alongside rails or a driveway alongside which vehicles stop to take in and discharge passengers."
+        ],
+        [
+          "n",
+          "(Internet) A software system used to provide online services to clients, such as social media, e-commerce, or cloud computing."
+        ],
+        [
+          "n",
+          "(computing) A particular operating system or environment such as a database or other specific software; a particular type of computer or microprocessor, used for running other software."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "pointless": {
+      "word": "pointless",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Having no purpose; purposeless; unable to effect an aim."
+        ],
+        [
+          "adj",
+          "Having no prominent or important feature, as of an argument, discourse, etc."
+        ],
+        [
+          "adj",
+          "Having no point or sharp tip; terminating squarely or in a rounded end."
+        ],
+        [
+          "adj",
+          "(sports, games) Having no points"
+        ],
+        [
+          "adj",
+          "(mathematics) Without points."
+        ],
+        [
+          "adj",
+          "(programming, derogatory) Point-free; employing the tacit programming paradigm."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "potter": {
+      "word": "potter",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "One who makes pots and other ceramic wares."
+        ],
+        [
+          "n",
+          "One who places flowers or other plants inside their pots."
+        ],
+        [
+          "n",
+          "One who pots meats or other eatables."
+        ],
+        [
+          "n",
+          "One who hawks crockery or earthenware."
+        ],
+        [
+          "v",
+          "(British) To act in a vague or unmotivated way; to fuss about with unimportant things."
+        ],
+        [
+          "v",
+          "(British) To move slowly or aimlessly. (Often potter about, potter around.)"
+        ],
+        [
+          "n",
+          "The red-bellied terrapin, Pseudemys rubriventris (species of turtle)."
+        ],
+        [
+          "n",
+          "The chicken turtle, Deirochelys reticularia."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "producers": {
+      "word": "producers",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(economics) An individual or organization that creates goods and services."
+        ],
+        [
+          "n",
+          "One who produces an artistic production, such as an album, a theater production, a film, a TV program, a video game, and so on."
+        ],
+        [
+          "n",
+          "(biology) An organism that produces complex organic compounds from simple molecules and an external source of energy."
+        ],
+        [
+          "n",
+          "(UK, Ireland, slang) An arrest for speeding after which the driver is allowed seven (in the UK) or ten (in Ireland) days to produce his/her driving licence and related documents at a police station."
+        ],
+        [
+          "n",
+          "(archaic) A furnace for producing combustible gas for fuel."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "quite": {
+      "word": "quite",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adv",
+          "To the greatest extent or degree; completely, entirely."
+        ],
+        [
+          "adv",
+          "To a moderate extent or degree; somewhat, rather."
+        ],
+        [
+          "adv",
+          "With verbs, especially past participles."
+        ],
+        [
+          "adv",
+          "With predicative adjectives."
+        ],
+        [
+          "adv",
+          "With attributive adjectives, following an (especially indefinite) article; chiefly as expressing contrast, difference etc."
+        ],
+        [
+          "adv",
+          "Preceding nouns introduced by the indefinite article. Chiefly in negative constructions."
+        ],
+        [
+          "adv",
+          "With plain adjectives, past participles, and adverbs."
+        ],
+        [
+          "adv",
+          "Coming before the definite article and an attributive superlative."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "rotten": {
+      "word": "rotten",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of perishable items, overridden with bacteria and other infectious agents."
+        ],
+        [
+          "adj",
+          "In a state of decay."
+        ],
+        [
+          "adj",
+          "Bad or terrible."
+        ],
+        [
+          "adj",
+          "Of stone or rock, crumbling or friable; in a loose or disintegrated state."
+        ],
+        [
+          "adj",
+          "Cruel, mean or immoral."
+        ],
+        [
+          "adj",
+          "(UK, Ireland, Australia, slang) Very drunk, intoxicated."
+        ],
+        [
+          "adv",
+          "To an extreme degree."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "rowling": {
+      "word": "rowling",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "J. K. Rowling, author of Harry Potter."
+        ],
+        [
+          "n",
+          "A surname."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "scores": {
+      "word": "scores",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(slang, UK) A bag of cannabis worth £20."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "screen": {
+      "word": "screen",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A physical divider intended to block an area from view, or provide shelter from something dangerous."
+        ],
+        [
+          "n",
+          "A material woven from fine wires intended to block animals or large particles from passing while allowing gasses, liquids and finer particles to pass."
+        ],
+        [
+          "n",
+          "(mining, quarrying) A frame supporting a mesh of bars or wires used to classify fragments of stone by size, allowing the passage of fragments whose a diameter is smaller than the distance between the bars or wires."
+        ],
+        [
+          "n",
+          "(baseball) The protective netting which protects the audience from flying objects"
+        ],
+        [
+          "n",
+          "(printing) A stencil upon a framed mesh through which paint is forced onto printed-on material; the frame with the mesh itself."
+        ],
+        [
+          "n",
+          "(by analogy) Searching through a sample for a target; an act of screening, or the method for it."
+        ],
+        [
+          "n",
+          "(genetics) A technique used to identify genes so as to study gene functions."
+        ],
+        [
+          "n",
+          "Various forms or formats of information display"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "season": {
+      "word": "season",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Each of the four divisions of a year: spring, summer, autumn (fall) and winter"
+        ],
+        [
+          "n",
+          "A period of the year when something particular happens."
+        ],
+        [
+          "n",
+          "A period of the year in which a place is most busy or frequented for business, amusement, etc."
+        ],
+        [
+          "n",
+          "(Canada, US, Australia, broadcasting) A group of episodes of a television or radio program broadcast in regular intervals with a long break between each group, usually with one year between the beginning of each."
+        ],
+        [
+          "n",
+          "(cricket) The period over which a series of Test matches are played."
+        ],
+        [
+          "n",
+          "(video games) The full set of downloadable content for a game, which can be purchased with a season pass."
+        ],
+        [
+          "n",
+          "(video games) A fixed period of time in a massively multiplayer online game in which new content (themes, rules, modes, etc.) becomes available, sometimes replacing earlier content."
+        ],
+        [
+          "v",
+          "(transitive) To habituate, accustom, or inure (someone or something) to a particular use, purpose, or circumstance."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "stone": {
+      "word": "stone",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable, geology) A hard earthen substance that can form rocks; especially, such substance when regarded as a building material."
+        ],
+        [
+          "n",
+          "(countable, geology) A piece of such material: a rock or a pebble."
+        ],
+        [
+          "n",
+          "A gemstone, a jewel, especially a diamond."
+        ],
+        [
+          "n",
+          "(British) A unit of weight equal to 14 pounds (≈6.3503 kilograms), formerly used for various commodities (wool, cheese, etc.), but now principally used for personal weight. Abbreviated as st."
+        ],
+        [
+          "n",
+          "(botany) The central part of some fruits, particularly drupes; consisting of the seed and a hard endocarp layer."
+        ],
+        [
+          "n",
+          "(medicine) A hard, stone-like deposit."
+        ],
+        [
+          "n",
+          "(board games) A playing piece made of any hard material, used in various board games such as backgammon and go."
+        ],
+        [
+          "n",
+          "A dull light grey or beige, like that of some stones."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "storylines": {
+      "word": "storylines",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(literature) The plot of a story."
+        ],
+        [
+          "n",
+          "(climate science) A narrative description of a given modeling scenario, highlighting its main characteristics and underlying technical and socioeconomic drivers."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "streaming": {
+      "word": "streaming",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(computing) The transmission of digital audio or video, or the reception or playback of such data without first storing it."
+        ],
+        [
+          "n",
+          "(Internet) Synonym of livestreaming."
+        ],
+        [
+          "adj",
+          "Flowing or moving in continuous succession, like fluid in a stream."
+        ],
+        [
+          "n",
+          "Movement as a stream."
+        ],
+        [
+          "n",
+          "(UK, education) Division of classes into academic streams."
+        ],
+        [
+          "n",
+          "The working of alluvial deposits to obtain ore."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "thrill": {
+      "word": "thrill",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "v",
+          "(ergative) To suddenly excite someone, or to give someone great pleasure; to (figuratively) electrify; to experience such a sensation."
+        ],
+        [
+          "n",
+          "A trembling or quivering, especially one caused by emotion; a frisson."
+        ],
+        [
+          "n",
+          "(figurative) A cause of sudden excitement; a kick."
+        ],
+        [
+          "v",
+          "(ergative) To (cause something to) tremble or quiver."
+        ],
+        [
+          "n",
+          "(medicine) A slight quivering of the heart that accompanies a cardiac murmur."
+        ],
+        [
+          "v",
+          "(machining) To drill and thread in one operation, using a tool bit that cuts the hole and the threads in one series of computer-controlled movements."
+        ],
+        [
+          "v",
+          "(obsolete) To perforate by a pointed instrument; to bore; to transfix; to drill."
+        ],
+        [
+          "v",
+          "(obsolete) To hurl; to throw; to cast."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "tomatoes": {
+      "word": "tomatoes",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The savory fruit of this plant, most often red when ripe, treated as a vegetable in horticulture and cooking."
+        ],
+        [
+          "n",
+          "A widely cultivated plant, Solanum lycopersicum, having edible fruit."
+        ],
+        [
+          "n",
+          "A shade of red, the colour typical of a ripe tomato."
+        ],
+        [
+          "n",
+          "(slang) An attractive woman."
+        ],
+        [
+          "n",
+          "(slang) A stupid act or person."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "wonderful": {
+      "word": "wonderful",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Surprisingly excellent; very good or admirable, extremely impressive."
+        ],
+        [
+          "adj",
+          "Tending to excite wonder; surprising, extraordinary."
+        ],
+        [
+          "adv",
+          "(dialect) Exceedingly, to a great extent."
         ]
       ],
       "sentences": [],
