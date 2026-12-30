@@ -6,6 +6,21 @@
   "failed": 0,
   "items": [
     {
+      "id": "2612/261231-attack-on-cuba.html",
+      "title": "US attacks Cuban naval shipyard",
+      "url": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html",
+      "date": "31st December",
+      "dateIso": "2026-12-31",
+      "kind": "Easier",
+      "summary": "US attacks Cuban naval shipyard 31st December - \"Easier\"",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html"
+      }
+    },
+    {
       "id": "2612/261228-harry-potter-series.html",
       "title": "Critics review first episodes of new Harry Potter series",
       "url": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html",
@@ -200,7 +215,7 @@
       "date": "12th November",
       "dateIso": "2026-11-12",
       "kind": "Easier",
-      "summary": "France blames Iran for cyberattack on freezers 12th November - \"Easier\"",
+      "summary": "France blames Iran for cyberattack on freezers",
       "availableLevels": {
         "0": "https://breakingnewsenglish.com/2611/261112-supermarket-freezer-cyberattack-0.html",
         "1": "https://breakingnewsenglish.com/2611/261112-supermarket-freezer-cyberattack-1.html",
@@ -714,132 +729,9 @@
         "5": "https://breakingnewsenglish.com/2607/260713-bayeux-tapestry-5.html",
         "6": "https://breakingnewsenglish.com/2607/260713-bayeux-tapestry.html"
       }
-    },
-    {
-      "id": "2607/260709-buckingham-palace.html",
-      "title": "Prince Harry not allowed to stay at Buckingham Palace",
-      "url": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html",
-      "date": "9th July",
-      "dateIso": "2026-07-09",
-      "kind": "Easier",
-      "summary": "Prince Harry not allowed to stay at Buckingham Palace",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-        "1": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-        "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-        "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
-      }
     }
   ],
   "articles": {
-    "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html": {
-      "id": "2607/260709-buckingham-palace.html",
-      "title": "Prince Harry not allowed to stay at Buckingham Palace",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 0 · A2",
-      "levelBand": "A2",
-      "resolvedLevel": 0,
-      "requestedLevel": 0,
-      "fallback": false,
-      "minutes": 1,
-      "words": 114,
-      "published": "9th July",
-      "summary": "Prince Harry not allowed to stay at Buckingham Palace",
-      "paragraphs": [
-        "Prince Harry cannot stay at Buckingham Palace while he is in the U.K. Harry was going to visit the U.K. with his wife. However, he didn't bring her because the U.K. would not pay for their protection. Harry said he would not stay at the palace without his wife. He then changed his mind, but the palace said it was too late.",
-        "Newspapers are full of stories about Harry and his family. Relations worsened after he moved to California in 2020. Harry later made a Netflix documentary and wrote a book. These two things made relations with his brother Prince William worse. King Charles is sad. He wants to see his grandchildren."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-        "1": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-        "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-        "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html": {
-      "id": "2607/260709-buckingham-palace.html",
-      "title": "Prince Harry not allowed to stay at Buckingham Palace",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 1 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 1,
-      "requestedLevel": 1,
-      "fallback": false,
-      "minutes": 1,
-      "words": 159,
-      "published": "9th July",
-      "summary": "Prince Harry not allowed to stay at Buckingham Palace",
-      "paragraphs": [
-        "Prince Harry cannot stay at Buckingham Palace while he is in the U.K. This is because he missed a deadline to tell the palace about his plans. Harry was going to visit the U.K. with his wife and children. However, he didn't bring his family because the U.K. would not pay for police protection. Harry decided not to stay at the palace if his family could not visit with him. He then changed his mind. However, the palace said his change of plan was too late.",
-        "Newspapers are full of stories about the relationship between Harry and his family. Relations have not been good since 2020. That is when he moved to California. He left to protect his family from the press. In 2022, Harry released a Netflix documentary. A year later, his book \"Spare\" was published. The two things made relations with his brother Prince William worse. King Charles is sad. He wants to see his grandchildren."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-        "1": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-        "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-        "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html": {
-      "id": "2607/260709-buckingham-palace.html",
-      "title": "Prince Harry not allowed to stay at Buckingham Palace",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 2 · A2-B1",
-      "levelBand": "A2-B1",
-      "resolvedLevel": 2,
-      "requestedLevel": 2,
-      "fallback": false,
-      "minutes": 2,
-      "words": 207,
-      "published": "9th July",
-      "summary": "Prince Harry not allowed to stay at Buckingham Palace",
-      "paragraphs": [
-        "Prince Harry is not allowed to stay at Buckingham Palace while he is in the U.K. this week. This is because Harry missed a deadline to tell the palace of his plans. Harry was going to visit the U.K. with his wife Meghan and their two children. However, the prince decided not to bring his family because the U.K. would not pay for police protection for them. News reports say Harry decided not to stay at the palace if his family could not visit with him. He then changed his mind. He said he would stay alone. The palace said his change of plan was too late.",
-        "Newspapers are full of stories about the relationship between Harry and his family. Relations have not been good since 2020. That is when Harry stopped working as a royal. He left the U.K. and moved to California. He wanted to protect his family from the press. In 2022, Harry and Meghan released a Netflix documentary. This criticized the royal family and the media. It led to bad blood between Harry and his family. His book \"Spare\" was published in 2023. This made relations with his brother Prince William worse. King Charles is sad because he can't see his grandchildren."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-        "1": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-        "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-        "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
-      }
-    },
-    "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html": {
-      "id": "2607/260709-buckingham-palace.html",
-      "title": "Prince Harry not allowed to stay at Buckingham Palace",
-      "titleZh": "",
-      "tag": "Easier",
-      "level": "Level 3 · B1",
-      "levelBand": "B1",
-      "resolvedLevel": 3,
-      "requestedLevel": 3,
-      "fallback": false,
-      "minutes": 2,
-      "words": 256,
-      "published": "9th July",
-      "summary": "Prince Harry not allowed to stay at Buckingham Palace",
-      "paragraphs": [
-        "Britain's Prince Harry has been told he will not be allowed to stay at Buckingham Palace while he is in the U.K. this week. This is despite Harry being a member of the British royal family. BBC News reported that Harry missed a deadline to tell the palace of his plans. Harry was due to visit the U.K. with his wife Meghan and their two children, Prince Archie and Princess Lilibet. However, the prince decided not to bring his family because the British government would not pay for police protection for them. News reports say Harry decided not to stay at the palace if his family could not visit the U.K. He then changed his mind and said he would stay alone. The palace said his change of plan was too late.",
-        "Newspapers in the U.K. are now full of stories about the relationship between Harry and the royals. Relations have not been good since early 2020. That is when Harry stepped down as a working royal. He left the U.K. and moved to California. He said he wanted to protect his young family from the press. In December 2022, Harry and Meghan released their Netflix documentary \"Harry & Meghan\". This criticized the royal family and the media in the U.K. It led to more bad blood between Harry and his family. His memoir \"Spare\" was published in early 2023. This worsened relations with his brother Prince William. Britain's King Charles is said to be sad about not being able to see his grandchildren."
-      ],
-      "sourceName": "Breaking News English",
-      "sourceUrl": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html",
-      "availableLevels": {
-        "0": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-0.html",
-        "1": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-1.html",
-        "2": "https://breakingnewsenglish.com/2607/260709-buckingham-palace-2.html",
-        "3": "https://breakingnewsenglish.com/2607/260709-buckingham-palace.html"
-      }
-    },
     "https://breakingnewsenglish.com/2607/260713-bayeux-tapestry-4.html": {
       "id": "2607/260713-bayeux-tapestry.html",
       "title": "Bayeux Tapestry back in UK after 900 years",
@@ -4093,7 +3985,7 @@
       "minutes": 1,
       "words": 97,
       "published": "12th November",
-      "summary": "France blames Iran for cyberattack on freezers 12th November - \"Easier\"",
+      "summary": "France blames Iran for cyberattack on freezers",
       "paragraphs": [
         "France blamed Iran for a cyberattack on supermarket freezers. The attack hit 700 stores. Hackers took control of cooling systems. Temperatures reached 50 degrees, so a lot of frozen food melted. Stores threw it away because it was not safe to eat. Iran said it didn't carry out the attacks. It blamed France.",
         "Cyberattacks could be more dangerous in the future. A cybersecurity expert said hackers could soon attack services like water and electricity. They could also attack hospitals, airports, public transport and banks. This can put people's lives in danger. European leaders want to make their cybersecurity stronger."
@@ -4120,7 +4012,7 @@
       "minutes": 1,
       "words": 142,
       "published": "12th November",
-      "summary": "France blames Iran for cyberattack on freezers 12th November - \"Easier\"",
+      "summary": "France blames Iran for cyberattack on freezers",
       "paragraphs": [
         "France blamed Iran for a cyberattack on supermarket freezers and refrigerators. The attack hit around 700 stores. Hackers took control of the cooling systems in the freezers. Temperatures went up to around 50 degrees. A lot of frozen food melted. Stores had to throw it away. It was not safe to eat. France said the attack was on a level never seen before. Iran said it didn't carry out the attacks. It blamed the French government for them.",
         "Security experts said cyberattacks could be more dangerous in the future. They could hit other things. A French cybersecurity expert said that at the moment, hackers are attacking easy-to-access things. Hackers could soon attack services like water and electricity. They could also attack hospitals, airports, public transport and banks. This can put people's lives in danger. European leaders said countries need to make their cybersecurity stronger."
@@ -4147,7 +4039,7 @@
       "minutes": 2,
       "words": 180,
       "published": "12th November",
-      "summary": "France blames Iran for cyberattack on freezers 12th November - \"Easier\"",
+      "summary": "France blames Iran for cyberattack on freezers",
       "paragraphs": [
         "France has blamed Iran for a cyberattack on supermarket freezers and refrigerators. The attacks happened last month. They hit around 700 stores. Hackers took control of the cooling systems in the fridges and freezers. Temperatures went up to more than 50 degrees Celsius. Huge amounts of frozen food melted. Stores had to throw it away because it was not safe to eat. France said the attack was on a level never seen before. France believes an Iranian cyber unit carried out the attack. Iran said it didn't do the attacks. It blamed the French government for them.",
         "Security experts warned that cyberattacks could be more dangerous in the future. They could hit other things. A French blood bank has also been hit. A French cybersecurity expert said that at the moment, hackers are attacking easy-to-access things. He said there could be attacks on other things. Hackers could attack services like water and electricity. They could also attack hospitals, airports, public transport and banks. This can put people's lives in danger. Leaders in Europe have said countries need to make their cybersecurity stronger."
@@ -4174,7 +4066,7 @@
       "minutes": 2,
       "words": 210,
       "published": "12th November",
-      "summary": "France blames Iran for cyberattack on freezers 12th November - \"Easier\"",
+      "summary": "France blames Iran for cyberattack on freezers",
       "paragraphs": [
         "The French government has blamed Iran for a cyberattack on supermarket freezers and refrigerators across France. The attacks happened last month. They hit around 700 supermarkets and shops. Hackers took control of the cooling systems in the fridges and freezers. Temperatures increased to more than 50 degrees Celsius. Thousands of tons of frozen food melted. Stores had to throw the food away because it was no longer safe to eat. The French Foreign Minister said the attack was on a level never seen before. France believes an Iranian cyber unit carried out the attack. Iran has strongly denied it was involved in the attacks and blamed the French government for them.",
         "Security experts have warned that cyberattacks could be more dangerous in the future. Similar attacks have already affected other European countries. A French blood bank has also been hit. Fortunately, workers stopped the blood products from being damaged. Cybersecurity expert Gerome Billois stated: \"At the moment, they are attacking easy equipment, but we should be prepared to see attacks on other systems like water or electricity.\" Weak computer security can let hackers attack places and services, such as hospitals, airports, public transport and banks. This can put people's lives in danger. European officials have said that a strong response is needed."
@@ -5380,6 +5272,114 @@
         "4": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
         "5": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-5.html",
         "6": "https://breakingnewsenglish.com/2612/261228-harry-potter-series.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html": {
+      "id": "2612/261231-attack-on-cuba.html",
+      "title": "US attacks Cuban naval shipyard",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 0 · A2",
+      "levelBand": "A2",
+      "resolvedLevel": 0,
+      "requestedLevel": 0,
+      "fallback": false,
+      "minutes": 1,
+      "words": 108,
+      "published": "31st December",
+      "summary": "US attacks Cuban naval shipyard 31st December - \"Easier\"",
+      "paragraphs": [
+        "US fighter jets attacked a shipyard in Cuba's capital. President Trump said this was because Cuba had weapons to attack the US. However, he gave no proof of this. Cuba said it had not developed such weapons. Cuba's president called the US attack a crime. It has increased tensions between the USA and Cuba.",
+        "Many world leaders criticized the strikes. They have called for peace. In Cuba, people are worried about the future. However, some Cubans in the US hoped the US action would bring more freedom to Cuba. A poll found that 58 per cent of Americans opposed the attack. They did not want a new foreign war."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html": {
+      "id": "2612/261231-attack-on-cuba.html",
+      "title": "US attacks Cuban naval shipyard",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 1 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 1,
+      "requestedLevel": 1,
+      "fallback": false,
+      "minutes": 1,
+      "words": 142,
+      "published": "31st December",
+      "summary": "US attacks Cuban naval shipyard 31st December - \"Easier\"",
+      "paragraphs": [
+        "The US has attacked a Cuban naval shipyard. Fighter jets bombed the shipyard in Cuba's capital, Havana. President Trump said this was because Cuba had made weapons to attack the US. However, Trump gave no proof of Cuban plans to attack the US. Cuba said it had not developed weapons to hit the US. Cuba's president called the bombing an \"international crime\". The attack has increased tensions between the US and Cuba.",
+        "Many world leaders have criticized the strikes. Russia, China, the UK, and France have called for peace. Cubans in Havana are worried about the future. However, some Cuban Americans hoped the US action would bring more freedom to Cuba. Meanwhile, a Washington Post poll found that 58 per cent of Americans opposed the attack. The Hill said people did not want \"a new foreign conflict\". Several US politicians questioned Trump's decision."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html": {
+      "id": "2612/261231-attack-on-cuba.html",
+      "title": "US attacks Cuban naval shipyard",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 2 · A2-B1",
+      "levelBand": "A2-B1",
+      "resolvedLevel": 2,
+      "requestedLevel": 2,
+      "fallback": false,
+      "minutes": 2,
+      "words": 179,
+      "published": "31st December",
+      "summary": "US attacks Cuban naval shipyard 31st December - \"Easier\"",
+      "paragraphs": [
+        "The US has attacked a Cuban naval shipyard. It is the USA's biggest military action against Cuba in 60 years. Fighter jets bombed the shipyard in Cuba's capital, Havana. President Trump said this was necessary because Cuba had made weapons to attack the US. He called Cuba a \"direct threat\". However, Trump gave no evidence of Cuban plans to attack the US. Cuba said it had not developed weapons designed to hit the US. Cuba's president called the bombing an \"international crime\" and \"unjustified\". The attack has increased tensions between the two countries.",
+        "Many world leaders have criticized the strikes. Russia, China, the UK, and France have called for peace. Many Cubans in Havana said they feared for the future. However, some Cuban Americans celebrated and hoped the US action would bring more freedom to Cuba. Many Americans opposed the air strikes. A Washington Post poll found that 58 per cent opposed them, while only 27 per cent were in support. The Hill said: \"Voters largely do not have an appetite for a new foreign conflict.\" Several US politicians questioned Trump's decision."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html"
+      }
+    },
+    "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html": {
+      "id": "2612/261231-attack-on-cuba.html",
+      "title": "US attacks Cuban naval shipyard",
+      "titleZh": "",
+      "tag": "Easier",
+      "level": "Level 3 · B1",
+      "levelBand": "B1",
+      "resolvedLevel": 3,
+      "requestedLevel": 3,
+      "fallback": false,
+      "minutes": 2,
+      "words": 225,
+      "published": "31st December",
+      "summary": "US attacks Cuban naval shipyard 31st December - \"Easier\"",
+      "paragraphs": [
+        "The United States has attacked a Cuban naval shipyard. It is the USA's biggest military action against Cuba in over 60 years. US fighter jets bombed the shipyard in Cuba's capital, Havana, on Monday. President Trump said this was necessary because Cuba had developed weapons to attack the US. He called Cuba a \"direct threat\". However, Trump gave no evidence of any Cuban plans to attack the USA. Cuba said Trump was wrong and that it had not developed weapons designed to hit the US. Cuba's President Miguel Diaz-Canel called the bombing an \"international crime\". He added that it was \"completely unjustified\". The air strikes have greatly increased tensions between the two countries.",
+        "Many world leaders have condemned the strikes. Russia and China criticized them and called for peace. The UK and France said they could not support the strikes. Many Cubans in Havana said they feared for the future. However, some Cuban Americans celebrated. They hoped the US action would bring greater freedom to Cuba. Reactions among Americans were mostly negative. A poll from the Washington Post found that 58 per cent opposed the attack, while only 27 per cent supported it. The news organization The Hill said: \"Voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the state of the Iran War.\" Several US politicians questioned Trump's decision."
+      ],
+      "sourceName": "Breaking News English",
+      "sourceUrl": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html",
+      "availableLevels": {
+        "0": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-0.html",
+        "1": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-1.html",
+        "2": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba-2.html",
+        "3": "https://breakingnewsenglish.com/2612/261231-attack-on-cuba.html"
       }
     }
   }

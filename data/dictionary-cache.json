@@ -1,7 +1,7 @@
 {
   "source": "Free Dictionary API + Wiktionary + MyMemory",
-  "count": 3797,
-  "failed": 23,
+  "count": 3814,
+  "failed": 24,
   "words": {
     "ability": {
       "word": "ability",
@@ -128326,6 +128326,476 @@
         [
           "adv",
           "(dialect) Exceedingly, to a great extent."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "appetite": {
+      "word": "appetite",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A desire to eat food or consume drinks."
+        ],
+        [
+          "n",
+          "Any strong desire; an eagerness or longing."
+        ],
+        [
+          "n",
+          "The desire for some personal gratification, either of the body or of the mind."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "bombed": {
+      "word": "bombed",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(slang) intoxicated; drunk or high"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "cuba": {
+      "word": "cuba",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A country, the largest island (based on land area) in the Caribbean. Capital and largest city: Havana."
+        ],
+        [
+          "n",
+          "A locale in the United States; named for the island country."
+        ],
+        [
+          "n",
+          "A surname."
+        ],
+        [
+          "n",
+          "A town and village therein, in Allegany County, New York."
+        ],
+        [
+          "n",
+          "A village in Beja district, Portugal."
+        ],
+        [
+          "n",
+          "A town in Sumter County, Alabama."
+        ],
+        [
+          "n",
+          "An unincorporated community in Early County, Georgia."
+        ],
+        [
+          "n",
+          "A city in Fulton County, Illinois."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "bombing": {
+      "word": "bombing",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The action of dropping bombs from the air."
+        ],
+        [
+          "n",
+          "The action of placing and detonating bombs."
+        ],
+        [
+          "n",
+          "The act of bombing a drug (wrapping it in a covering before swallowing it)."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "cuban": {
+      "word": "cuban",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Of, from, or pertaining to Cuba, the Cuban people or the Cuban dialect."
+        ],
+        [
+          "n",
+          "A person from Cuba or of Cuban descent."
+        ],
+        [
+          "n",
+          "A cigar made in Cuba."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "condemned": {
+      "word": "condemned",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Adjudged or sentenced to punishment, destruction, or confiscation."
+        ],
+        [
+          "adj",
+          "(of a building) Officially marked uninhabitable."
+        ],
+        [
+          "adj",
+          "Having been sharply scolded."
+        ],
+        [
+          "n",
+          "A person sentenced to death."
+        ],
+        [
+          "adj",
+          "Having received a curse to be doomed to suffer eternally."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "cubans": {
+      "word": "cubans",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "N",
+          "the citizens and nationals of Cuba."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "havana": {
+      "word": "havana",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "The capital city of Cuba."
+        ],
+        [
+          "n",
+          "A type of large cigar produced in Cuba."
+        ],
+        [
+          "n",
+          "A city, the county seat of Mason County, Illinois, United States."
+        ],
+        [
+          "n",
+          "A minor city in Montgomery County, Kansas, United States."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "jets": {
+      "word": "jets",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An NFL franchise located in New York City."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "hill": {
+      "word": "hill",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "An elevated landmass smaller than a mountain."
+        ],
+        [
+          "n",
+          "A sloping road."
+        ],
+        [
+          "n",
+          "(baseball) The pitcher’s mound."
+        ],
+        [
+          "n",
+          "The raised portion of the surface of a vinyl record."
+        ],
+        [
+          "n",
+          "(US) A heap of earth surrounding a plant."
+        ],
+        [
+          "n",
+          "(US) A single cluster or group of plants growing close together, and having the earth heaped up about them."
+        ],
+        [
+          "v",
+          "To form into a heap or mound."
+        ],
+        [
+          "v",
+          "To heap or draw earth around plants."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "miguel": {
+      "word": "miguel",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A male given name from Portuguese or Spanish."
+        ],
+        [
+          "n",
+          "A surname from Portuguese or Spanish."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "naval": {
+      "word": "naval",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "(nautical) Of or relating to a navy."
+        ],
+        [
+          "adj",
+          "(nautical) Of or relating to ships in general."
+        ],
+        [
+          "n",
+          "A municipality, the capital of Biliran, Eastern Visayas, Philippines."
+        ],
+        [
+          "n",
+          "A surname"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "opposed": {
+      "word": "opposed",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Acting in opposition; opposing."
+        ],
+        [
+          "adj",
+          "Being, of having an opponent; not unopposed."
+        ],
+        [
+          "adj",
+          "Opposite."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "proof": {
+      "word": "proof",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "(uncountable) The degree of evidence which convinces the mind of any truth or fact, and produces belief; a test by facts or arguments which induce, or tend to induce, certainty of the judgment; conclusive evidence; demonstration."
+        ],
+        [
+          "n",
+          "(countable) An effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial."
+        ],
+        [
+          "n",
+          "The quality or state of having been proved or tried; firmness or hardness which resists impression, or does not yield to force; impenetrability of physical bodies."
+        ],
+        [
+          "n",
+          "(US) A measure of the alcohol content of liquor. Originally, in Britain, 100 proof was defined as 57.1% by volume (no longer used). In the US, 100 proof means that the alcohol content is 50% of the total volume of the liquid; thus, perfectly pure absolute alcohol would be 200 proof."
+        ],
+        [
+          "n",
+          "(countable, logic, mathematics) A sequence of statements consisting of axioms, assumptions, statements already demonstrated in another proof, and statements that logically follow from previous statements in the sequence, and which concludes with a statement that is the object of the proof."
+        ],
+        [
+          "n",
+          "(countable, mathematics) A process for testing the accuracy of an operation performed. Compare prove, transitive verb, 5."
+        ],
+        [
+          "n",
+          "(countable, printing) A proof sheet; a trial impression, as from type, taken for correction or examination."
+        ],
+        [
+          "n",
+          "(numismatics) A limited-run high-quality strike of a particular coin, originally as a test run, although nowadays mostly for collectors' sets."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "shipyard": {
+      "word": "shipyard",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "A place where ships are built and repaired."
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "unjustified": {
+      "word": "unjustified",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "adj",
+          "Not justified, having no justification, unwarranted."
+        ],
+        [
+          "adj",
+          "(typography) Not justified (of text, arranged on a page or a computer screen such that the left and right ends of all lines within paragraphs are aligned)"
+        ]
+      ],
+      "sentences": [],
+      "phrases": [],
+      "phraseLabel": "词形变化",
+      "sourceName": "Datamuse / Wiktionary",
+      "sourceUrl": "https://www.datamuse.com/api/",
+      "online": true
+    },
+    "voters": {
+      "word": "voters",
+      "type": "word",
+      "us": "",
+      "uk": "",
+      "trans": [
+        [
+          "n",
+          "Someone who votes."
         ]
       ],
       "sentences": [],
